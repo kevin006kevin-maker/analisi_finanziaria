@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-11-28 23:40",
+"aggiornato": "2026-11-29 04:25",
 "metodi": {
 "short": {
 "vendite": [
@@ -16,9 +16,9 @@
 "scelte": 78,
 "vendite": {
 "soglia": {
-"n": 43,
-"med": -0.65,
-"hit": 49.0,
+"n": 44,
+"med": -0.18,
+"hit": 50.0,
 "eccesso": null
 },
 "7g": {
@@ -28,10 +28,10 @@
 "eccesso": 1.07
 },
 "30g": {
-"n": 43,
-"med": -0.65,
-"hit": 49.0,
-"eccesso": 3.5
+"n": 44,
+"med": -0.18,
+"hit": 50.0,
+"eccesso": 3.72
 }
 }
 },
@@ -42,9 +42,9 @@
 "scelte": 105,
 "vendite": {
 "soglia": {
-"n": 45,
-"med": -0.65,
-"hit": 49.0,
+"n": 46,
+"med": -0.27,
+"hit": 50.0,
 "eccesso": null
 },
 "7g": {
@@ -54,10 +54,10 @@
 "eccesso": 1.34
 },
 "30g": {
-"n": 45,
-"med": -0.65,
-"hit": 49.0,
-"eccesso": 3.5
+"n": 46,
+"med": -0.27,
+"hit": 50.0,
+"eccesso": 3.72
 }
 }
 },
@@ -68,9 +68,9 @@
 "scelte": 129,
 "vendite": {
 "soglia": {
-"n": 54,
-"med": -3.04,
-"hit": 44.0,
+"n": 55,
+"med": -2.65,
+"hit": 45.0,
 "eccesso": null
 },
 "7g": {
@@ -80,10 +80,10 @@
 "eccesso": 0.93
 },
 "30g": {
-"n": 54,
-"med": -3.04,
-"hit": 44.0,
-"eccesso": 4.23
+"n": 55,
+"med": -2.65,
+"hit": 45.0,
+"eccesso": 4.52
 }
 }
 },
@@ -117,12 +117,12 @@
 "chiave": "ombra_regole_nuove",
 "nome": "Regole nuove: qualità e trend",
 "riferimento": false,
-"scelte": 238,
+"scelte": 239,
 "vendite": {
 "soglia": {
-"n": 122,
-"med": -12.4,
-"hit": 23.0,
+"n": 123,
+"med": -12.13,
+"hit": 24.0,
 "eccesso": null
 },
 "7g": {
@@ -132,10 +132,10 @@
 "eccesso": -1.19
 },
 "30g": {
-"n": 123,
-"med": -12.68,
-"hit": 22.0,
-"eccesso": -7.38
+"n": 124,
+"med": -12.4,
+"hit": 23.0,
+"eccesso": -7.22
 }
 }
 },
@@ -143,25 +143,25 @@
 "chiave": "forza_relativa",
 "nome": "Forza relativa 12-1",
 "riferimento": false,
-"scelte": 254,
+"scelte": 255,
 "vendite": {
 "soglia": {
-"n": 128,
-"med": -12.4,
+"n": 129,
+"med": -12.13,
 "hit": 22.0,
 "eccesso": null
 },
 "7g": {
-"n": 218,
-"med": -2.83,
+"n": 219,
+"med": -2.69,
 "hit": 39.0,
-"eccesso": -0.73
+"eccesso": -0.64
 },
 "30g": {
-"n": 128,
-"med": -12.4,
+"n": 129,
+"med": -12.13,
 "hit": 22.0,
-"eccesso": -7.5
+"eccesso": -7.38
 }
 }
 },
@@ -169,12 +169,12 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 113,
+"scelte": 114,
 "vendite": {
 "soglia": {
-"n": 46,
-"med": -7.57,
-"hit": 26.0,
+"n": 47,
+"med": -6.6,
+"hit": 28.0,
 "eccesso": null
 },
 "7g": {
@@ -184,10 +184,10 @@
 "eccesso": -1.38
 },
 "30g": {
-"n": 46,
-"med": -7.57,
-"hit": 24.0,
-"eccesso": -3.12
+"n": 47,
+"med": -6.6,
+"hit": 26.0,
+"eccesso": -2.95
 }
 }
 },
@@ -198,9 +198,9 @@
 "scelte": 123,
 "vendite": {
 "soglia": {
-"n": 59,
-"med": -13.94,
-"hit": 15.0,
+"n": 60,
+"med": -13.31,
+"hit": 17.0,
 "eccesso": null
 },
 "7g": {
@@ -210,10 +210,10 @@
 "eccesso": -2.79
 },
 "30g": {
-"n": 59,
-"med": -13.94,
-"hit": 15.0,
-"eccesso": -7.38
+"n": 60,
+"med": -13.31,
+"hit": 17.0,
+"eccesso": -7.3
 }
 }
 },
@@ -250,9 +250,9 @@
 "scelte": 66,
 "vendite": {
 "soglia": {
-"n": 38,
-"med": 0.88,
-"hit": 53.0,
+"n": 39,
+"med": 1.47,
+"hit": 54.0,
 "eccesso": null
 },
 "7g": {
@@ -262,10 +262,10 @@
 "eccesso": 1.36
 },
 "30g": {
-"n": 38,
-"med": -0.18,
-"hit": 50.0,
-"eccesso": 3.72
+"n": 39,
+"med": 0.28,
+"hit": 51.0,
+"eccesso": 3.94
 }
 }
 },
@@ -273,7 +273,7 @@
 "chiave": "qualita_forza",
 "nome": "Qualità e forza relativa",
 "riferimento": false,
-"scelte": 35,
+"scelte": 36,
 "vendite": {
 "soglia": {
 "n": 19,
@@ -302,22 +302,22 @@
 "scelte": 205,
 "vendite": {
 "soglia": {
-"n": 91,
-"med": -6.29,
-"hit": 36.0,
+"n": 93,
+"med": -6.1,
+"hit": 38.0,
 "eccesso": null
 },
 "7g": {
-"n": 181,
-"med": -0.32,
+"n": 183,
+"med": -0.3,
 "hit": 48.0,
-"eccesso": 0.0
+"eccesso": 0.4
 },
 "30g": {
-"n": 91,
-"med": -6.29,
-"hit": 36.0,
-"eccesso": -2.14
+"n": 93,
+"med": -6.1,
+"hit": 38.0,
+"eccesso": -1.54
 }
 }
 }
@@ -330,8 +330,8 @@
 "scelte": 260,
 "vendite": {
 "soglia": {
-"n": 225,
-"med": -3.08,
+"n": 226,
+"med": -3.04,
 "hit": 40.0,
 "eccesso": null
 },
@@ -342,10 +342,10 @@
 "eccesso": 0.64
 },
 "30g": {
-"n": 225,
-"med": -3.2,
+"n": 226,
+"med": -3.14,
 "hit": 39.0,
-"eccesso": 0.27
+"eccesso": 0.47
 }
 }
 },
@@ -356,8 +356,8 @@
 "scelte": 292,
 "vendite": {
 "soglia": {
-"n": 232,
-"med": -3.04,
+"n": 233,
+"med": -2.99,
 "hit": 41.0,
 "eccesso": null
 },
@@ -368,10 +368,10 @@
 "eccesso": 0.66
 },
 "30g": {
-"n": 232,
-"med": -3.14,
+"n": 233,
+"med": -3.08,
 "hit": 40.0,
-"eccesso": 0.79
+"eccesso": 0.86
 }
 }
 },
@@ -382,9 +382,9 @@
 "scelte": 333,
 "vendite": {
 "soglia": {
-"n": 254,
-"med": -0.59,
-"hit": 48.0,
+"n": 255,
+"med": -0.57,
+"hit": 49.0,
 "eccesso": null
 },
 "7g": {
@@ -394,10 +394,10 @@
 "eccesso": 0.81
 },
 "30g": {
-"n": 254,
+"n": 255,
 "med": -0.73,
 "hit": 48.0,
-"eccesso": 3.31
+"eccesso": 3.38
 }
 }
 },
@@ -431,11 +431,11 @@
 "chiave": "ombra_regole_nuove",
 "nome": "Regole nuove: qualità e trend",
 "riferimento": false,
-"scelte": 543,
+"scelte": 544,
 "vendite": {
 "soglia": {
-"n": 421,
-"med": -4.89,
+"n": 422,
+"med": -4.87,
 "hit": 35.0,
 "eccesso": null
 },
@@ -446,10 +446,10 @@
 "eccesso": -0.54
 },
 "30g": {
-"n": 422,
-"med": -5.0,
+"n": 423,
+"med": -4.98,
 "hit": 34.0,
-"eccesso": -1.16
+"eccesso": -1.1
 }
 }
 },
@@ -457,25 +457,25 @@
 "chiave": "forza_relativa",
 "nome": "Forza relativa 12-1",
 "riferimento": false,
-"scelte": 516,
+"scelte": 517,
 "vendite": {
 "soglia": {
-"n": 387,
+"n": 388,
 "med": -5.71,
-"hit": 35.0,
+"hit": 36.0,
 "eccesso": null
 },
 "7g": {
-"n": 478,
-"med": -1.06,
+"n": 479,
+"med": -1.05,
 "hit": 44.0,
-"eccesso": -0.18
+"eccesso": -0.16
 },
 "30g": {
-"n": 387,
-"med": -5.82,
+"n": 388,
+"med": -5.76,
 "hit": 35.0,
-"eccesso": -1.78
+"eccesso": -1.67
 }
 }
 },
@@ -483,12 +483,12 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 281,
+"scelte": 282,
 "vendite": {
 "soglia": {
-"n": 209,
+"n": 210,
 "med": -2.0,
-"hit": 37.0,
+"hit": 38.0,
 "eccesso": null
 },
 "7g": {
@@ -498,10 +498,10 @@
 "eccesso": -0.33
 },
 "30g": {
-"n": 209,
-"med": -2.01,
-"hit": 36.0,
-"eccesso": 1.03
+"n": 210,
+"med": -2.0,
+"hit": 37.0,
+"eccesso": 1.12
 }
 }
 },
@@ -512,9 +512,9 @@
 "scelte": 307,
 "vendite": {
 "soglia": {
-"n": 240,
-"med": -5.08,
-"hit": 31.0,
+"n": 241,
+"med": -5.05,
+"hit": 32.0,
 "eccesso": null
 },
 "7g": {
@@ -524,10 +524,10 @@
 "eccesso": -0.71
 },
 "30g": {
-"n": 240,
-"med": -5.14,
+"n": 241,
+"med": -5.1,
 "hit": 31.0,
-"eccesso": -1.42
+"eccesso": -1.39
 }
 }
 },
@@ -564,8 +564,8 @@
 "scelte": 187,
 "vendite": {
 "soglia": {
-"n": 159,
-"med": -1.7,
+"n": 160,
+"med": -1.55,
 "hit": 45.0,
 "eccesso": null
 },
@@ -576,8 +576,8 @@
 "eccesso": 0.67
 },
 "30g": {
-"n": 159,
-"med": -1.91,
+"n": 160,
+"med": -1.89,
 "hit": 43.0,
 "eccesso": 2.21
 }
@@ -587,7 +587,7 @@
 "chiave": "qualita_forza",
 "nome": "Qualità e forza relativa",
 "riferimento": false,
-"scelte": 87,
+"scelte": 88,
 "vendite": {
 "soglia": {
 "n": 71,
@@ -616,22 +616,22 @@
 "scelte": 333,
 "vendite": {
 "soglia": {
-"n": 218,
-"med": -3.61,
+"n": 220,
+"med": -3.56,
 "hit": 40.0,
 "eccesso": null
 },
 "7g": {
-"n": 308,
-"med": -0.63,
+"n": 310,
+"med": -0.55,
 "hit": 45.0,
-"eccesso": 0.0
+"eccesso": 0.01
 },
 "30g": {
-"n": 218,
-"med": -3.61,
-"hit": 39.0,
-"eccesso": 0.23
+"n": 220,
+"med": -3.56,
+"hit": 40.0,
+"eccesso": 0.42
 }
 }
 }
@@ -640,11 +640,11 @@
 "verdetti": {
 "sistema_di_prima": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 16: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 17: queste regole non scelgono meglio."
 },
 "sistema_corretto": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 15: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 16: queste regole non scelgono meglio."
 },
 "ombra_trend": {
 "stato": "presto",
@@ -652,19 +652,19 @@
 },
 "ombra_regole_nuove": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 2 giornate su 17: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 2 giornate su 18: queste regole non scelgono meglio."
 },
 "forza_relativa": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 17: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 18: queste regole non scelgono meglio."
 },
 "vicino_massimi": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 46 occasioni misurate a 30 giorni (ne servono almeno 30) e 13 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 47 occasioni misurate a 30 giorni (ne servono almeno 30) e 14 giornate con entrambi (ne servono 15)."
 },
 "trend_template": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 1 giornate su 15: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 1 giornate su 16: queste regole non scelgono meglio."
 },
 "bassa_volatilita": {
 "stato": "presto",
@@ -672,7 +672,7 @@
 },
 "qualita": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 3 giornate su 17: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 3 giornate su 18: queste regole non scelgono meglio."
 },
 "qualita_forza": {
 "stato": "presto",
@@ -680,10 +680,10 @@
 },
 "rimbalzo_grandi": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 17: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 18: queste regole non scelgono meglio."
 }
 },
-"aggiornato": "2026-11-28 22:39",
+"aggiornato": "2026-11-29 03:24",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -728,7 +728,7 @@
 "chiave": "sistema_di_prima",
 "nome": "Il sistema di prima",
 "riferimento": false,
-"scelte": 40,
+"scelte": 41,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -832,7 +832,7 @@
 "chiave": "forza_relativa",
 "nome": "Forza relativa 12-1",
 "riferimento": false,
-"scelte": 85,
+"scelte": 87,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -910,7 +910,7 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 49,
+"scelte": 50,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -936,7 +936,7 @@
 "chiave": "qualita",
 "nome": "Qualità dei conti",
 "riferimento": false,
-"scelte": 173,
+"scelte": 174,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -962,7 +962,7 @@
 "chiave": "qualita_forza",
 "nome": "Qualità e forza relativa",
 "riferimento": false,
-"scelte": 74,
+"scelte": 76,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -1042,7 +1042,7 @@
 "chiave": "sistema_di_prima",
 "nome": "Il sistema di prima",
 "riferimento": false,
-"scelte": 109,
+"scelte": 110,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -1146,7 +1146,7 @@
 "chiave": "forza_relativa",
 "nome": "Forza relativa 12-1",
 "riferimento": false,
-"scelte": 183,
+"scelte": 185,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -1224,7 +1224,7 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 88,
+"scelte": 89,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -1250,7 +1250,7 @@
 "chiave": "qualita",
 "nome": "Qualità dei conti",
 "riferimento": false,
-"scelte": 360,
+"scelte": 361,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -1276,7 +1276,7 @@
 "chiave": "qualita_forza",
 "nome": "Qualità e forza relativa",
 "riferimento": false,
-"scelte": 164,
+"scelte": 166,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -1372,7 +1372,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 28 occasioni misurate a 30 giorni (ne servono almeno 30) e 7 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-11-28 22:39",
+"aggiornato": "2026-11-29 03:25",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -1834,15 +1834,15 @@
 "calcolata_il": "2026-11-28 16:31"
 },
 "righe": {
-"archivio/scatti": 25421,
-"archivio/mondo": 102,
-"archivio/settori": 1122,
-"archivio/profili": 24612,
-"archivio/notizie": 4122,
-"archivio/esiti": 49442,
-"archivio/osservazioni": 23713,
-"archivio/regole": 69,
-"archivio/ombra": 5406,
+"archivio/scatti": 25496,
+"archivio/mondo": 103,
+"archivio/settori": 1133,
+"archivio/profili": 24750,
+"archivio/notizie": 4140,
+"archivio/esiti": 49574,
+"archivio/osservazioni": 23856,
+"archivio/regole": 70,
+"archivio/ombra": 5417,
 "archivio/metodi_avvii": 12
 }
 },
