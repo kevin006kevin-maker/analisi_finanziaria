@@ -1,10 +1,10 @@
 {
-"aggiornato": "2026-11-30 03:51",
+"aggiornato": "2026-11-30 14:32",
 "short": [
 {
 "t": "NVDA",
 "nome": "NVDA",
-"conv": 72.0,
+"conv": 73.0,
 "prezzo": 150.49,
 "dal_max": -37.1,
 "perf": -29.6,
@@ -30,6 +30,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "SMH",
+"nome": "SMH",
+"conv": 58.0,
+"prezzo": 440.06,
+"dal_max": -34.2,
+"perf": -21.7,
+"salita": 50.0,
+"perdita": 6.0,
+"affid": "🟡 Media",
+"settore": "",
+"perche": "RSI 41 (zona bassa) · sceso 34% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.7 · ⚠️ trend di fondo debole (più rischioso)",
+"stato": ""
+},
+{
 "t": "XLK",
 "nome": "XLK",
 "conv": 57.0,
@@ -44,23 +58,9 @@
 "stato": "seguita"
 },
 {
-"t": "SMH",
-"nome": "SMH",
-"conv": 57.0,
-"prezzo": 440.06,
-"dal_max": -34.2,
-"perf": -21.7,
-"salita": 50.0,
-"perdita": 6.0,
-"affid": "🟡 Media",
-"settore": "",
-"perche": "RSI 41 (zona bassa) · sceso 34% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.7 · ⚠️ trend di fondo debole (più rischioso)",
-"stato": ""
-},
-{
 "t": "INTC",
 "nome": "INTC",
-"conv": 51.0,
+"conv": 52.0,
 "prezzo": 57.4,
 "dal_max": -59.3,
 "perf": -37.7,
@@ -116,23 +116,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "ACAD",
-"nome": "ACADIA PHARMACEUTICALS INC.",
-"conv": 66.0,
-"prezzo": 18.35,
-"dal_max": -40.0,
-"perf": -26.7,
-"salita": 60.0,
-"perdita": 27.0,
-"affid": "🟡 Media",
-"settore": "nan",
-"perche": "qualità del business 87/100 · ✅ conti che tengono · in saldo: 40% sotto il massimo dell'anno · ultimo anno -27%",
-"stato": "seguita"
-},
-{
 "t": "PAAS",
 "nome": "Pan American Silver Corp",
-"conv": 66.0,
+"conv": 65.0,
 "prezzo": 34.98,
 "dal_max": -49.1,
 "perf": -23.4,
@@ -142,6 +128,20 @@
 "settore": "Metals & Mining",
 "perche": "qualità del business 86/100 · ✅ conti che tengono · ROIC 19% · in saldo: 49% sotto il massimo dell'anno · ricavi 3 anni +34%/anno",
 "stato": "in osservazione"
+},
+{
+"t": "ACAD",
+"nome": "Acadia Pharmaceuticals Inc.",
+"conv": 64.0,
+"prezzo": 18.35,
+"dal_max": -40.0,
+"perf": -26.7,
+"salita": 60.0,
+"perdita": 27.0,
+"affid": "🟡 Media",
+"settore": "Biotechnology",
+"perche": "qualità del business 81/100 · ✅ conti che tengono · ROIC 28% · in saldo: 40% sotto il massimo dell'anno · ricavi 3 anni +14%/anno",
+"stato": "seguita"
 },
 {
 "t": "SAN",
@@ -172,20 +172,6 @@
 "stato": "seguita"
 },
 {
-"t": "AA",
-"nome": "Alcoa Corp",
-"conv": 58.0,
-"prezzo": 36.28,
-"dal_max": -56.7,
-"perf": -13.1,
-"salita": 61.0,
-"perdita": 29.0,
-"affid": "🟡 Media",
-"settore": "Metals & Mining",
-"perche": "qualità del business 64/100 · ✅ conti che tengono · ROIC 15% · in saldo: 57% sotto il massimo dell'anno · ricavi 3 anni +1%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "ECG",
 "nome": "Everus Construction Group, Inc.",
 "conv": 58.0,
@@ -197,6 +183,20 @@
 "affid": "🔴 Bassa",
 "settore": "Construction",
 "perche": "qualità del business 72/100 · ✅ conti che tengono · ROIC 27% · in saldo: 52% sotto il massimo dell'anno · ricavi 3 anni +12%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "AA",
+"nome": "Alcoa Corp",
+"conv": 57.0,
+"prezzo": 36.28,
+"dal_max": -56.7,
+"perf": -13.1,
+"salita": 61.0,
+"perdita": 29.0,
+"affid": "🟡 Media",
+"settore": "Metals & Mining",
+"perche": "qualità del business 64/100 · ✅ conti che tengono · ROIC 15% · in saldo: 57% sotto il massimo dell'anno · ricavi 3 anni +1%/anno",
 "stato": "in osservazione"
 },
 {
@@ -242,20 +242,6 @@
 "stato": "in osservazione"
 },
 {
-"t": "CDE",
-"nome": "Coeur Mining, Inc.",
-"conv": 57.0,
-"prezzo": 12.76,
-"dal_max": -53.0,
-"perf": -26.1,
-"salita": 62.0,
-"perdita": 30.0,
-"affid": "🔴 Bassa",
-"settore": "Metals & Mining",
-"perche": "qualità del business 78/100 · ✅ conti che tengono · ROIC 7% · in saldo: 53% sotto il massimo dell'anno · ricavi 3 anni +38%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "NTNX",
 "nome": "Nutanix, Inc.",
 "conv": 57.0,
@@ -284,9 +270,23 @@
 "stato": "in osservazione"
 },
 {
+"t": "CDE",
+"nome": "Coeur Mining, Inc.",
+"conv": 55.0,
+"prezzo": 12.76,
+"dal_max": -53.0,
+"perf": -26.1,
+"salita": 62.0,
+"perdita": 30.0,
+"affid": "🔴 Bassa",
+"settore": "Metals & Mining",
+"perche": "qualità del business 78/100 · ✅ conti che tengono · ROIC 7% · in saldo: 53% sotto il massimo dell'anno · ricavi 3 anni +38%/anno",
+"stato": "in osservazione"
+},
+{
 "t": "BKR",
 "nome": "Baker Hughes Company",
-"conv": 55.0,
+"conv": 54.0,
 "prezzo": 47.47,
 "dal_max": -31.9,
 "perf": -5.4,
@@ -295,20 +295,6 @@
 "affid": "🟡 Media",
 "settore": "Energy",
 "perche": "qualità nella media 52/100 · ✅ conti che tengono · ROIC 9% · in saldo: 32% sotto il massimo dell'anno · ricavi 3 anni +9%/anno",
-"stato": "in osservazione"
-},
-{
-"t": "DAVE",
-"nome": "Dave Inc./DE",
-"conv": 54.0,
-"prezzo": 246.37,
-"dal_max": -44.3,
-"perf": 12.9,
-"salita": 63.0,
-"perdita": 29.0,
-"affid": "🔴 Bassa",
-"settore": "nan",
-"perche": "qualità del business 92/100 · ✅ conti che tengono · in saldo: 44% sotto il massimo dell'anno · ultimo anno +13%",
 "stato": "in osservazione"
 },
 {
@@ -340,6 +326,34 @@
 "stato": "seguita"
 },
 {
+"t": "EIX",
+"nome": "EDISON INTERNATIONAL",
+"conv": 52.0,
+"prezzo": 63.53,
+"dal_max": -21.0,
+"perf": 7.9,
+"salita": 70.0,
+"perdita": 17.0,
+"affid": "🟡 Media",
+"settore": "nan",
+"perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 21% sotto il massimo dell'anno · ultimo anno +8%",
+"stato": "in osservazione"
+},
+{
+"t": "DAVE",
+"nome": "Dave Inc.",
+"conv": 51.0,
+"prezzo": 246.37,
+"dal_max": -44.3,
+"perf": 12.9,
+"salita": 63.0,
+"perdita": 29.0,
+"affid": "🔴 Bassa",
+"settore": "Financial Services",
+"perche": "qualità del business 89/100 · ✅ conti che tengono · ROIC 41% · in saldo: 44% sotto il massimo dell'anno · ricavi 3 anni +39%/anno",
+"stato": "in osservazione"
+},
+{
 "t": "MU",
 "nome": "Micron Technology, Inc.",
 "conv": 50.0,
@@ -368,6 +382,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "DKS",
+"nome": "DICK'S Sporting Goods, Inc.",
+"conv": 46.0,
+"prezzo": 164.41,
+"dal_max": -31.3,
+"perf": -20.4,
+"salita": 51.0,
+"perdita": 36.0,
+"affid": "🟡 Media",
+"settore": "nan",
+"perche": "qualità del business 68/100 · ✅ conti che tengono · in saldo: 31% sotto il massimo dell'anno · ultimo anno -20%",
+"stato": "in osservazione"
+},
+{
 "t": "WDC",
 "nome": "Western Digital Corp",
 "conv": 46.0,
@@ -382,17 +410,17 @@
 "stato": "in osservazione"
 },
 {
-"t": "NU",
-"nome": "Nu Holdings Ltd.",
+"t": "LDO.MI",
+"nome": "LEONARDO",
 "conv": 43.0,
-"prezzo": 12.91,
-"dal_max": -31.2,
-"perf": -25.8,
-"salita": 60.0,
-"perdita": 28.0,
+"prezzo": 51.96,
+"dal_max": -19.1,
+"perf": 13.7,
+"salita": 59.0,
+"perdita": 25.0,
 "affid": "🟡 Media",
-"settore": "Banking",
-"perche": "qualità del business 63/100 · ✅ conti che tengono · ROIC 6% · in saldo: 31% sotto il massimo dell'anno · ricavi 3 anni +49%/anno",
+"settore": "Industrials",
+"perche": "qualità nella media 60/100 · ✅ conti che tengono · in saldo: 19% sotto il massimo dell'anno · ultimo anno +14%",
 "stato": "in osservazione"
 },
 {
@@ -410,17 +438,17 @@
 "stato": "in osservazione"
 },
 {
-"t": "LDO.MI",
-"nome": "LEONARDO",
+"t": "NU",
+"nome": "Nu Holdings Ltd.",
 "conv": 43.0,
-"prezzo": 52.18,
-"dal_max": -18.8,
-"perf": 13.0,
-"salita": 61.0,
-"perdita": 22.0,
+"prezzo": 12.91,
+"dal_max": -31.2,
+"perf": -25.8,
+"salita": 60.0,
+"perdita": 28.0,
 "affid": "🟡 Media",
-"settore": "Industrials",
-"perche": "qualità nella media 60/100 · ✅ conti che tengono · in saldo: 19% sotto il massimo dell'anno · ultimo anno +13%",
+"settore": "Banking",
+"perche": "qualità del business 63/100 · ✅ conti che tengono · ROIC 6% · in saldo: 31% sotto il massimo dell'anno · ricavi 3 anni +49%/anno",
 "stato": "in osservazione"
 },
 {
@@ -440,7 +468,7 @@
 {
 "t": "ONON",
 "nome": "On Holding AG",
-"conv": 40.0,
+"conv": 39.0,
 "prezzo": 31.79,
 "dal_max": -37.2,
 "perf": -27.7,
