@@ -4284,5 +4284,80 @@
 "giorni": null
 }
 }
+},
+{
+"episodio": "short:AXON:2026-09-15",
+"ticker": "AXON",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-09-25 01:29",
+"data": "2026-09-24 22:29",
+"prezzo": 445.0,
+"conv": 66,
+"prob_gain": 50,
+"prob_loss": 22,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-09-25",
+"soglie": {
+"media50": 542.257,
+"media20": 503.415,
+"quattro_atr": 548.9374,
+"meta_caduta": 545.36,
+"bollinger": 614.3455,
+"consigliata": 542.257
+},
+"stop": 393.0313,
+"atr": 25.9844,
+"res": {
+"7g": -7.03,
+"30g": -4.93,
+"soglia": -4.93
+},
+"soglie_contaminate": {
+"media50": 542.257,
+"media20": 503.415,
+"quattro_atr": 548.9374,
+"meta_caduta": 545.36,
+"bollinger": 614.3455,
+"consigliata": 542.257
+},
+"soglie_ricalcolate_il": "2026-09-25 01:30",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 1,
+"res_soglia": {
+"media50": {
+"ret": -4.93,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -4.93,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -4.93,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -4.93,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -4.93,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -4.93,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
