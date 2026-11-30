@@ -29451,7 +29451,8 @@
 "atr": 20.5092,
 "res": {
 "7g": -14.92
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:LSTR:2026-10-29",
@@ -29481,7 +29482,8 @@
 "atr": 6.1816,
 "res": {
 "7g": 8.07
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:LPLA:2026-10-29",
@@ -29511,7 +29513,8 @@
 "atr": 12.3461,
 "res": {
 "7g": 10.38
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:CHRW:2026-10-29",
@@ -29541,7 +29544,8 @@
 "atr": 5.8028,
 "res": {
 "7g": 1.92
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:EDU:2026-10-29",
@@ -29571,7 +29575,8 @@
 "atr": 1.8701,
 "res": {
 "7g": 6.41
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "long:FFIV:2026-10-29",
@@ -29841,7 +29846,8 @@
 "atr": 1.5158,
 "res": {
 "7g": 4.24
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "long:AA:2026-10-20",
@@ -29901,7 +29907,8 @@
 "atr": 1.4916,
 "res": {
 "7g": 3.63
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:VALE:2026-10-26",
@@ -29931,7 +29938,8 @@
 "atr": 0.379,
 "res": {
 "7g": -1.13
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:EEFT:2026-10-28",
@@ -29980,7 +29988,41 @@
 "stop": 70.4767,
 "atr": 1.9316,
 "res": {
-"7g": 4.17
+"7g": 4.17,
+"30g": 2.87,
+"soglia": 8.23
+},
+"res_soglia": {
+"media50": {
+"ret": 8.23,
+"toccato": true,
+"giorni": 11
+},
+"media20": {
+"ret": 1.83,
+"toccato": true,
+"giorni": 6
+},
+"quattro_atr": {
+"ret": 10.39,
+"toccato": true,
+"giorni": 12
+},
+"meta_caduta": {
+"ret": 7.94,
+"toccato": true,
+"giorni": 11
+},
+"bollinger": {
+"ret": 8.3,
+"toccato": true,
+"giorni": 11
+},
+"consigliata": {
+"ret": 8.23,
+"toccato": true,
+"giorni": 11
+}
 }
 },
 {
@@ -30011,7 +30053,8 @@
 "atr": 1.0571,
 "res": {
 "7g": -7.83
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:FTNT:2026-10-29",
@@ -30041,7 +30084,8 @@
 "atr": 9.9726,
 "res": {
 "7g": -8.92
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:GOOG:2026-10-29",
@@ -30071,7 +30115,8 @@
 "atr": 10.4666,
 "res": {
 "7g": -1.81
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:GOOGL:2026-10-29",
@@ -30101,7 +30146,8 @@
 "atr": 10.676,
 "res": {
 "7g": -2.26
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:SCI:2026-10-29",
@@ -30131,7 +30177,8 @@
 "atr": 2.3954,
 "res": {
 "7g": 5.83
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:ALNY:2026-10-29",
@@ -30321,7 +30368,8 @@
 "atr": 20.585,
 "res": {
 "7g": -13.91
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:FTNT:2026-10-29",
@@ -30351,7 +30399,8 @@
 "atr": 9.9726,
 "res": {
 "7g": -13.43
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:GOOG:2026-10-29",
@@ -30381,7 +30430,8 @@
 "atr": 10.4672,
 "res": {
 "7g": 1.15
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "long:DUOL:2026-08-16",
@@ -30442,7 +30492,8 @@
 },
 "soglie_ricalcolate_il": "2026-10-30 02:58",
 "taglio_corretto": true,
-"soglie_ritardo_giorni": 1
+"soglie_ritardo_giorni": 1,
+"res_soglia": {}
 },
 {
 "episodio": "short:BA:2026-10-27",
@@ -30472,7 +30523,8 @@
 "atr": 6.1309,
 "res": {
 "7g": 0.09
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:TFII:2026-10-30",
@@ -30502,7 +30554,8 @@
 "atr": 4.4619,
 "res": {
 "7g": 1.2
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:CACC:2026-10-30",
@@ -30532,7 +30585,8 @@
 "atr": 23.7115,
 "res": {
 "7g": 13.13
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:TWLO:2026-10-30",
@@ -30562,7 +30616,8 @@
 "atr": 18.2368,
 "res": {
 "7g": 0.73
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:SCI:2026-10-29",
@@ -30603,7 +30658,8 @@
 },
 "soglie_ricalcolate_il": "2026-10-30 16:27",
 "taglio_corretto": true,
-"soglie_ritardo_giorni": 1
+"soglie_ritardo_giorni": 1,
+"res_soglia": {}
 },
 {
 "episodio": "long:KGC:2026-08-16",
@@ -30773,7 +30829,8 @@
 "atr": 3.7002,
 "res": {
 "7g": 1.49
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "long:FFIV:2026-10-29",
@@ -30985,7 +31042,8 @@
 "soglie_ritardo_giorni": 2,
 "res": {
 "7g": 12.81
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:TFII:2026-10-30",
@@ -38548,7 +38606,8 @@
 "consigliata": 29.3609
 },
 "stop": 17.7195,
-"atr": 1.9402
+"atr": 1.9402,
+"res": {}
 },
 {
 "episodio": "short:ERO:2026-11-28",
@@ -38575,6 +38634,7 @@
 "consigliata": 29.3609
 },
 "stop": 17.7195,
-"atr": 1.9402
+"atr": 1.9402,
+"res": {}
 }
 ]
