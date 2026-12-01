@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:NVO:2026-09-22",
-"ticker": "NVO",
-"kind": "short",
-"evento": "fine_osservazione",
-"scritto_il": "2026-09-25 01:29",
-"data": "2026-09-25 01:25",
-"prezzo": 38.62,
-"conv": 57,
-"prob_gain": 52,
-"prob_loss": 12,
-"reliab": "🟡 Media",
-"mkt": 0.3497,
-"fonte": "osservazione",
-"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
-"dovuto_il": "2026-09-25",
-"soglie": {
-"media50": 46.0538,
-"media20": 43.5055,
-"quattro_atr": 43.9103,
-"meta_caduta": 45.115,
-"bollinger": 49.0455,
-"consigliata": 43.9103
-},
-"stop": 35.9749,
-"atr": 1.3226,
-"res": {
-"7g": -3.6,
-"30g": 1.05,
-"soglia": 1.05
-},
-"res_soglia": {
-"media50": {
-"ret": 1.05,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": 1.05,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": 1.05,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 1.05,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 1.05,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": 1.05,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:PLNT:2026-09-22",
 "ticker": "PLNT",
 "kind": "short",
@@ -39308,5 +39244,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "long:NVDA:2026-11-20",
+"ticker": "NVDA",
+"kind": "long",
+"evento": "fine_osservazione",
+"scritto_il": "2026-12-02 00:12",
+"data": "2026-12-02 00:10",
+"prezzo": 156.67,
+"conv": 77,
+"prob_gain": 49,
+"prob_loss": 9,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 7 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-12-02",
+"soglie": {
+"media50": 199.4688,
+"media20": 164.445,
+"quattro_atr": 205.0255,
+"meta_caduta": 197.955,
+"bollinger": 202.9824,
+"consigliata": 199.4688
+},
+"stop": 132.4922,
+"atr": 12.0889
 }
 ]
