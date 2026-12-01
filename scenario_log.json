@@ -19066,7 +19066,10 @@
 "conv": 68,
 "res": {
 "osservazione|7g": -11.83,
-"promozione|7g": -2.18
+"promozione|7g": -2.18,
+"osservazione|30g": 17.54,
+"promozione|30g": 30.4,
+"conferma|30g": 33.31
 },
 "passaggi": {
 "osservazione": {
@@ -19128,7 +19131,10 @@
 "conv": 60,
 "res": {
 "osservazione|7g": -10.95,
-"promozione|7g": -10.01
+"promozione|7g": -10.01,
+"osservazione|30g": -3.21,
+"promozione|30g": -2.18,
+"conferma|30g": 8.7
 },
 "passaggi": {
 "osservazione": {
@@ -19190,7 +19196,10 @@
 "conv": 58,
 "res": {
 "osservazione|7g": -8.05,
-"promozione|7g": -7.83
+"promozione|7g": -7.83,
+"osservazione|30g": -5.99,
+"promozione|30g": -5.77,
+"conferma|30g": 2.23
 },
 "passaggi": {
 "osservazione": {
@@ -19252,7 +19261,10 @@
 "conv": 71,
 "res": {
 "osservazione|7g": -5.5,
-"promozione|7g": -1.13
+"promozione|7g": -1.13,
+"osservazione|30g": -13.92,
+"promozione|30g": -9.94,
+"conferma|30g": -8.91
 },
 "passaggi": {
 "osservazione": {
@@ -19419,7 +19431,13 @@
 },
 "res": {
 "osservazione|7g": -5.18,
-"promozione|7g": -7.83
+"promozione|7g": -7.83,
+"osservazione|30g": -3.07,
+"promozione|30g": -5.77,
+"conferma|30g": 2.23,
+"osservazione|bersaglio": -3.07,
+"promozione|bersaglio": -5.77,
+"conferma|bersaglio": 2.23
 }
 },
 {
@@ -19443,7 +19461,10 @@
 "conv": 64,
 "res": {
 "osservazione|7g": 1.3,
-"promozione|7g": 0.09
+"promozione|7g": 0.09,
+"osservazione|30g": 0.25,
+"promozione|30g": -0.94,
+"conferma|30g": -1.04
 },
 "passaggi": {
 "osservazione": {
@@ -23290,8 +23311,8 @@
 "obs_date": "2026-11-17",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 29.479999542236328,
+"conf_date": "2026-11-30",
 "target": null,
 "stop": null,
 "reliab": null,
@@ -23331,8 +23352,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-11-30",
+"prezzo": 29.479999542236328,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -23352,15 +23373,18 @@
 "obs_date": "2026-10-28",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 30.010000228881836,
+"conf_date": "2026-11-30",
 "target": null,
 "stop": null,
 "reliab": null,
 "prob_gain": null,
 "prob_loss": null,
 "conv": 64,
-"res": {},
+"res": {
+"osservazione|7g": -5.72,
+"promozione|7g": -7.51
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-10-07 16:45",
@@ -23390,8 +23414,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-11-30",
+"prezzo": 30.010000228881836,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -23419,7 +23443,10 @@
 "prob_gain": null,
 "prob_loss": null,
 "conv": 58,
-"res": {},
+"res": {
+"osservazione|7g": 2.99,
+"promozione|7g": 3.62
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-09-17 17:18",
@@ -23514,7 +23541,11 @@
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"anticipo|7g": 6.09,
+"osservazione|7g": 3.59,
+"promozione|7g": 15.83
+}
 },
 {
 "ticker": "SAH",
