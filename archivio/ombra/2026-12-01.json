@@ -54,5 +54,47 @@
 "retroattiva": false,
 "atr_pct": 8.6259,
 "ora": "2026-12-01 04:21"
+},
+{
+"id": "2026-12-01:long:ACAD:sistema_di_prima",
+"giorno": "2026-12-01",
+"metodo": "sistema_di_prima",
+"kind": "long",
+"ticker": "ACAD",
+"nome": "ACADIA PHARMACEUTICALS INC.",
+"prezzo": 17.790000915527344,
+"profilo": "2026-12-01:long:ACAD:crollato_nell_anno",
+"origine_viva": "scartata:crollato_nell_anno",
+"retroattiva": false,
+"atr_pct": 4.9793,
+"ora": "2026-12-01 23:15"
+},
+{
+"id": "2026-12-01:short:BMED.MI:sistema_corretto",
+"giorno": "2026-12-01",
+"metodo": "sistema_corretto",
+"kind": "short",
+"ticker": "BMED.MI",
+"nome": "BMED.MI",
+"prezzo": 21.6200008392334,
+"profilo": "2026-12-01:short:BMED.MI:rischio_rendimento",
+"origine_viva": "scartata:rischio_rendimento",
+"retroattiva": false,
+"atr_pct": 2.5743,
+"ora": "2026-12-01 23:15"
+},
+{
+"id": "2026-12-01:short:XLE:vicino_massimi",
+"giorno": "2026-12-01",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "XLE",
+"nome": "XLE",
+"prezzo": 63.09000015258789,
+"profilo": "2026-12-01:short:XLE:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.3273,
+"ora": "2026-12-01 23:15"
 }
 ]
