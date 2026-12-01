@@ -4830,5 +4830,37 @@
 "auto": true,
 "notified": false,
 "entry_check": "2026-11-29"
+},
+"ZTO": {
+"kind": "short",
+"added": "2026-12-02",
+"note": "🤖 Promossa il 2026-12-02: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +3.4% e la convenienza (56) regge.",
+"name": "ZTO",
+"snapshots": [
+{
+"name": "ZTO",
+"price": 20.4,
+"rsi": 52.3043,
+"dd_high": -21.1747,
+"occasione": 21,
+"convenienza": 67,
+"prob_gain": 46,
+"prob_loss": 1,
+"exp_ret": -0.6,
+"gain": -1.5804,
+"reliab": "🟢 Alta",
+"target": 20.0776,
+"stop": 19.4188,
+"date": "2026-12-02 00:09"
+}
+],
+"entry_price": 20.4,
+"entry_target": 20.0776,
+"entry_stop": 19.4188,
+"entry_conv": 67,
+"entry_date": "2026-12-02 00:09",
+"entry_src": "scatto",
+"max_price": 20.4,
+"max_date": "2026-12-02 00:09"
 }
 }
