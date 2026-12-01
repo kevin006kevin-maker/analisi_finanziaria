@@ -738,155 +738,6 @@
 },
 "incasso_notified": true
 },
-"SMCI": {
-"kind": "long",
-"added": "2026-07-30",
-"note": "🤖 Promossa il 2026-07-30: dopo 9 giorni di Borsa di osservazione il prezzo è risalito di +6.3% e la convenienza (65) regge.",
-"name": "SMCI",
-"snapshots": [
-{
-"name": "Super Micro Computer, Inc.",
-"price": 23.76,
-"rsi": 38.1389,
-"dd_high": -52.641,
-"occasione": null,
-"convenienza": 61,
-"prob_gain": 39,
-"prob_loss": 52,
-"exp_ret": -19.4,
-"gain": -19.4,
-"reliab": "🔴 Bassa",
-"target": 33.8852,
-"stop": 18.8378,
-"date": "2026-11-28 00:47"
-},
-{
-"name": "Super Micro Computer Inc",
-"price": 23.76,
-"rsi": 38.1389,
-"dd_high": -52.641,
-"occasione": 95,
-"convenienza": 70,
-"prob_gain": 62,
-"prob_loss": 30,
-"exp_ret": 26.4,
-"gain": 26.4,
-"reliab": "🔴 Bassa",
-"target": 33.8852,
-"stop": 18.8378,
-"date": "2026-11-28 08:40"
-},
-{
-"name": "Super Micro Computer, Inc.",
-"price": 23.76,
-"rsi": 38.1389,
-"dd_high": -52.641,
-"occasione": null,
-"convenienza": 61,
-"prob_gain": 39,
-"prob_loss": 52,
-"exp_ret": -19.4,
-"gain": -19.4,
-"reliab": "🔴 Bassa",
-"target": 33.8852,
-"stop": 18.8378,
-"date": "2026-11-28 23:37"
-},
-{
-"name": "Super Micro Computer Inc",
-"price": 23.76,
-"rsi": 38.1389,
-"dd_high": -52.641,
-"occasione": 95,
-"convenienza": 70,
-"prob_gain": 62,
-"prob_loss": 30,
-"exp_ret": 26.4,
-"gain": 26.4,
-"reliab": "🔴 Bassa",
-"target": 33.8852,
-"stop": 18.8378,
-"date": "2026-11-29 04:20"
-},
-{
-"name": "Super Micro Computer, Inc.",
-"price": 23.76,
-"rsi": 38.1389,
-"dd_high": -52.641,
-"occasione": null,
-"convenienza": 61,
-"prob_gain": 39,
-"prob_loss": 52,
-"exp_ret": -19.4,
-"gain": -19.4,
-"reliab": "🔴 Bassa",
-"target": 33.8852,
-"stop": 18.8378,
-"date": "2026-11-29 21:53"
-},
-{
-"name": "Super Micro Computer Inc",
-"price": 23.76,
-"rsi": 38.1389,
-"dd_high": -52.641,
-"occasione": 95,
-"convenienza": 70,
-"prob_gain": 62,
-"prob_loss": 30,
-"exp_ret": 26.4,
-"gain": 26.4,
-"reliab": "🔴 Bassa",
-"target": 33.8852,
-"stop": 18.8378,
-"date": "2026-11-30 03:44"
-},
-{
-"name": "Super Micro Computer, Inc.",
-"price": 23.78,
-"rsi": 38.2067,
-"dd_high": -52.6012,
-"occasione": null,
-"convenienza": 60,
-"prob_gain": 37,
-"prob_loss": 55,
-"exp_ret": -24.4,
-"gain": -24.4,
-"reliab": "🔴 Bassa",
-"target": 33.579,
-"stop": 19.0836,
-"date": "2026-12-01 05:15"
-},
-{
-"name": "Super Micro Computer, Inc.",
-"price": 25.625,
-"rsi": 44.2753,
-"dd_high": -48.9237,
-"occasione": null,
-"convenienza": 58,
-"prob_gain": 32,
-"prob_loss": 60,
-"exp_ret": -30.2,
-"gain": -30.2,
-"reliab": "🔴 Bassa",
-"target": 33.2675,
-"stop": 20.9705,
-"date": "2026-12-02 00:09"
-}
-],
-"auto": true,
-"notified": true,
-"entry_price": 25.7,
-"entry_target": 32.494,
-"entry_stop": 20.7668,
-"entry_conv": 66,
-"entry_date": "2026-07-30 06:23",
-"entry_src": "scatto",
-"entry_check": "2026-12-02",
-"max_price": 44.94,
-"max_date": "2026-10-07 22:37",
-"warn_since": "2026-11-17",
-"warn": "in perdita da 86 giorni di Borsa: valuta l'uscita"
-},
 "REPL": {
 "kind": "short",
 "added": "2026-07-31",
@@ -4526,7 +4377,7 @@
 "notified": false,
 "entry_check": "2026-11-30",
 "warn_since": "2026-12-01",
-"warn": "in perdita da 13 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 14 giorni di Borsa: valuta l'uscita"
 },
 "FFIV": {
 "kind": "short",
@@ -4774,7 +4625,7 @@
 "max_price": 64.42,
 "max_date": "2026-12-02 00:10",
 "auto": true,
-"notified": false,
+"notified": true,
 "entry_check": "2026-11-30"
 },
 "ACAD": {
@@ -4860,7 +4711,7 @@
 "notified": false,
 "entry_check": "2026-11-30",
 "warn_since": "2026-12-01",
-"warn": "in perdita da 11 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 12 giorni di Borsa: valuta l'uscita"
 },
 "DT": {
 "kind": "short",
@@ -5109,7 +4960,9 @@
 "max_date": "2026-11-24 08:01",
 "auto": true,
 "notified": false,
-"entry_check": "2026-11-29"
+"entry_check": "2026-11-29",
+"warn_since": "2026-12-02",
+"warn": "in perdita da 5 giorni di Borsa: valuta l'uscita"
 },
 "QQQ": {
 "kind": "short",
@@ -5440,7 +5293,7 @@
 "max_price": 55.45,
 "max_date": "2026-12-02 00:10",
 "auto": true,
-"notified": false,
+"notified": true,
 "entry_check": "2026-11-29"
 },
 "XLK": {
@@ -5523,7 +5376,7 @@
 "max_price": 165.54,
 "max_date": "2026-12-02 00:10",
 "auto": true,
-"notified": false,
+"notified": true,
 "entry_check": "2026-11-29"
 },
 "SPY": {
