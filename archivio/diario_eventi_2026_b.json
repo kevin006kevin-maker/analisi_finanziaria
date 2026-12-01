@@ -4508,5 +4508,69 @@
 "giorni": null
 }
 }
+},
+{
+"episodio": "short:BBT:2026-09-22",
+"ticker": "BBT",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-09-25 01:29",
+"data": "2026-09-25 01:25",
+"prezzo": 28.0,
+"conv": 64,
+"prob_gain": 59,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": 0.3497,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-09-25",
+"soglie": {
+"media50": 31.0626,
+"media20": 30.8095,
+"quattro_atr": 30.9024,
+"meta_caduta": 30.305,
+"bollinger": 33.1497,
+"consigliata": 30.9024
+},
+"stop": 26.5488,
+"atr": 0.7256,
+"res": {
+"7g": 0.82,
+"30g": 8.61,
+"soglia": 8.61
+},
+"res_soglia": {
+"media50": {
+"ret": 8.61,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 8.61,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 8.61,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 8.61,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 8.61,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 8.61,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
