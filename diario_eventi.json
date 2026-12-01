@@ -1,59 +1,5 @@
 [
 {
-"episodio": "short:STMMI.MI:2026-09-20",
-"ticker": "STMMI.MI",
-"kind": "short",
-"evento": "fine_verifica",
-"scritto_il": "2026-09-25 01:29",
-"data": "2026-09-25 01:28",
-"prezzo": 46.15,
-"conv": 63,
-"prob_gain": 49,
-"prob_loss": 12,
-"reliab": "🟡 Media",
-"mkt": null,
-"fonte": "monitoraggio",
-"note": "passati 5 giorni di Borsa dalla promozione",
-"dovuto_il": "2026-09-25",
-"soglie": {
-"media50": null,
-"media20": null,
-"quattro_atr": 53.1283,
-"meta_caduta": 54.81,
-"bollinger": 46.8448,
-"consigliata": 53.1283
-},
-"stop": 42.6609,
-"atr": 1.7446,
-"res": {
-"7g": 5.01,
-"30g": -12.57,
-"soglia": -12.57
-},
-"res_soglia": {
-"quattro_atr": {
-"ret": -12.57,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -12.57,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 1.51,
-"toccato": true,
-"giorni": 4
-},
-"consigliata": {
-"ret": -12.57,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:ZTO:2026-09-22",
 "ticker": "ZTO",
 "kind": "short",
@@ -38625,5 +38571,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:ARWR:2026-11-10",
+"ticker": "ARWR",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-12-01 05:19",
+"data": "2026-12-01 05:16",
+"prezzo": 51.01,
+"conv": 72,
+"prob_gain": 50,
+"prob_loss": 15,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-12-01",
+"soglie": {
+"media50": 57.0672,
+"media20": null,
+"quattro_atr": 62.8711,
+"meta_caduta": 68.675,
+"bollinger": 62.3343,
+"consigliata": 57.0672
+},
+"stop": 45.0794,
+"atr": 2.9653
 }
 ]
