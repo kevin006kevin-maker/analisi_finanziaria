@@ -19563,7 +19563,15 @@
 "res": {
 "anticipo|7g": -0.86,
 "osservazione|7g": -7.51,
-"promozione|7g": 4.62
+"promozione|7g": 4.62,
+"anticipo|30g": 0.13,
+"osservazione|30g": -6.59,
+"promozione|30g": 5.66,
+"conferma|30g": 5.78,
+"anticipo|bersaglio": 0.13,
+"osservazione|bersaglio": -6.59,
+"promozione|bersaglio": 5.66,
+"conferma|bersaglio": 5.78
 }
 },
 {
@@ -23435,8 +23443,8 @@
 "obs_date": "2026-09-23",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 24.309999465942383,
+"conf_date": "2026-12-01",
 "target": null,
 "stop": null,
 "reliab": null,
@@ -23476,8 +23484,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-01",
+"prezzo": 24.309999465942383,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -23495,8 +23503,8 @@
 "obs_date": "2026-11-10",
 "pre_price": 48.08,
 "pre_date": "2026-11-11",
-"conf_price": null,
-"conf_date": null,
+"conf_price": 53.959999084472656,
+"conf_date": "2026-12-01",
 "target": 58.5032,
 "stop": 38.0681,
 "reliab": "🔴 Bassa",
@@ -23532,12 +23540,12 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-01",
+"prezzo": 53.959999084472656,
+"conv": 67,
+"prob_gain": 45,
+"prob_loss": 19,
+"reliab": "🟡 Media",
 "mkt": null
 }
 },
@@ -23602,7 +23610,11 @@
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"anticipo|7g": -5.62,
+"osservazione|7g": -8.9,
+"promozione|7g": -2.61
+}
 },
 {
 "ticker": "BKD",
