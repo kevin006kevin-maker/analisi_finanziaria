@@ -1,25 +1,5 @@
 [
 {
-"episodio": "short:WHLR:2026-09-24",
-"ticker": "WHLR",
-"kind": "short",
-"evento": "salita_2pct",
-"scritto_il": "2026-09-25 15:44",
-"data": "2026-09-25 15:41",
-"prezzo": 4.5419,
-"conv": 55,
-"prob_gain": 52,
-"prob_loss": 37,
-"reliab": "🔴 Bassa",
-"mkt": -0.0176,
-"fonte": "osservazione",
-"note": "prezzo salito di almeno il 2% da 3.74",
-"dovuto_il": null,
-"soglie": null,
-"stop": null,
-"atr": null
-},
-{
 "episodio": "short:ACAD:2026-09-25",
 "ticker": "ACAD",
 "kind": "short",
@@ -39155,5 +39135,25 @@
 },
 "stop": 18.6556,
 "atr": 1.6972
+},
+{
+"episodio": "short:DT:2026-11-04",
+"ticker": "DT",
+"kind": "short",
+"evento": "salita_2pct",
+"scritto_il": "2026-12-02 19:15",
+"data": "2026-12-02 19:14",
+"prezzo": 49.29,
+"conv": 59,
+"prob_gain": 54,
+"prob_loss": 11,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "prezzo salito di almeno il 2% da 47.03",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
 }
 ]
