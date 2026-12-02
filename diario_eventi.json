@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:TRT:2026-09-24",
-"ticker": "TRT",
-"kind": "short",
-"evento": "ingresso_anticipo",
-"scritto_il": "2026-09-25 15:43",
-"data": "2026-09-25 15:41",
-"prezzo": 6.49,
-"conv": 72,
-"prob_gain": 52,
-"prob_loss": 26,
-"reliab": "🔴 Bassa",
-"mkt": -0.0176,
-"fonte": "osservazione",
-"note": "pre-segnale diventato solido",
-"dovuto_il": null,
-"soglie": {
-"media50": 10.3838,
-"media20": 10.139,
-"quattro_atr": 10.6353,
-"meta_caduta": 9.085,
-"bollinger": 12.5851,
-"consigliata": 10.3838
-},
-"stop": 4.4173,
-"atr": 1.0363,
-"res": {
-"7g": -5.39,
-"30g": -18.49,
-"soglia": -18.49
-},
-"res_soglia": {
-"media50": {
-"ret": -18.49,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -18.49,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -18.49,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -18.49,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -18.49,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -18.49,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:WHLR:2026-09-24",
 "ticker": "WHLR",
 "kind": "short",
@@ -39192,5 +39128,32 @@
 },
 "stop": 13.7703,
 "atr": 0.6098
+},
+{
+"episodio": "short:ERO:2026-11-28",
+"ticker": "ERO",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-12-02 19:13",
+"data": "2026-12-02 19:13",
+"prezzo": 22.05,
+"conv": 73,
+"prob_gain": 49,
+"prob_loss": 20,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 31.0594,
+"media20": 25.8615,
+"quattro_atr": 28.8388,
+"meta_caduta": 30.245,
+"bollinger": 33.5046,
+"consigliata": 28.8388
+},
+"stop": 18.6556,
+"atr": 1.6972
 }
 ]
