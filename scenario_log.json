@@ -19595,7 +19595,10 @@
 "conv": 61,
 "res": {
 "osservazione|7g": 17.14,
-"promozione|7g": 15.94
+"promozione|7g": 15.94,
+"osservazione|30g": 14.29,
+"promozione|30g": 13.13,
+"conferma|30g": -2.43
 },
 "passaggi": {
 "osservazione": {
@@ -19657,7 +19660,10 @@
 "conv": 64,
 "res": {
 "osservazione|7g": 0.29,
-"promozione|7g": 1.47
+"promozione|7g": 1.47,
+"osservazione|30g": 2.64,
+"promozione|30g": 3.84,
+"conferma|30g": 2.34
 },
 "passaggi": {
 "osservazione": {
@@ -19756,7 +19762,15 @@
 "res": {
 "anticipo|7g": 1.97,
 "osservazione|7g": 0.86,
-"promozione|7g": 0.71
+"promozione|7g": 0.71,
+"anticipo|30g": -2.36,
+"osservazione|30g": -3.43,
+"promozione|30g": -3.57,
+"conferma|30g": -4.25,
+"anticipo|bersaglio": -2.36,
+"osservazione|bersaglio": -3.43,
+"promozione|bersaglio": -3.57,
+"conferma|bersaglio": -4.25
 }
 },
 {
@@ -19817,7 +19831,15 @@
 "res": {
 "anticipo|7g": 7.24,
 "osservazione|7g": 6.91,
-"promozione|7g": 5.34
+"promozione|7g": 5.34,
+"anticipo|30g": 4.47,
+"osservazione|30g": 4.16,
+"promozione|30g": 2.62,
+"conferma|30g": -2.58,
+"anticipo|bersaglio": 4.47,
+"osservazione|bersaglio": 4.16,
+"promozione|bersaglio": 2.62,
+"conferma|bersaglio": -2.58
 }
 },
 {
@@ -19878,7 +19900,14 @@
 "res": {
 "anticipo|7g": 20.73,
 "osservazione|7g": 20.73,
-"promozione|7g": 8.37
+"promozione|7g": 8.37,
+"anticipo|30g": 18.57,
+"osservazione|30g": 18.57,
+"promozione|30g": 6.43,
+"conferma|30g": -1.78,
+"anticipo|bersaglio": 12.81,
+"osservazione|bersaglio": 12.81,
+"promozione|bersaglio": 1.26
 }
 },
 {
@@ -23564,8 +23593,8 @@
 "obs_date": "2026-09-18",
 "pre_price": 63.66,
 "pre_date": "2026-09-21",
-"conf_price": null,
-"conf_date": null,
+"conf_price": 58.474998474121094,
+"conf_date": "2026-12-02",
 "target": 62.523,
 "stop": 54.8334,
 "reliab": "🟡 Media",
@@ -23601,12 +23630,12 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-02",
+"prezzo": 58.474998474121094,
+"conv": 72,
+"prob_gain": 50,
+"prob_loss": 10,
+"reliab": "🟡 Media",
 "mkt": null
 }
 },
@@ -23635,7 +23664,10 @@
 "prob_gain": null,
 "prob_loss": null,
 "conv": 56,
-"res": {},
+"res": {
+"osservazione|7g": -5.75,
+"promozione|7g": -2.66
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-10-11 08:25",
@@ -23730,7 +23762,10 @@
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"osservazione|7g": -1.92,
+"promozione|7g": 4.69
+}
 },
 {
 "ticker": "NVDA",
@@ -23787,7 +23822,11 @@
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"anticipo|7g": -17.51,
+"osservazione|7g": -17.51,
+"promozione|7g": -1.97
+}
 },
 {
 "ticker": "VEA",
