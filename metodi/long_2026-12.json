@@ -3,6 +3,90 @@
 "mese": "2026-12",
 "versione": 1,
 "metodi": {
+"bassa_volatilita": [
+[
+"2026-12-01",
+"FNF",
+"Fidelity National Financial, Inc.",
+44.63,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+10.88
+]
+],
+"forza_relativa": [
+[
+"2026-12-01",
+"WDC",
+"WESTERN DIGITAL CORPORATION",
+321.63,
+"scartata:troppi_dello_stesso_settore",
+0,
+null,
+null,
+null,
+null,
+34.5
+]
+],
+"ombra_regole_nuove": [
+[
+"2026-12-02",
+"DIA",
+"DIA",
+513.27,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+6.25
+],
+[
+"2026-12-02",
+"SPY",
+"SPY",
+740.46,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+7.33
+],
+[
+"2026-12-02",
+"VOO",
+"VOO",
+680.695,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+7.24
+],
+[
+"2026-12-02",
+"VTI",
+"VTI",
+365.26,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+7.16
+]
+],
 "qualita": [
 [
 "2026-12-01",
@@ -29,6 +113,101 @@ null,
 null,
 null,
 34.5
+],
+[
+"2026-12-02",
+"MDB",
+"MongoDB, Inc.",
+279.3,
+"scartata:crollato_nell_anno",
+0,
+null,
+null,
+null,
+null,
+32.7
+],
+[
+"2026-12-02",
+"NCLH",
+"Norwegian Cruise Line Holdings Ltd",
+19.355,
+"scartata:convenienza_sotto_cancello",
+0,
+null,
+null,
+null,
+null,
+17.6
+],
+[
+"2026-12-02",
+"NEM",
+"NEWMONT CORPORATION",
+107.95,
+"scartata:troppi_dello_stesso_settore",
+0,
+null,
+null,
+null,
+null,
+17.15
+],
+[
+"2026-12-02",
+"PBR-A",
+"PETROBRAS - PETROLEO BRASILEIRO SA",
+14.99,
+"comprata:ingresso_anticipo",
+0,
+null,
+null,
+null,
+null,
+16.27
+]
+],
+"qualita_forza": [
+[
+"2026-12-01",
+"WDC",
+"WESTERN DIGITAL CORPORATION",
+321.63,
+"scartata:troppi_dello_stesso_settore",
+0,
+null,
+null,
+null,
+null,
+34.5
+]
+],
+"sistema_corretto": [
+[
+"2026-12-02",
+"BCE",
+"BCE Inc",
+21.605,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+9.51
+],
+[
+"2026-12-02",
+"PBR-A",
+"PETROBRAS - PETROLEO BRASILEIRO SA",
+14.99,
+"comprata:ingresso_anticipo",
+0,
+null,
+null,
+null,
+null,
+16.27
 ]
 ],
 "sistema_di_prima": [
@@ -57,6 +236,49 @@ null,
 null,
 null,
 22.62
+],
+[
+"2026-12-02",
+"PBR-A",
+"PETROBRAS - PETROLEO BRASILEIRO SA",
+14.99,
+"comprata:ingresso_anticipo",
+0,
+null,
+null,
+null,
+null,
+16.27
+]
+],
+"sistema_vero": [
+[
+"2026-12-02",
+"PBR-A",
+"PETROBRAS - PETROLEO BRASILEIRO SA",
+14.99,
+"comprata:ingresso_anticipo",
+0,
+null,
+null,
+null,
+null,
+16.27
+]
+],
+"trend_template": [
+[
+"2026-12-02",
+"NCLH",
+"Norwegian Cruise Line Holdings Ltd",
+19.355,
+"scartata:convenienza_sotto_cancello",
+0,
+null,
+null,
+null,
+null,
+17.6
 ]
 ],
 "vicino_massimi": [
@@ -72,9 +294,35 @@ null,
 null,
 null,
 26.51
+],
+[
+"2026-12-02",
+"IWM",
+"IWM",
+277.07,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+7.7
+],
+[
+"2026-12-02",
+"XLE",
+"State Street Energy Select Sect",
+63.865,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+9.05
 ]
 ]
 },
 "universo": {},
-"aggiornato": "2026-12-01 23:17"
+"aggiornato": "2026-12-02 18:18"
 }
