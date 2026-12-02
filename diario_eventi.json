@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:CAR:2026-09-22",
-"ticker": "CAR",
-"kind": "short",
-"evento": "fine_osservazione",
-"scritto_il": "2026-09-25 01:30",
-"data": "2026-09-25 01:25",
-"prezzo": 103.54,
-"conv": 64,
-"prob_gain": 47,
-"prob_loss": 23,
-"reliab": "🔴 Bassa",
-"mkt": 0.3497,
-"fonte": "osservazione",
-"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
-"dovuto_il": "2026-09-25",
-"soglie": {
-"media50": 140.1216,
-"media20": 127.672,
-"quattro_atr": 127.5856,
-"meta_caduta": 134.93,
-"bollinger": 153.7375,
-"consigliata": 127.5856
-},
-"stop": 91.5172,
-"atr": 6.0114,
-"res": {
-"7g": 7.48,
-"30g": -1.45,
-"soglia": -1.45
-},
-"res_soglia": {
-"media50": {
-"ret": -1.45,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -1.45,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -1.45,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -1.45,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -1.45,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -1.45,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "long:PCG:2026-08-31",
 "ticker": "PCG",
 "kind": "long",
@@ -39244,5 +39180,32 @@
 "stop": 18.4945,
 "atr": 1.7677,
 "res": {}
+},
+{
+"episodio": "short:UNF:2026-12-02",
+"ticker": "UNF",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-12-02 19:11",
+"data": "2026-12-02 19:11",
+"prezzo": 215.205,
+"conv": 73,
+"prob_gain": 46,
+"prob_loss": 3,
+"reliab": "🟡 Media",
+"mkt": -1.9826,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 249.4625,
+"media20": 233.7542,
+"quattro_atr": 257.0753,
+"meta_caduta": 248.2475,
+"bollinger": 249.6897,
+"consigliata": 249.4625
+},
+"stop": 194.2698,
+"atr": 10.4676
 }
 ]
