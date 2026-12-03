@@ -1,25 +1,5 @@
 [
 {
-"episodio": "short:ACAD:2026-09-25",
-"ticker": "ACAD",
-"kind": "short",
-"evento": "salita_2pct",
-"scritto_il": "2026-09-26 02:42",
-"data": "2026-09-26 02:36",
-"prezzo": 22.18,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
-"mkt": null,
-"fonte": "osservazione",
-"note": "prezzo salito di almeno il 2% da 20.67",
-"dovuto_il": null,
-"soglie": null,
-"stop": null,
-"atr": null
-},
-{
 "episodio": "short:WYY:2026-09-25",
 "ticker": "WYY",
 "kind": "short",
@@ -39272,5 +39252,32 @@
 },
 "stop": 128.2049,
 "atr": 11.7575
+},
+{
+"episodio": "short:QQQ:2026-11-25",
+"ticker": "QQQ",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-12-03 10:36",
+"data": "2026-12-03 09:56",
+"prezzo": 666.26,
+"conv": 62,
+"prob_gain": 47,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-12-03",
+"soglie": {
+"media50": 701.4118,
+"media20": null,
+"quattro_atr": 742.6486,
+"meta_caduta": 712.96,
+"bollinger": 702.0981,
+"consigliata": 701.4118
+},
+"stop": 628.0657,
+"atr": 19.0972
 }
 ]
