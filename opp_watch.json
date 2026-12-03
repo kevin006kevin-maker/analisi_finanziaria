@@ -3557,26 +3557,7 @@
 "ticker": "LDO.MI",
 "kind": "short",
 "name": "LDO.MI",
-"obs": [
-{
-"date": "2026-11-11 22:55",
-"conv": null,
-"price": 50.62,
-"stale": true
-},
-{
-"date": "2026-11-15 08:48",
-"conv": null,
-"price": 50.1,
-"stale": true
-},
-{
-"date": "2026-11-16 18:25",
-"conv": null,
-"price": 50.53,
-"stale": true
-}
-],
+"obs": [],
 "primo": {
 "date": "2026-09-09 17:00",
 "conv": 64,
@@ -3587,7 +3568,7 @@
 "prob_loss": 6,
 "reliab": "🟡 Media"
 },
-"ripartita": "2026-09-09"
+"ripartita": "2026-12-03"
 },
 "long:DY": {
 "ticker": "DY",
@@ -15452,6 +15433,16 @@
 "mkt": -2.2151,
 "occ": 36,
 "prob_gain": 50,
+"prob_loss": 2,
+"reliab": "🟡 Media"
+},
+{
+"date": "2026-12-03 20:57",
+"conv": 75,
+"price": 200.81,
+"mkt": -3.8283,
+"occ": 49,
+"prob_gain": 55,
 "prob_loss": 2,
 "reliab": "🟡 Media"
 }
