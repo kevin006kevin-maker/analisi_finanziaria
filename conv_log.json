@@ -1,27 +1,6 @@
 [
 {
 "date": "2026-11-23",
-"ticker": "DIA",
-"kind": "short",
-"price": 481.08,
-"conv": 61,
-"factors": {
-"discount": 11.3723,
-"histcheap": 1.04,
-"riskadj": 0.1,
-"ddpen": -3.43,
-"momentum": 8.0417,
-"prob": 54,
-"oversold": -27.0499,
-"rebound": 7.3701,
-"trend": -1.0,
-"relstrength": 0.5712
-},
-"ret_5d": 5.48,
-"ret_21d": null
-},
-{
-"date": "2026-11-23",
 "ticker": "VEA",
 "kind": "short",
 "price": 63.62,
@@ -39167,6 +39146,46 @@
 "rebound": 12.5594,
 "trend": -1.0,
 "relstrength": -0.4483
+},
+"ret_5d": null,
+"ret_21d": null
+},
+{
+"date": "2026-12-03",
+"ticker": "RIG",
+"kind": "long",
+"price": 4.935,
+"conv": 46,
+"factors": {
+"discount": 34.8945,
+"histcheap": 0.84,
+"riskadj": 0.21,
+"ddpen": -20.51,
+"momentum": 1.8887,
+"prob": 27,
+"quality": 47.2,
+"valcheap": -0.0419,
+"trappen": 2
+},
+"ret_5d": null,
+"ret_21d": null
+},
+{
+"date": "2026-12-03",
+"ticker": "CVS",
+"kind": "long",
+"price": 84.975,
+"conv": 41,
+"factors": {
+"discount": 23.1691,
+"histcheap": 0.22,
+"riskadj": 0.31,
+"ddpen": -12.34,
+"momentum": -4.8298,
+"prob": 11,
+"quality": 45.5,
+"valcheap": 0.7649,
+"trappen": 3
 },
 "ret_5d": null,
 "ret_21d": null
