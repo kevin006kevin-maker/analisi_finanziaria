@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:LPLA:2026-09-22",
-"ticker": "LPLA",
-"kind": "short",
-"evento": "promozione",
-"scritto_il": "2026-09-25 20:33",
-"data": "2026-09-25 20:33",
-"prezzo": 316.83,
-"conv": 67,
-"prob_gain": 54,
-"prob_loss": 4,
-"reliab": "🟡 Media",
-"mkt": null,
-"fonte": "promozione",
-"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
-"dovuto_il": null,
-"soglie": {
-"media50": 348.0122,
-"media20": 340.7245,
-"quattro_atr": 365.6258,
-"meta_caduta": 346.755,
-"bollinger": 382.7384,
-"consigliata": 348.0122
-},
-"stop": 292.4321,
-"atr": 12.1989,
-"res": {
-"7g": -0.6,
-"30g": 2.13,
-"soglia": 2.13
-},
-"res_soglia": {
-"media50": {
-"ret": 2.13,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": 2.13,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": 2.13,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 2.13,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 2.13,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": 2.13,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:WYY:2026-09-25",
 "ticker": "WYY",
 "kind": "short",
@@ -39346,5 +39282,32 @@
 },
 "stop": 195.2177,
 "atr": 10.4761
+},
+{
+"episodio": "short:CW:2026-12-03",
+"ticker": "CW",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-12-03 10:33",
+"data": "2026-12-03 10:33",
+"prezzo": 486.995,
+"conv": 74,
+"prob_gain": 47,
+"prob_loss": 4,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 489.9736,
+"media20": null,
+"quattro_atr": 556.3694,
+"meta_caduta": 528.5175,
+"bollinger": 490.0678,
+"consigliata": 489.9736
+},
+"stop": 452.3078,
+"atr": 17.3436
 }
 ]
