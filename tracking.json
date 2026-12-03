@@ -5755,5 +5755,37 @@
 "max_date": "2026-12-02 19:13",
 "auto": true,
 "notified": false
+},
+"CW": {
+"kind": "short",
+"added": "2026-12-03",
+"note": "🤖 Promossa il 2026-12-03: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.0% e la convenienza (56) regge.",
+"name": "CW",
+"snapshots": [
+{
+"name": "CW",
+"price": 479.29,
+"rsi": 52.9741,
+"dd_high": -39.5424,
+"occasione": 27,
+"convenienza": 74,
+"prob_gain": 47,
+"prob_loss": 4,
+"exp_ret": -0.4,
+"gain": 2.229,
+"reliab": "🟡 Media",
+"target": 489.9736,
+"stop": 444.6028,
+"date": "2026-12-03 10:33"
+}
+],
+"entry_price": 479.29,
+"entry_target": 489.9736,
+"entry_stop": 444.6028,
+"entry_conv": 74,
+"entry_date": "2026-12-03 10:33",
+"entry_src": "scatto",
+"max_price": 479.29,
+"max_date": "2026-12-03 10:33"
 }
 }
