@@ -3,6 +3,86 @@
 "mese": "2026-12",
 "versione": 1,
 "metodi": {
+"convenienza_appresa": [
+[
+"2026-12-01",
+"SOXL",
+"SOXL",
+39.6,
+"scartata:convenienza_sotto_cancello",
+1,
+null,
+null,
+null,
+null,
+110.41
+],
+[
+"2026-12-02",
+"ARE",
+"ARE",
+39.985,
+"scartata:punteggio_basso",
+1,
+null,
+null,
+null,
+null,
+18.51
+],
+[
+"2026-12-02",
+"F",
+"F",
+11.723,
+"scartata:punteggio_basso",
+1,
+null,
+null,
+null,
+null,
+13.09
+],
+[
+"2026-12-02",
+"M",
+"M",
+21.275,
+"scartata:punteggio_basso",
+1,
+null,
+null,
+null,
+null,
+23.44
+],
+[
+"2026-12-02",
+"NTAP",
+"NTAP",
+167.51,
+"scartata:punteggio_basso",
+1,
+null,
+null,
+null,
+null,
+26.41
+],
+[
+"2026-12-02",
+"UNF",
+"UniFirst Corporation",
+215.205,
+"comprata:ingresso_osservazione",
+1,
+null,
+null,
+null,
+null,
+19.46
+]
+],
 "forza_relativa": [
 [
 "2026-12-01",
@@ -16,6 +96,34 @@ null,
 null,
 null,
 11.99
+]
+],
+"lezioni_breve": [
+[
+"2026-12-02",
+"AMZN",
+"AMZN",
+261.725,
+"scartata:punteggio_basso",
+1,
+null,
+null,
+null,
+null,
+15.29
+],
+[
+"2026-12-02",
+"G.MI",
+"G.MI",
+44.91,
+"scartata:punteggio_basso",
+1,
+null,
+null,
+null,
+null,
+6.16
 ]
 ],
 "ombra_regole_nuove": [
@@ -178,6 +286,21 @@ null,
 19.46
 ]
 ],
+"qualita_forza": [
+[
+"2026-12-02",
+"UNF",
+"UniFirst Corporation",
+215.205,
+"comprata:ingresso_osservazione",
+0,
+null,
+null,
+null,
+null,
+19.46
+]
+],
 "rimbalzo_grandi": [
 [
 "2026-12-02",
@@ -301,6 +424,19 @@ null,
 null,
 null,
 19.46
+],
+[
+"2026-12-03",
+"QQQ",
+"QQQ",
+666.26,
+"comprata:fine_verifica",
+0,
+null,
+null,
+null,
+null,
+11.47
 ]
 ],
 "trend_template": [
@@ -439,5 +575,5 @@ null,
 ]
 },
 "universo": {},
-"aggiornato": "2026-12-02 18:18"
+"aggiornato": "2026-12-03 09:46"
 }
