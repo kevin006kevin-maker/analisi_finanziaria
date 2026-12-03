@@ -124,5 +124,61 @@
 "retroattiva": false,
 "atr_pct": 3.6398,
 "ora": "2026-10-26 01:47"
+},
+{
+"id": "2026-10-25:long:IWM:lezioni_lungo",
+"giorno": "2026-10-25",
+"metodo": "lezioni_lungo",
+"kind": "long",
+"ticker": "IWM",
+"nome": "IWM",
+"prezzo": 275.75,
+"profilo": "2026-10-25:long:IWM:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": true,
+"atr_pct": 1.3327,
+"ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-25:long:NEM:lezioni_lungo",
+"giorno": "2026-10-25",
+"metodo": "lezioni_lungo",
+"kind": "long",
+"ticker": "NEM",
+"nome": "Newmont Corporation",
+"prezzo": 108.87,
+"profilo": "2026-10-25:long:NEM:ingresso_osservazione",
+"origine_viva": "comprata:ingresso_osservazione",
+"retroattiva": true,
+"atr_pct": 3.6398,
+"ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-25:long:G.MI:convenienza_appresa",
+"giorno": "2026-10-25",
+"metodo": "convenienza_appresa",
+"kind": "long",
+"ticker": "G.MI",
+"nome": "GENERALI",
+"prezzo": 42.099998474121094,
+"profilo": "2026-10-25:long:G.MI:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": true,
+"atr_pct": 1.7435,
+"ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-25:long:NEM:convenienza_appresa",
+"giorno": "2026-10-25",
+"metodo": "convenienza_appresa",
+"kind": "long",
+"ticker": "NEM",
+"nome": "Newmont Corporation",
+"prezzo": 108.87,
+"profilo": "2026-10-25:long:NEM:ingresso_osservazione",
+"origine_viva": "comprata:ingresso_osservazione",
+"retroattiva": true,
+"atr_pct": 3.6398,
+"ora": "2026-12-03 09:39"
 }
 ]
