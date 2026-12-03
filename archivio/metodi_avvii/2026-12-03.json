@@ -1,0 +1,41 @@
+[
+{
+"id": "lezioni_breve",
+"metodo": "lezioni_breve",
+"giorno": "2026-12-03",
+"ora": "2026-12-03 09:45",
+"definito_il": "2026-12-03",
+"regole": [
+"solo nel breve periodo",
+"prezzo almeno 20 $",
+"scambi di almeno 100 milioni di $ al giorno",
+"movimento giornaliero al massimo del 4,75%",
+"sofferenza recente al massimo 20"
+]
+},
+{
+"id": "lezioni_lungo",
+"metodo": "lezioni_lungo",
+"giorno": "2026-12-03",
+"ora": "2026-12-03 09:45",
+"definito_il": "2026-12-03",
+"regole": [
+"solo nel lungo periodo",
+"scostamento dalla media storica al massimo 0,66",
+"prezzo almeno 10 $",
+"scambi di almeno 5 milioni di $ al giorno"
+]
+},
+{
+"id": "convenienza_appresa",
+"metodo": "convenienza_appresa",
+"giorno": "2026-12-03",
+"ora": "2026-12-03 09:45",
+"definito_il": "2026-12-03",
+"regole": [
+"nel 30% più conveniente del giorno",
+"prezzo almeno 10 $",
+"scambi di almeno 5 milioni di $ al giorno"
+]
+}
+]
