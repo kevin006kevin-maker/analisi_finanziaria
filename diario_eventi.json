@@ -1,25 +1,5 @@
 [
 {
-"episodio": "short:WYY:2026-09-25",
-"ticker": "WYY",
-"kind": "short",
-"evento": "salita_2pct",
-"scritto_il": "2026-09-26 02:42",
-"data": "2026-09-26 02:36",
-"prezzo": 11.07,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
-"mkt": null,
-"fonte": "osservazione",
-"note": "prezzo salito di almeno il 2% da 5.47",
-"dovuto_il": null,
-"soglie": null,
-"stop": null,
-"atr": null
-},
-{
 "episodio": "short:MGM:2026-09-24",
 "ticker": "MGM",
 "kind": "short",
@@ -39334,5 +39314,25 @@
 "stop": 628.0657,
 "atr": 19.0972,
 "res": {}
+},
+{
+"episodio": "long:LDO.MI:2026-08-25",
+"ticker": "LDO.MI",
+"kind": "long",
+"evento": "salita_2pct",
+"scritto_il": "2026-12-03 14:35",
+"data": "2026-12-03 14:32",
+"prezzo": 56.11,
+"conv": 33,
+"prob_gain": 59,
+"prob_loss": 24,
+"reliab": "🟡 Media",
+"mkt": -2.2151,
+"fonte": "osservazione",
+"note": "prezzo salito di almeno il 2% da 54.41",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
 }
 ]
