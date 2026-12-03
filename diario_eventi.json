@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:WYY:2026-09-25",
-"ticker": "WYY",
-"kind": "short",
-"evento": "ingresso_osservazione",
-"scritto_il": "2026-09-25 23:49",
-"data": "2026-09-25 23:49",
-"prezzo": 5.47,
-"conv": 73,
-"prob_gain": 57,
-"prob_loss": 22,
-"reliab": "🔴 Bassa",
-"mkt": 0.1436,
-"fonte": "osservazione",
-"note": null,
-"dovuto_il": null,
-"soglie": {
-"media50": 10.584,
-"media20": 10.8825,
-"quattro_atr": 10.1638,
-"meta_caduta": 10.695,
-"bollinger": 13.8811,
-"consigliata": 10.1638
-},
-"stop": 3.1231,
-"atr": 1.1735,
-"res": {
-"7g": 38.39,
-"30g": 25.05,
-"soglia": 25.05
-},
-"res_soglia": {
-"media50": {
-"ret": 25.05,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": 25.05,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": 25.05,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 25.05,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 25.05,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": 25.05,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:ACAD:2026-09-25",
 "ticker": "ACAD",
 "kind": "short",
@@ -39309,5 +39245,32 @@
 },
 "stop": 452.3078,
 "atr": 17.3436
+},
+{
+"episodio": "short:NVDA:2026-11-05",
+"ticker": "NVDA",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-12-03 10:36",
+"data": "2026-12-03 09:56",
+"prezzo": 151.72,
+"conv": 78,
+"prob_gain": 52,
+"prob_loss": 7,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-12-03",
+"soglie": {
+"media50": 197.9258,
+"media20": 161.6965,
+"quattro_atr": 198.7501,
+"meta_caduta": 195.48,
+"bollinger": 195.0386,
+"consigliata": 197.9258
+},
+"stop": 128.2049,
+"atr": 11.7575
 }
 ]
