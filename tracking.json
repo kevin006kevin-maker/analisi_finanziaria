@@ -2664,7 +2664,9 @@
 "urgenza": "incassa",
 "tipo": "sgonfia"
 },
-"incasso_notified": true
+"incasso_notified": true,
+"warn_since": "2026-12-03",
+"warn": "in perdita da 43 giorni di Borsa: valuta l'uscita"
 },
 "JLHL": {
 "kind": "short",
@@ -4204,9 +4206,7 @@
 "max_date": "2026-11-10 12:45",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-03",
-"warn_since": "2026-12-03",
-"warn": "in perdita da 27 giorni di Borsa: valuta l'uscita"
+"entry_check": "2026-12-03"
 },
 "MB.MI": {
 "kind": "short",
@@ -4906,7 +4906,9 @@
 "max_date": "2026-11-06 23:23",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-03"
+"entry_check": "2026-12-03",
+"warn_since": "2026-12-03",
+"warn": "in perdita da 20 giorni di Borsa: valuta l'uscita"
 },
 "JBHT": {
 "kind": "short",
