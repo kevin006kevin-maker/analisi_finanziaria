@@ -432,5 +432,47 @@
 "retroattiva": false,
 "atr_pct": 4.8709,
 "ora": "2026-10-15 01:51"
+},
+{
+"id": "2026-10-14:long:SAN:lezioni_lungo",
+"giorno": "2026-10-14",
+"metodo": "lezioni_lungo",
+"kind": "long",
+"ticker": "SAN",
+"nome": "Banco Santander, S.A.",
+"prezzo": 13.385000228881836,
+"profilo": "2026-10-14:long:SAN:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": true,
+"atr_pct": 2.313,
+"ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-14:short:BAC:convenienza_appresa",
+"giorno": "2026-10-14",
+"metodo": "convenienza_appresa",
+"kind": "short",
+"ticker": "BAC",
+"nome": "BAC",
+"prezzo": 53.959999084472656,
+"profilo": "2026-10-14:short:BAC:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": true,
+"atr_pct": 1.9956,
+"ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-14:short:RCUS:convenienza_appresa",
+"giorno": "2026-10-14",
+"metodo": "convenienza_appresa",
+"kind": "short",
+"ticker": "RCUS",
+"nome": "RCUS",
+"prezzo": 22.510000228881836,
+"profilo": "2026-10-14:short:RCUS:convenienza_sotto_cancello",
+"origine_viva": "scartata:convenienza_sotto_cancello",
+"retroattiva": true,
+"atr_pct": 5.466,
+"ora": "2026-12-03 09:39"
 }
 ]
