@@ -334,5 +334,61 @@
 "retroattiva": false,
 "atr_pct": 6.9345,
 "ora": "2026-10-11 22:37"
+},
+{
+"id": "2026-10-10:long:ASTS:lezioni_lungo",
+"giorno": "2026-10-10",
+"metodo": "lezioni_lungo",
+"kind": "long",
+"ticker": "ASTS",
+"nome": "AST SpaceMobile Inc",
+"prezzo": 56.93000030517578,
+"profilo": "2026-10-10:long:ASTS:crollato_nell_anno",
+"origine_viva": "scartata:crollato_nell_anno",
+"retroattiva": true,
+"atr_pct": 7.3218,
+"ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-10:long:VEA:lezioni_lungo",
+"giorno": "2026-10-10",
+"metodo": "lezioni_lungo",
+"kind": "long",
+"ticker": "VEA",
+"nome": "VEA",
+"prezzo": 69.86000061035156,
+"profilo": "2026-10-10:long:VEA:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": true,
+"atr_pct": 1.2177,
+"ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-10:long:BCE:lezioni_lungo",
+"giorno": "2026-10-10",
+"metodo": "lezioni_lungo",
+"kind": "long",
+"ticker": "BCE",
+"nome": "BCE Inc",
+"prezzo": 18.78,
+"profilo": "2026-10-10:long:BCE:ingresso_osservazione",
+"origine_viva": "comprata:ingresso_osservazione",
+"retroattiva": true,
+"atr_pct": 2.5372,
+"ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-10:long:BCE:convenienza_appresa",
+"giorno": "2026-10-10",
+"metodo": "convenienza_appresa",
+"kind": "long",
+"ticker": "BCE",
+"nome": "BCE Inc",
+"prezzo": 18.78,
+"profilo": "2026-10-10:long:BCE:ingresso_osservazione",
+"origine_viva": "comprata:ingresso_osservazione",
+"retroattiva": true,
+"atr_pct": 2.5372,
+"ora": "2026-12-03 09:39"
 }
 ]
