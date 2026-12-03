@@ -40,5 +40,33 @@
 "retroattiva": false,
 "atr_pct": 2.8663,
 "ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-12-03:short:CGON:vicino_massimi",
+"giorno": "2026-12-03",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "CGON",
+"nome": "CGON",
+"prezzo": 84.91000366210938,
+"profilo": "2026-12-03:short:CGON:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 6.6883,
+"ora": "2026-12-03 20:03"
+},
+{
+"id": "2026-12-03:long:EIX:lezioni_lungo",
+"giorno": "2026-12-03",
+"metodo": "lezioni_lungo",
+"kind": "long",
+"ticker": "EIX",
+"nome": "EDISON INTERNATIONAL",
+"prezzo": 64.13999938964844,
+"profilo": "2026-12-03:long:EIX:troppi_dello_stesso_settore",
+"origine_viva": "scartata:troppi_dello_stesso_settore",
+"retroattiva": false,
+"atr_pct": 2.2217,
+"ora": "2026-12-03 20:03"
 }
 ]
