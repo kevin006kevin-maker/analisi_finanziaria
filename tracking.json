@@ -4373,7 +4373,7 @@
 "notified": false,
 "entry_check": "2026-12-02",
 "warn_since": "2026-12-01",
-"warn": "in perdita da 14 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 15 giorni di Borsa: valuta l'uscita"
 },
 "FFIV": {
 "kind": "short",
@@ -4707,7 +4707,7 @@
 "notified": false,
 "entry_check": "2026-12-02",
 "warn_since": "2026-12-01",
-"warn": "in perdita da 12 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 13 giorni di Borsa: valuta l'uscita"
 },
 "DT": {
 "kind": "short",
@@ -4958,7 +4958,7 @@
 "notified": false,
 "entry_check": "2026-11-29",
 "warn_since": "2026-12-02",
-"warn": "in perdita da 5 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 6 giorni di Borsa: valuta l'uscita"
 },
 "QQQ": {
 "kind": "short",
@@ -5124,7 +5124,9 @@
 "max_date": "2026-12-02 00:10",
 "auto": true,
 "notified": false,
-"entry_check": "2026-11-29"
+"entry_check": "2026-11-29",
+"warn_since": "2026-12-03",
+"warn": "in perdita da 5 giorni di Borsa: valuta l'uscita"
 },
 "VEA": {
 "kind": "short",
