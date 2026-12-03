@@ -5,6 +5,13 @@ warnings.filterwarnings("ignore"); logging.disable(logging.WARNING)
 os.chdir(r"C:\Users\kevin.munaretti\Documents\programma\finanza\analisi_finanziaria")
 sys.path.insert(0, os.getcwd())
 import finance_utils as fu
+# Dal 03/12/2026 sette metodi sono ritirati (METODI_RITIRATI). Queste prove riguardano le regole e i
+# meccanismi di allora, quindi si rimettono i 12 metodi di allora: le loro regole sono rimaste identiche.
+_ORDINE_12 = ["sistema_vero", "sistema_di_prima", "sistema_corretto", "ombra_trend", "ombra_regole_nuove",
+              "forza_relativa", "vicino_massimi", "trend_template", "bassa_volatilita", "qualita",
+              "qualita_forza", "rimbalzo_grandi"]
+_TUTTI = {m["chiave"]: m for m in fu.METODI_OMBRA + fu.METODI_RITIRATI}
+fu.METODI_OMBRA = tuple(_TUTTI[k] for k in _ORDINE_12)
 
 TMP = tempfile.mkdtemp(prefix="prova_metodi_")
 fu.APPDIR = TMP
@@ -101,7 +108,8 @@ try:
     fr_t11 = sorted(x["giorno"] for x in sc if x["ticker"] == "T11" and x["metodo"] == "forza_relativa")
     assert fr_t11 == [d(9)], fr_t11
     retro = {x["metodo"]: x["retroattiva"] for x in sc if x["giorno"] == d(9)}
-    assert retro.get("forza_relativa") is True and retro.get("sistema_vero") is False
+    assert retro.get("forza_relativa") is (d(9) < M["forza_relativa"]["definito_il"])  # non dipende dalla data della prova
+    assert retro.get("sistema_vero") is (d(9) < M["sistema_vero"]["definito_il"])
     r2 = fu.registra_metodi()
     assert r2["scritte"] == 0 and r2["avviati"] == [], r2
     ok("prima volta: storia ripassata, righe nel file del loro giorno; secondo giro: zero righe nuove")

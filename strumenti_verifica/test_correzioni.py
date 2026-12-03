@@ -11,6 +11,13 @@ os.chdir(APP); sys.path.insert(0, APP)
 os.environ["DATA_LOCAL_FIRST"] = "1"
 import pandas as pd
 import finance_utils as fu
+# Dal 03/12/2026 sette metodi sono ritirati (METODI_RITIRATI). Queste prove riguardano le regole e i
+# meccanismi di allora, quindi si rimettono i 12 metodi di allora: le loro regole sono rimaste identiche.
+_ORDINE_12 = ["sistema_vero", "sistema_di_prima", "sistema_corretto", "ombra_trend", "ombra_regole_nuove",
+              "forza_relativa", "vicino_massimi", "trend_template", "bassa_volatilita", "qualita",
+              "qualita_forza", "rimbalzo_grandi"]
+_TUTTI = {m["chiave"]: m for m in fu.METODI_OMBRA + fu.METODI_RITIRATI}
+fu.METODI_OMBRA = tuple(_TUTTI[k] for k in _ORDINE_12)
 spec = importlib.util.spec_from_file_location(
     "fu_prima", r"C:\Users\kevin.munaretti\Documents\programma\finanza\analisi_finanziaria\strumenti_verifica\finance_utils_prima.py")
 fu_prima = importlib.util.module_from_spec(spec)
@@ -212,7 +219,7 @@ try:
     scelte = fu._arc_leggi_giorni(fu.ARC_OMBRA)
     corr = [x for x in scelte if x["metodo"] == "sistema_corretto"]
     assert corr and all(x["giorno"] == d(9) for x in corr), "ripasso della storia, un titolo ogni 30 giorni"
-    assert all(x["retroattiva"] for x in corr)
+    assert all(x["retroattiva"] is (x["giorno"] < "2026-10-07") for x in corr)  # non dipende dalla data della prova
     assert not [x for x in scelte if x["metodo"] == "sistema_di_prima"], "nessuna comprata: il sistema di prima non sceglie"
     ok("solo i due metodi nuovi ripassano la storia, con i giorni marcati «prima»")
 

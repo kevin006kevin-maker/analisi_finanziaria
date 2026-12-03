@@ -13,11 +13,14 @@ on:
 
 permissions:
   contents: write              # serve per scrivere i dati sul branch auto-data
+  actions: read                # serve per vedere se un turno del lavoro automatico è acceso
 
-# STESSO GRUPPO del lavoro automatico: i due non girano mai insieme, altrimenti uno potrebbe
-# riscrivere il Monitoraggio con una copia vecchia e far sparire la modifica dell'altro.
+# UN GRUPPO SUO (dal 03/12/2026). Nello stesso gruppo del lavoro automatico una richiesta toglieva
+# dalla coda il turno in attesa (GitHub ne tiene in coda uno solo). I due non scrivono mai insieme lo
+# stesso: se un turno è acceso questo lavoro si ferma subito e le richieste le applica il turno; il
+# turno, prima di scrivere, aspetta che questo lavoro abbia finito (vedi turno.py).
 concurrency:
-  group: auto-watch
+  group: richieste-telefono
   cancel-in-progress: false
 
 jobs:
@@ -45,5 +48,4 @@ jobs:
           DATA_BRANCH: auto-data
           DATA_LOCAL_FIRST: "1"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SOLO_RICHIESTE: "1"
-        run: python auto_watch.py
+        run: python turno.py --richieste

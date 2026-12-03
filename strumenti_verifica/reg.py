@@ -12,7 +12,7 @@ for n in ("esiti_di_sistema", "registra_regole", "scala_convenienza", "impara_se
           "riepilogo_metodi", "confronto_col_vivo", "verdetto_metodo", "calendario_metodi",
           "_tetto_vivo_effettivo", "_nome_indice", "_nome_conteggi", "_verdetto_catena", "_verdetto_di_prima", "_metodo_in_base"):
     assert callable(getattr(fu, n)), n
-assert len(fu.METODI_OMBRA) == 12 and fu.METODI_OMBRA[0]["chiave"] == "sistema_vero"
+assert len(fu.METODI_OMBRA) == 8 and fu.METODI_OMBRA[0]["chiave"] == "sistema_vero" and len(fu.METODI_RITIRATI) == 7
 assert fu._MIN_PRICE == 10.0 and fu._MIN_DOLLAR_VOL == 20_000_000 and fu._CATENA_PRIMA["short"]["prezzo"] == 3.0
 assert fu._ARCHIVIO_MAX_PEZZI >= 100 and fu._TETTO_FILE_BYTE <= 950_000
 print("le aggiunte sono presenti (misura sistema, metodi di selezione, tetti) e il lavoro automatico si importa", flush=True)

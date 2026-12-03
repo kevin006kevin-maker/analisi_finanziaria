@@ -23,7 +23,7 @@ for p in profili:
 oggi = fu._arc_oggi()
 ultimo, ricalcolate = {}, []
 for g in sorted(k for k in per_g if len(k) == 10 and k < oggi):
-    ricalcolate += fu._metodi_scegli(per_g[g], g, ultimo, fu.METODI_OMBRA, giornata_chiusa=True)
+    ricalcolate += fu._metodi_scegli(per_g[g], g, ultimo, fu.METODI_OMBRA + fu.METODI_RITIRATI, giornata_chiusa=True)
 avviati = {m for m in {r["metodo"] for r in archiviate}}
 ids_arch = {r["id"] for r in archiviate if r["giorno"] < oggi}
 ids_ric = {r["id"] for r in ricalcolate if r["metodo"] in avviati}

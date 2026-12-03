@@ -32,6 +32,7 @@ on:
 
 permissions:
   contents: write              # serve per pubblicare i dati sul branch auto-data
+  actions: read                # il turno guarda se il lavoro delle richieste del telefono è in corso
 
 concurrency:
   group: auto-watch
@@ -42,8 +43,11 @@ jobs:
     runs-on: ubuntu-latest
     # TETTO DI TEMPO. Senza, vale il predefinito di 6 ore: una chiamata di rete che si
     # impianta tiene il processo appeso per ore, e con lui le righe ancora in memoria che
-    # non sono state scritte. 25 minuti stanno dentro l'intervallo fra due giri (30).
-    timeout-minutes: 25
+    # non sono state scritte. Il tetto del lavoro è 350 minuti, quello di ogni passata 30.
+    timeout-minutes: 350
+    # TURNO LUNGO (dal 03/12/2026): GitHub fa partire pochi dei giri programmati, quindi ogni giro
+    # che parte resta acceso fino a 5 ore e mezza e fa una passata ogni 2 ore, dalle 8 alle 23
+    # (vedi turno.py). Ogni passata ha comunque un tetto di 30 minuti, come i 25 di prima.
     steps:
       - name: Scarica il codice
         uses: actions/checkout@v4
@@ -70,7 +74,7 @@ jobs:
           # promozioni venivano notificate ma mai salvate, causando notifiche duplicate).
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TEST_NOTIFICA: ${{ inputs.test_notifica }}
-        run: python auto_watch.py
+        run: python turno.py
 
       # I dati vengono ora salvati sul branch auto-data DIRETTAMENTE dallo script (via API
       # GitHub, passo precedente) usando GITHUB_TOKEN. Non serve più il vecchio git-push

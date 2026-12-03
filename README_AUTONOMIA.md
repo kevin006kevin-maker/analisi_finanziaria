@@ -102,3 +102,19 @@ notifica gli avvisi dei motivi lasciati accesi nelle sue Impostazioni.
   le applica il lavoro automatico all'inizio del giro successivo. I due lavori stanno nello stesso
   gruppo, quindi non girano mai insieme.
 - Sul telefono serve un token fine-grained con solo `analisi_finanziaria` e «Contents: Read and write».
+
+### Dal 03/12/2026: il turno lungo
+GitHub faceva partire solo 2-3 giri al giorno sui 48 programmati. Ora ogni giro che parte è un
+**turno** (`turno.py`): resta acceso fino a 5 ore e mezza e fa una passata ogni 2 ore, solo dalle 8
+alle 23 ora italiana (al massimo 8 al giorno, come i giorni migliori di ottobre). I giri programmati
+che arrivano nel frattempo restano in coda e partono a fine turno. Ogni passata riparte da una copia
+pulita della cartella, quindi rilegge i dati da GitHub come un giro nuovo. Nelle pause il turno applica
+le richieste del telefono. Il lavoro «Richieste dal telefono» ha un gruppo suo: se trova un turno acceso
+si ferma, e il turno aspetta che abbia finito prima di scrivere. `turno.py` si rifiuta di partire fuori
+da GitHub Actions, perché cancella le copie locali dei dati.
+
+### Dal 03/12/2026: metodi ritirati e metodi nuovi
+Ritirati (non scelgono più, le loro scelte restano in `archivio/ombra`, regole ferme in
+`METODI_RITIRATI`): Sistema di prima, Sistema corretto, Regole nuove, Forza relativa, Trend template,
+Qualità dei conti, Rimbalzo sui grandi. Nuovi, nati da quello che il sistema ha imparato: Lezioni
+dell'archivio (breve), Lezioni dell'archivio (lungo), Convenienza appresa. Prova: `strumenti_verifica/test_metodi_nuovi.py`.

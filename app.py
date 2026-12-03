@@ -3275,6 +3275,16 @@ if section.startswith("Metodi"):
     _metodi_veri = [m["chiave"] for m in _infos if not m.get("riferimento")]
     _uni = _cm.get("universo") or {}
     _NOMI_MOM = {ev: nome for _k, ev, nome, _a in fu.SCENARI_ACQUISTO}
+    _ritirati = fu.metodi_ritirati_info()
+    if _ritirati:
+        with st.expander(f"🗄️ Metodi ritirati ({len(_ritirati)})"):
+            st.caption("Non scelgono più niente: a 30 giorni, nella prova vera, non hanno battuto il "
+                       "sistema vero. Le loro scelte restano nell'archivio e le loro regole non sono "
+                       "state cambiate.")
+            for _m in _ritirati:
+                _g = datetime.date.fromisoformat(_m["ritirato_il"])
+                st.markdown(f"**{_m['nome']}**: ritirato il {_g.day} {fu._MESI_IT[_g.month - 1]} "
+                            f"{_g.year}, {_m['motivo_ritiro']}.")
 
     def _nome_m(k):
         return ("⭐ " if _info[k].get("riferimento") else "") + _info[k]["nome"]

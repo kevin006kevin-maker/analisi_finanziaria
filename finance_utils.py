@@ -10521,6 +10521,68 @@ METODI_OMBRA = (
      "regole": (("rsi", "<=", 35.0), ("price", ">=", 10.0), ("avg_dollar_vol", ">=", 50_000_000.0))},
 )
 
+# I METODI RITIRATI il 03/12/2026, su decisione dell'utente: a 30 giorni, sulla sola prova vera, con
+# almeno 30 casi e 15 giornate, nessuno ha battuto il sistema vero in 2 giornate su 3. Smettono di
+# scegliere da quel giorno; le loro scelte restano in archivio/ombra e le loro regole restano scritte
+# qui sopra, ferme, perché quella storia si possa sempre rileggere. Non si cancella niente.
+_RITIRATI_IL = "2026-12-03"
+_MOTIVI_RITIRO = {
+    "sistema_di_prima": "nella prova vera ha battuto il sistema vero in 4 giornate su 17",
+    "sistema_corretto": "nella prova vera ha battuto il sistema vero in 4 giornate su 16",
+    "ombra_regole_nuove": "nella prova vera ha battuto il sistema vero in 2 giornate su 18",
+    "forza_relativa": "nella prova vera ha battuto il sistema vero in 4 giornate su 18",
+    "trend_template": "nella prova vera ha battuto il sistema vero in 1 giornata su 16",
+    "qualita": "nella prova vera ha battuto il sistema vero in 3 giornate su 18",
+    "rimbalzo_grandi": "nella prova vera ha battuto il sistema vero in 4 giornate su 18",
+}
+METODI_RITIRATI = tuple(dict(m, ritirato_il=_RITIRATI_IL, motivo_ritiro=_MOTIVI_RITIRO[m["chiave"]])
+                        for m in METODI_OMBRA if m["chiave"] in _MOTIVI_RITIRO)
+
+# I METODI NUOVI del 03/12/2026: nascono da quello che il sistema ha imparato, non dagli studi.
+# «Lezioni» usa le caratteristiche che l'archivio («Cosa se ne impara», 30 giorni, 76 giornate)
+# trova confermate e solide, con la soglia a metà fra chi ha guadagnato e chi ha perso. Le soglie sono
+# state scelte guardando gli stessi giorni: sui giorni passati sembreranno buoni per forza, conta
+# solo la prova vera da oggi. Come tutti, le regole non si cambiano mai: regole diverse = metodo nuovo.
+METODI_OMBRA = tuple(m for m in METODI_OMBRA if m["chiave"] not in _MOTIVI_RITIRO) + (
+    {"chiave": "lezioni_breve", "nome": "Lezioni dell'archivio (breve)", "definito_il": "2026-12-03",
+     "base": "viste", "breve": "titoli più cari, molto scambiati, calmi, che hanno sofferto poco",
+     "spiegazione": ("Solo nel breve periodo. Fra tutto quello che il sistema guarda con un giudizio, "
+                     "i titoli con prezzo di almeno 20 dollari, scambi di almeno 100 milioni di dollari "
+                     "al giorno, movimento giornaliero al massimo del 4,75% e una sofferenza recente "
+                     "(quanto è stato sotto i propri massimi) al massimo di 20."),
+     "perche": ("Nell'archivio, a 30 giorni su 9.703 esiti chiusi in 76 giornate, chi ha guadagnato "
+                "aveva prezzo 27 contro 16, scambi 122 contro 83 milioni, movimento giornaliero 4,4% "
+                "contro 5,1% e sofferenza 18 contro 22: tutte differenze confermate sulla metà recente "
+                "e d'accordo nel 71-92% delle giornate."),
+     "fonte": "l'archivio del sistema, «Cosa se ne impara» al 3 dicembre 2026",
+     "regole": (("tipo", "uguale", "short"), ("price", ">=", 20.0), ("avg_dollar_vol", ">=", 100_000_000.0),
+                ("atr_pct", "<=", 4.75), ("ulcer", "<=", 20.0))},
+    {"chiave": "lezioni_lungo", "nome": "Lezioni dell'archivio (lungo)", "definito_il": "2026-12-03",
+     "base": "viste", "breve": "titoli più economici rispetto alla loro media storica",
+     "spiegazione": ("Solo nel lungo periodo. Fra tutto quello che il sistema guarda con un giudizio, "
+                     "i titoli poco sopra o sotto la loro media storica (scostamento al massimo 0,66), "
+                     "purché costino almeno 10 dollari e scambino almeno 5 milioni di dollari al giorno."),
+     "perche": ("Nell'archivio, a 30 giorni su 4.864 esiti chiusi in 76 giornate, chi ha guadagnato "
+                "stava a 0,47 dalla propria media storica e chi ha perso a 0,86: differenza confermata "
+                "e d'accordo nell'83% delle giornate. La copertura degli interessi, l'altra lezione del "
+                "lungo, c'è solo per un titolo su cinque e non si può usare come regola."),
+     "fonte": "l'archivio del sistema, «Cosa se ne impara» al 3 dicembre 2026",
+     "regole": (("tipo", "uguale", "long"), ("hist_z", "<=", 0.66)) + _LIQUIDO},
+    {"chiave": "convenienza_appresa", "nome": "Convenienza appresa", "definito_il": "2026-12-03",
+     "base": "viste", "breve": "il 30% migliore del giorno per convenienza, con i pesi appresi",
+     "spiegazione": ("Fra tutti i titoli che il sistema ha guardato quel giorno, il 30% con la "
+                     "convenienza più alta, purché costino almeno 10 dollari e scambino almeno 5 milioni "
+                     "di dollari al giorno. La convenienza è quella calcolata in quel momento con i pesi "
+                     "che il sistema impara dai propri risultati. La classifica si fa a giornata chiusa."),
+     "perche": ("La regola resta ferma, i pesi invece imparano ogni giorno: questo metodo dice se "
+                "quello che il sistema impara sceglie meglio del sistema vero. Sui giorni dopo il "
+                "12 ottobre, che i pesi non avevano visto, i pesi appresi ordinavano le occasioni nel "
+                "verso giusto (+0,22 nel breve, +0,20 nel lungo) e quelli scritti a mano al contrario "
+                "(−0,10 e −0,12)."),
+     "fonte": "i pesi appresi della convenienza (conv_weights.json)",
+     "regole": (("convenienza", "primi_pct", 30),) + _LIQUIDO},
+)
+
 _OMBRA_TESTI = {
     ("above_sma200", "vero"): "sopra la media a 200 giorni",
     ("sopra_media50", "vero"): "sopra la media a 50 giorni",
@@ -10537,7 +10599,12 @@ _OMBRA_TESTI = {
     ("trappola_conclamata", "assente"): "nessuna trappola di valore conclamata",
     ("sconto_catena", "vero"): "sconto dai massimi di almeno l'8% nel breve e il 12% nel lungo",
     ("convenienza", ">="): "convenienza almeno {s:.0f}",
+    ("convenienza", "primi_pct"): "nel {s:.0f}% più conveniente del giorno",
+    ("atr_pct", "<="): "movimento giornaliero al massimo del {s:.2f}%",
+    ("ulcer", "<="): "sofferenza recente al massimo {s:.0f}",
+    ("hist_z", "<="): "scostamento dalla media storica al massimo {s:.2f}",
 }
+_TIPI_TESTO = {"short": "solo nel breve periodo", "long": "solo nel lungo periodo"}
 
 
 def _num(x) -> bool:
@@ -10552,9 +10619,12 @@ def _metodo_a_classifica(metodo: dict) -> bool:
 def _ombra_regole_testo(metodo: dict) -> list:
     out = []
     for campo, op, soglia in metodo.get("regole") or ():
+        if (campo, op) == ("tipo", "uguale"):
+            out.append(_TIPI_TESTO.get(soglia, "solo %s" % soglia))
+            continue
         t = _OMBRA_TESTI.get((campo, op))
         v = float(soglia) if _num(soglia) else 0.0
-        out.append(t.format(s=v, m=v / 1e6, a=abs(v)) if t
+        out.append(t.format(s=v, m=v / 1e6, a=abs(v)).replace(".", ",") if t      # virgola italiana
                    else "%s %s %s" % (nome_caratteristica(campo), op, soglia))
     return out or ["nessuna regola in più: è quello che il sistema compra"]
 
@@ -10566,8 +10636,16 @@ def metodi_info() -> list:
             for m in METODI_OMBRA]
 
 
+def metodi_ritirati_info() -> list:
+    """I metodi ritirati, con la data e il motivo: non scelgono più, la loro storia resta."""
+    return [dict({k: v for k, v in m.items() if k != "regole"},
+                 regole_testo=_ombra_regole_testo(m), a_classifica=_metodo_a_classifica(m))
+            for m in METODI_RITIRATI]
+
+
 def metodo_info(chiave: str) -> dict:
-    for m in metodi_info():
+    """Un metodo per chiave, attivo o ritirato: le scelte dei ritirati restano leggibili."""
+    for m in metodi_info() + metodi_ritirati_info():
         if m["chiave"] == chiave:
             return m
     return {}
@@ -10576,6 +10654,8 @@ def metodo_info(chiave: str) -> dict:
 def _metodo_valore(p: dict, campo: str):
     """Il valore di una caratteristica per le regole, comprese le tre ricavate da altre."""
     t = p.get("titolo") or {}
+    if campo == "tipo":
+        return p.get("kind")
     if campo == "trappola":
         return p.get("trappola")
     if campo == "trappola_conclamata":
@@ -10665,6 +10745,8 @@ def passa_ombra(p: dict, metodo: dict, tagli: dict = None) -> bool:
         v = _metodo_valore(p, campo)
         if op == "vero":
             ok = v is True
+        elif op == "uguale":
+            ok = v == soglia
         elif op == "assente":
             ok = not v
         elif op in (">=", "<=", ">", "<"):
