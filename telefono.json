@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-04 13:22",
+"aggiornato": "2026-12-04 15:22",
 "osservazione": [
 {
 "t": "CABO",
@@ -152,7 +152,7 @@
 "giorni": 5,
 "rend": 7.6,
 "conv": 31.0,
-"dconv": -10.0,
+"dconv": -11.0,
 "run": 2,
 "mancano": 2,
 "affid": "🟡 Media"
@@ -180,18 +180,6 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
-},
-{
-"t": "STMMI.MI",
-"nome": "STMICROELECTRONICS",
-"tipo": "long",
-"giorni": 5,
-"rend": 7.2,
-"conv": 37.0,
-"dconv": -4.0,
-"run": 5,
-"mancano": 2,
-"affid": "🟡 Media"
 },
 {
 "t": "CXM",
@@ -240,6 +228,18 @@
 "run": 1,
 "mancano": 0,
 "affid": "🔴 Bassa"
+},
+{
+"t": "STMMI.MI",
+"nome": "STMICROELECTRONICS",
+"tipo": "long",
+"giorni": 5,
+"rend": 6.1,
+"conv": 36.0,
+"dconv": -4.0,
+"run": 5,
+"mancano": 2,
+"affid": "🟡 Media"
 },
 {
 "t": "INIO",
@@ -355,7 +355,7 @@
 "tipo": "long",
 "giorni": 5,
 "rend": 4.1,
-"conv": 53.0,
+"conv": 54.0,
 "dconv": 0.0,
 "run": 3,
 "mancano": 2,
@@ -749,12 +749,12 @@
 "t": "AA",
 "nome": "Alcoa Corp",
 "tipo": "long",
-"giorni": 4,
+"giorni": 5,
 "rend": 1.8,
-"conv": 55.0,
-"dconv": -2.0,
-"run": 5,
-"mancano": 3,
+"conv": 56.0,
+"dconv": 0.0,
+"run": 6,
+"mancano": 2,
 "affid": "🟡 Media"
 },
 {
@@ -919,8 +919,8 @@
 "tipo": "long",
 "giorni": 5,
 "rend": 1.1,
-"conv": 47.0,
-"dconv": -4.0,
+"conv": 48.0,
+"dconv": -3.0,
 "run": 6,
 "mancano": 2,
 "affid": "🟡 Media"
@@ -1351,8 +1351,8 @@
 "tipo": "long",
 "giorni": 5,
 "rend": -0.1,
-"conv": 51.0,
-"dconv": -2.0,
+"conv": 52.0,
+"dconv": -1.0,
 "run": 3,
 "mancano": 2,
 "affid": "🔴 Bassa"
@@ -2754,7 +2754,7 @@
 "nome": "STELLANTIS",
 "tipo": "long",
 "giorni": 4,
-"rend": -11.8,
+"rend": -12.4,
 "conv": null,
 "dconv": 0.0,
 "run": 0,
@@ -3153,20 +3153,20 @@
 "aggiunta": "2026-09-02",
 "conv": 59.0,
 "affid": "🟢 Alta",
-"salita": 50.0,
+"salita": 54.0,
 "perdita": 2.0,
-"prezzo": 24.92,
+"prezzo": 24.9,
 "ingresso": 23.305,
-"rend": 6.9,
+"rend": 6.8,
 "dconv": 3.0,
-"bersaglio": 25.2871,
+"bersaglio": 25.2872,
 "stop": 22.256,
 "uscita": "",
-"incasso": "scesa 10% dal massimo (27.66) restando in guadagno (+6.9%): il guadagno si sta sgonfiando",
+"incasso": "scesa 10% dal massimo (27.66) restando in guadagno (+6.8%): il guadagno si sta sgonfiando",
 "avviso": "💰 giù 10% dal massimo",
 "nota": "🤖 Promossa il 2026-09-02: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.3% e la convenienza (56) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 28.8264
+"soglia_suggerita": 28.8032
 },
 {
 "t": "TTAN",
@@ -3498,20 +3498,20 @@
 "aggiunta": "2026-10-13",
 "conv": 52.0,
 "affid": "🟢 Alta",
-"salita": 51.0,
+"salita": 52.0,
 "perdita": 0.0,
-"prezzo": 44.74,
+"prezzo": 44.67,
 "ingresso": 42.3,
-"rend": 5.8,
+"rend": 5.6,
 "dconv": -9.0,
 "bersaglio": 43.8488,
 "stop": 40.6482,
 "uscita": "",
-"incasso": "bersaglio 43.85 raggiunto (sei a +5.8%): valuta di incassare",
+"incasso": "bersaglio 43.85 raggiunto (sei a +5.6%): valuta di incassare",
 "avviso": "🎯 bersaglio raggiunto",
 "nota": "🤖 Promossa il 2026-10-13: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +3.1% e la convenienza (67) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 51.7533
+"soglia_suggerita": 51.6723
 },
 {
 "t": "JNJ",
@@ -3659,11 +3659,11 @@
 "aggiunta": "2026-10-27",
 "conv": 70.0,
 "affid": "🟢 Alta",
-"salita": 53.0,
+"salita": 51.0,
 "perdita": 3.0,
-"prezzo": 13.54,
+"prezzo": 13.55,
 "ingresso": 13.645,
-"rend": -0.8,
+"rend": -0.7,
 "dconv": 0.0,
 "bersaglio": 15.4383,
 "stop": 12.8261,
@@ -3672,7 +3672,7 @@
 "avviso": "⚠️ in perdita da 28 gg",
 "nota": "🤖 Promossa il 2026-10-27: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +4.2% e la convenienza (59) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 15.6625
+"soglia_suggerita": 15.6741
 },
 {
 "t": "MB.MI",
@@ -3707,9 +3707,9 @@
 "affid": "🟢 Alta",
 "salita": 49.0,
 "perdita": 3.0,
-"prezzo": 78.18,
+"prezzo": 78.27,
 "ingresso": 73.88,
-"rend": 5.8,
+"rend": 5.9,
 "dconv": -8.0,
 "bersaglio": 80.46,
 "stop": 69.9967,
@@ -3718,7 +3718,7 @@
 "avviso": "—",
 "nota": "🤖 Promossa il 2026-10-29: dopo 4 giorni di Borsa di osservazione il prezzo è risalito di +3.2% e la convenienza (57) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 90.4352
+"soglia_suggerita": 90.5394
 },
 {
 "t": "EEFT",
@@ -4358,5 +4358,5 @@
 ],
 "portafoglio": [],
 "richieste": [],
-"giro": "2026-12-04 13:22"
+"giro": "2026-12-04 15:22"
 }
