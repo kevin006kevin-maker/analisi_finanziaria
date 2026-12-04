@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:BYND:2026-09-17",
-"ticker": "BYND",
-"kind": "short",
-"evento": "ingresso_anticipo",
-"scritto_il": "2026-09-27 12:46",
-"data": "2026-09-27 12:44",
-"prezzo": 8.35,
-"conv": 68,
-"prob_gain": 54,
-"prob_loss": 25,
-"reliab": "🔴 Bassa",
-"mkt": 0.1607,
-"fonte": "osservazione",
-"note": "pre-segnale diventato solido",
-"dovuto_il": null,
-"soglie": {
-"media50": 13.7656,
-"media20": 11.1235,
-"quattro_atr": 12.3812,
-"meta_caduta": 15.185,
-"bollinger": 13.7135,
-"consigliata": 12.3812
-},
-"stop": 6.3344,
-"atr": 1.0078,
-"res": {
-"7g": -3.11,
-"30g": -16.89,
-"soglia": -16.89
-},
-"res_soglia": {
-"media50": {
-"ret": -16.89,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -16.89,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -16.89,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -16.89,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -16.89,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -16.89,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:ENOV:2026-09-09",
 "ticker": "ENOV",
 "kind": "short",
@@ -39794,5 +39730,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:VEA:2026-11-23",
+"ticker": "VEA",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-12-04 11:21",
+"data": "2026-12-03 23:00",
+"prezzo": 68.45,
+"conv": 60,
+"prob_gain": 46,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-12-04",
+"soglie": {
+"media50": 69.1202,
+"media20": null,
+"quattro_atr": 72.5602,
+"meta_caduta": 70.58,
+"bollinger": 70.9541,
+"consigliata": 69.1202
+},
+"stop": 66.3949,
+"atr": 1.0276
 }
 ]
