@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:SMST:2026-09-18",
-"ticker": "SMST",
-"kind": "short",
-"evento": "promozione",
-"scritto_il": "2026-09-27 12:47",
-"data": "2026-09-27 12:47",
-"prezzo": 12.58,
-"conv": 69,
-"prob_gain": 53,
-"prob_loss": 32,
-"reliab": "🔴 Bassa",
-"mkt": null,
-"fonte": "promozione",
-"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
-"dovuto_il": null,
-"soglie": {
-"media50": 38.2662,
-"media20": 19.1955,
-"quattro_atr": 26.376,
-"meta_caduta": 39.715,
-"bollinger": 29.9255,
-"consigliata": 26.376
-},
-"stop": 5.682,
-"atr": 3.449,
-"res": {
-"7g": -5.41,
-"30g": 11.84,
-"soglia": 11.84
-},
-"res_soglia": {
-"media50": {
-"ret": 11.84,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": 11.84,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": 11.84,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 11.84,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 11.84,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": 11.84,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:ACAD:2026-09-25",
 "ticker": "ACAD",
 "kind": "short",
@@ -39646,5 +39582,32 @@
 },
 "stop": 655.5888,
 "atr": 11.9456
+},
+{
+"episodio": "short:VWO:2026-11-27",
+"ticker": "VWO",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-12-04 11:21",
+"data": "2026-12-03 23:00",
+"prezzo": 55.09,
+"conv": 65,
+"prob_gain": 44,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-12-04",
+"soglie": {
+"media50": 56.86,
+"media20": null,
+"quattro_atr": 59.5451,
+"meta_caduta": 58.115,
+"bollinger": 57.9168,
+"consigliata": 56.86
+},
+"stop": 52.8624,
+"atr": 1.1138
 }
 ]
