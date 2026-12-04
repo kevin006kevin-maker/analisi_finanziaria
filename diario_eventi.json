@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:ENOV:2026-09-09",
-"ticker": "ENOV",
-"kind": "short",
-"evento": "promozione",
-"scritto_il": "2026-09-27 12:46",
-"data": "2026-09-27 12:46",
-"prezzo": 18.46,
-"conv": 71,
-"prob_gain": 50,
-"prob_loss": 16,
-"reliab": "🔴 Bassa",
-"mkt": null,
-"fonte": "promozione",
-"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
-"dovuto_il": null,
-"soglie": {
-"media50": 23.8938,
-"media20": 19.347,
-"quattro_atr": 23.0597,
-"meta_caduta": 24.94,
-"bollinger": 23.349,
-"consigliata": 23.0597
-},
-"stop": 16.1601,
-"atr": 1.1499,
-"res": {
-"7g": -1.0,
-"30g": 15.52,
-"soglia": 15.52
-},
-"res_soglia": {
-"media50": {
-"ret": 15.52,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": 4.8,
-"toccato": true,
-"giorni": 18
-},
-"quattro_atr": {
-"ret": 15.52,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 15.52,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 15.52,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": 15.52,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:CASY:2026-09-09",
 "ticker": "CASY",
 "kind": "short",
@@ -39757,5 +39693,32 @@
 },
 "stop": 66.3949,
 "atr": 1.0276
+},
+{
+"episodio": "short:SPY:2026-11-23",
+"ticker": "SPY",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-12-04 11:21",
+"data": "2026-12-03 23:00",
+"prezzo": 739.18,
+"conv": 57,
+"prob_gain": 46,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-12-04",
+"soglie": {
+"media50": 754.6758,
+"media20": null,
+"quattro_atr": 791.765,
+"meta_caduta": 759.135,
+"bollinger": 767.8266,
+"consigliata": 754.6758
+},
+"stop": 712.8875,
+"atr": 13.1463
 }
 ]
