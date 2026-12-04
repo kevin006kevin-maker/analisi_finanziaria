@@ -20691,7 +20691,15 @@
 "res": {
 "anticipo|7g": 2.46,
 "osservazione|7g": 1.36,
-"promozione|7g": -0.66
+"promozione|7g": -0.66,
+"anticipo|30g": 3.88,
+"osservazione|30g": 2.76,
+"promozione|30g": 0.71,
+"conferma|30g": 1.38,
+"anticipo|bersaglio": 3.88,
+"osservazione|bersaglio": 2.76,
+"promozione|bersaglio": 0.71,
+"conferma|bersaglio": 1.38
 }
 },
 {
@@ -20752,7 +20760,15 @@
 "res": {
 "anticipo|7g": 10.14,
 "osservazione|7g": 9.87,
-"promozione|7g": 6.52
+"promozione|7g": 6.52,
+"anticipo|30g": 4.32,
+"osservazione|30g": 4.08,
+"promozione|30g": 0.9,
+"conferma|30g": -5.28,
+"anticipo|bersaglio": 4.32,
+"osservazione|bersaglio": 4.08,
+"promozione|bersaglio": 0.9,
+"conferma|bersaglio": -5.28
 }
 },
 {
@@ -20812,7 +20828,13 @@
 },
 "res": {
 "osservazione|7g": 10.29,
-"promozione|7g": 3.55
+"promozione|7g": 3.55,
+"osservazione|30g": -5.7,
+"promozione|30g": -11.47,
+"conferma|30g": -14.5,
+"osservazione|bersaglio": -5.7,
+"promozione|bersaglio": -11.47,
+"conferma|bersaglio": -14.5
 }
 },
 {
@@ -20836,7 +20858,10 @@
 "conv": 62,
 "res": {
 "osservazione|7g": 2.69,
-"promozione|7g": 8.81
+"promozione|7g": 8.81,
+"osservazione|30g": -2.34,
+"promozione|30g": 3.47,
+"conferma|30g": -4.9
 },
 "passaggi": {
 "osservazione": {
@@ -20935,7 +20960,15 @@
 "res": {
 "anticipo|7g": 1.04,
 "osservazione|7g": 1.04,
-"promozione|7g": -1.46
+"promozione|7g": -1.46,
+"anticipo|30g": 1.56,
+"osservazione|30g": 1.56,
+"promozione|30g": -0.96,
+"conferma|30g": 0.52,
+"anticipo|bersaglio": 1.56,
+"osservazione|bersaglio": 1.56,
+"promozione|bersaglio": -0.96,
+"conferma|bersaglio": 0.52
 }
 },
 {
@@ -20995,7 +21028,13 @@
 },
 "res": {
 "osservazione|7g": 5.68,
-"promozione|7g": 6.5
+"promozione|7g": 6.5,
+"osservazione|30g": -6.44,
+"promozione|30g": -5.71,
+"conferma|30g": -11.46,
+"osservazione|bersaglio": -6.44,
+"promozione|bersaglio": -5.71,
+"conferma|bersaglio": -11.46
 }
 },
 {
@@ -21056,7 +21095,15 @@
 "res": {
 "anticipo|7g": 2.06,
 "osservazione|7g": 2.0,
-"promozione|7g": -0.27
+"promozione|7g": -0.27,
+"anticipo|30g": -0.1,
+"osservazione|30g": -0.16,
+"promozione|30g": -2.38,
+"conferma|30g": -2.11,
+"anticipo|bersaglio": -0.1,
+"osservazione|bersaglio": -0.16,
+"promozione|bersaglio": -2.38,
+"conferma|bersaglio": -2.11
 }
 },
 {
@@ -23887,8 +23934,8 @@
 "obs_date": "2026-11-23",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 68.0250015258789,
+"conf_date": "2026-12-04",
 "target": 69.5566,
 "stop": 63.299,
 "reliab": "🟢 Alta",
@@ -23924,16 +23971,19 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-04",
+"prezzo": 68.0250015258789,
+"conv": 60,
+"prob_gain": 46,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"osservazione|7g": 6.92,
+"promozione|7g": 3.59
+}
 },
 {
 "ticker": "VWO",
@@ -23944,8 +23994,8 @@
 "obs_date": "2026-11-02",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 54.3047981262207,
+"conf_date": "2026-12-04",
 "target": 57.2895,
 "stop": 51.3155,
 "reliab": "🟢 Alta",
@@ -23981,16 +24031,19 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-04",
+"prezzo": 54.3047981262207,
+"conv": 65,
+"prob_gain": 44,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"osservazione|7g": -2.79,
+"promozione|7g": 0.93
+}
 },
 {
 "ticker": "XLK",
@@ -24001,8 +24054,8 @@
 "obs_date": "2026-11-03",
 "pre_price": 170.88,
 "pre_date": "2026-11-12",
-"conf_price": null,
-"conf_date": null,
+"conf_price": 161.77999877929688,
+"conf_date": "2026-12-04",
 "target": 182.2702,
 "stop": 143.9407,
 "reliab": "🟢 Alta",
@@ -24038,16 +24091,20 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-04",
+"prezzo": 161.77999877929688,
+"conv": 64,
+"prob_gain": 45,
+"prob_loss": 2,
+"reliab": "🟢 Alta",
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"anticipo|7g": -5.33,
+"osservazione|7g": -7.14,
+"promozione|7g": 2.68
+}
 },
 {
 "ticker": "SPY",
@@ -24058,8 +24115,8 @@
 "obs_date": "2026-11-23",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 729.4600219726562,
+"conf_date": "2026-12-04",
 "target": 757.0952,
 "stop": 692.6617,
 "reliab": "🟢 Alta",
@@ -24095,16 +24152,19 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-04",
+"prezzo": 729.4600219726562,
+"conv": 57,
+"prob_gain": 46,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"osservazione|7g": 5.75,
+"promozione|7g": 0.9
+}
 },
 {
 "ticker": "VTI",
@@ -24115,8 +24175,8 @@
 "obs_date": "2026-11-23",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 360.3900146484375,
+"conf_date": "2026-12-04",
 "target": 372.1328,
 "stop": 341.8698,
 "reliab": "🟢 Alta",
@@ -24152,16 +24212,19 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-04",
+"prezzo": 360.3900146484375,
+"conv": 57,
+"prob_gain": 45,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"osservazione|7g": 5.99,
+"promozione|7g": 1.11
+}
 },
 {
 "ticker": "VOO",
@@ -24172,8 +24235,8 @@
 "obs_date": "2026-11-23",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 670.530029296875,
+"conf_date": "2026-12-04",
 "target": 696.1812,
 "stop": 637.1723,
 "reliab": "🟢 Alta",
@@ -24209,16 +24272,19 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-04",
+"prezzo": 670.530029296875,
+"conv": 57,
+"prob_gain": 44,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"osservazione|7g": 5.51,
+"promozione|7g": 0.9
+}
 },
 {
 "ticker": "IMVT",
@@ -24291,8 +24357,8 @@
 "obs_date": "2026-09-30",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 30.1200008392334,
+"conf_date": "2026-12-04",
 "target": null,
 "stop": null,
 "reliab": "🟡 Media",
@@ -24329,8 +24395,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-04",
+"prezzo": 30.1200008392334,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
