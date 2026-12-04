@@ -143,7 +143,6 @@
 "entry_conv": 73,
 "entry_date": "2026-07-06",
 "entry_src": "storico",
-"incasso_notified": true,
 "max_price": 99.995,
 "max_date": "2026-11-04 19:53",
 "exit_notified": false,
@@ -296,11 +295,11 @@
 "entry_date": "2026-07-07",
 "entry_src": "storico",
 "incasso": {
-"gain": 14.8,
+"gain": 15.1,
 "max": 70.02,
 "max_date": "2026-10-31 00:47",
-"giu_dal_max": -10.4,
-"motivo": "bersaglio 56.75 raggiunto (sei a +14.8%): valuta di incassare",
+"giu_dal_max": -10.2,
+"motivo": "bersaglio 56.75 raggiunto (sei a +15.1%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -470,15 +469,6 @@
 "entry_src": "storico",
 "max_price": 26.815,
 "max_date": "2026-09-15 19:42",
-"incasso": {
-"gain": 7.0,
-"max": 26.815,
-"max_date": "2026-09-15 19:42",
-"giu_dal_max": -14.5,
-"motivo": "bersaglio 22.91 raggiunto (sei a +7.0%): valuta di incassare",
-"urgenza": "incassa",
-"tipo": "bersaglio"
-},
 "incasso_notified": true
 },
 "CNQ": {
@@ -645,11 +635,11 @@
 "max_price": 56.11,
 "max_date": "2026-10-31 00:47",
 "incasso": {
-"gain": 9.7,
+"gain": 9.9,
 "max": 56.11,
 "max_date": "2026-10-31 00:47",
-"giu_dal_max": -16.2,
-"motivo": "bersaglio 44.23 raggiunto (sei a +9.7%): valuta di incassare",
+"giu_dal_max": -16.1,
+"motivo": "bersaglio 44.23 raggiunto (sei a +9.9%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -804,11 +794,11 @@
 "exit_notified": false,
 "incasso_notified": true,
 "incasso": {
-"gain": 9.1,
+"gain": 7.6,
 "max": 509.99,
 "max_date": "2026-10-10 07:46",
-"giu_dal_max": -19.2,
-"motivo": "scesa 19% dal massimo (509.99) restando in guadagno (+9.1%): il guadagno si sta sgonfiando",
+"giu_dal_max": -20.3,
+"motivo": "scesa 20% dal massimo (509.99) restando in guadagno (+7.6%): il guadagno si sta sgonfiando",
 "urgenza": "incassa",
 "tipo": "sgonfia"
 }
@@ -977,11 +967,11 @@
 "max_price": 135.14,
 "max_date": "2026-08-25 23:02",
 "incasso": {
-"gain": 22.6,
+"gain": 22.4,
 "max": 135.14,
 "max_date": "2026-08-25 23:02",
-"giu_dal_max": -15.2,
-"motivo": "bersaglio 100.16 raggiunto (sei a +22.6%): valuta di incassare",
+"giu_dal_max": -15.3,
+"motivo": "bersaglio 100.16 raggiunto (sei a +22.4%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -1135,11 +1125,11 @@
 "max_price": 26.62,
 "max_date": "2026-12-04 22:29",
 "incasso": {
-"gain": 141.0,
-"max": 26.4,
-"max_date": "2026-12-04 20:28",
+"gain": 143.0,
+"max": 26.62,
+"max_date": "2026-12-04 22:29",
 "giu_dal_max": 0.0,
-"motivo": "ipercomprato (RSI 76) con +141.0% di guadagno: il rimbalzo potrebbe essere quasi esaurito",
+"motivo": "ipercomprato (RSI 76) con +143.0% di guadagno: il rimbalzo potrebbe essere quasi esaurito",
 "urgenza": "tieni d'occhio",
 "tipo": "ipercomprato"
 }
@@ -1290,7 +1280,16 @@
 "entry_check": "2026-12-04",
 "max_price": 24.365,
 "max_date": "2026-09-03 15:46",
-"incasso_notified": true
+"incasso_notified": true,
+"incasso": {
+"gain": 22.7,
+"max": 24.365,
+"max_date": "2026-09-03 15:46",
+"giu_dal_max": -8.2,
+"motivo": "scesa 8% dal massimo (24.36) restando in guadagno (+22.7%): il guadagno si sta sgonfiando",
+"urgenza": "incassa",
+"tipo": "sgonfia"
+}
 },
 "DIS": {
 "kind": "long",
@@ -1437,11 +1436,11 @@
 "entry_src": "scatto",
 "entry_check": "2026-12-04",
 "incasso": {
-"gain": 31.6,
+"gain": 31.9,
 "max": 131.35,
 "max_date": "2026-12-03 09:55",
-"giu_dal_max": -1.2,
-"motivo": "bersaglio 99.04 raggiunto (sei a +31.6%): valuta di incassare",
+"giu_dal_max": -1.0,
+"motivo": "bersaglio 99.04 raggiunto (sei a +31.9%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -1745,11 +1744,11 @@
 "max_date": "2026-12-04 22:29",
 "exit_notified": false,
 "incasso": {
-"gain": 59.9,
-"max": 59.15,
-"max_date": "2026-12-04 20:28",
+"gain": 61.5,
+"max": 59.74,
+"max_date": "2026-12-04 22:29",
 "giu_dal_max": 0.0,
-"motivo": "bersaglio 48.61 raggiunto (sei a +59.9%): valuta di incassare",
+"motivo": "bersaglio 48.61 raggiunto (sei a +61.5%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -1902,11 +1901,11 @@
 "max_price": 35.405,
 "max_date": "2026-08-25 21:57",
 "incasso": {
-"gain": 22.9,
+"gain": 24.9,
 "max": 35.405,
 "max_date": "2026-08-25 21:57",
-"giu_dal_max": -5.9,
-"motivo": "bersaglio 29.18 raggiunto (sei a +22.9%): valuta di incassare",
+"giu_dal_max": -4.4,
+"motivo": "bersaglio 29.18 raggiunto (sei a +24.9%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -2571,11 +2570,11 @@
 "entry_check": "2026-12-04",
 "exit_notified": false,
 "incasso": {
-"gain": 34.0,
+"gain": 30.3,
 "max": 87.76,
 "max_date": "2026-11-05 01:25",
-"giu_dal_max": -9.6,
-"motivo": "scesa 10% dal massimo (87.76) restando in guadagno (+34.0%): il guadagno si sta sgonfiando",
+"giu_dal_max": -12.2,
+"motivo": "scesa 12% dal massimo (87.76) restando in guadagno (+30.3%): il guadagno si sta sgonfiando",
 "urgenza": "incassa",
 "tipo": "sgonfia"
 },
@@ -2729,11 +2728,11 @@
 "entry_check": "2026-12-04",
 "incasso_notified": true,
 "incasso": {
-"gain": 43.5,
+"gain": 44.6,
 "max": 6.67,
 "max_date": "2026-10-29 22:49",
-"giu_dal_max": -16.7,
-"motivo": "bersaglio 4.10 raggiunto (sei a +43.5%): valuta di incassare",
+"giu_dal_max": -16.1,
+"motivo": "bersaglio 4.10 raggiunto (sei a +44.6%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -2886,11 +2885,11 @@
 "notified": true,
 "entry_check": "2026-12-04",
 "incasso": {
-"gain": 51.7,
+"gain": 51.6,
 "max": 176.98,
 "max_date": "2026-11-10 04:33",
-"giu_dal_max": -10.3,
-"motivo": "bersaglio 121.12 raggiunto (sei a +51.7%): valuta di incassare",
+"giu_dal_max": -10.4,
+"motivo": "bersaglio 121.12 raggiunto (sei a +51.6%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -3045,11 +3044,11 @@
 "entry_check": "2026-12-04",
 "incasso_notified": true,
 "incasso": {
-"gain": 21.4,
+"gain": 20.9,
 "max": 121.1,
 "max_date": "2026-10-03 00:13",
-"giu_dal_max": -4.4,
-"motivo": "bersaglio 104.01 raggiunto (sei a +21.4%): valuta di incassare",
+"giu_dal_max": -4.8,
+"motivo": "bersaglio 104.01 raggiunto (sei a +20.9%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -3348,15 +3347,6 @@
 "auto": true,
 "notified": true,
 "entry_check": "2026-12-04",
-"incasso": {
-"gain": 7.5,
-"max": 64.73,
-"max_date": "2026-11-04 19:53",
-"giu_dal_max": -8.0,
-"motivo": "scesa 8% dal massimo (64.73) restando in guadagno (+7.5%): il guadagno si sta sgonfiando",
-"urgenza": "incassa",
-"tipo": "sgonfia"
-},
 "incasso_notified": true
 },
 "SMST": {
@@ -3507,11 +3497,11 @@
 "entry_check": "2026-12-04",
 "exit_notified": true,
 "incasso": {
-"gain": 279.9,
-"max": 47.79,
-"max_date": "2026-12-04 20:28",
+"gain": 281.7,
+"max": 48.02,
+"max_date": "2026-12-04 22:29",
 "giu_dal_max": 0.0,
-"motivo": "bersaglio 38.27 raggiunto (sei a +279.9%): valuta di incassare",
+"motivo": "bersaglio 38.27 raggiunto (sei a +281.7%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -3813,11 +3803,11 @@
 "notified": true,
 "entry_check": "2026-12-04",
 "incasso": {
-"gain": 44.5,
+"gain": 5.9,
 "max": 7.1853,
 "max_date": "2026-11-04 19:53",
-"giu_dal_max": -19.8,
-"motivo": "scesa 20% dal massimo (7.19) restando in guadagno (+44.5%): il guadagno si sta sgonfiando",
+"giu_dal_max": -41.2,
+"motivo": "scesa 41% dal massimo (7.19) restando in guadagno (+5.9%): il guadagno si sta sgonfiando",
 "urgenza": "incassa",
 "tipo": "sgonfia"
 },
@@ -3972,11 +3962,11 @@
 "entry_check": "2026-12-04",
 "incasso_notified": true,
 "incasso": {
-"gain": 32.2,
+"gain": 31.8,
 "max": 63.24,
 "max_date": "2026-11-18 19:01",
-"giu_dal_max": -11.3,
-"motivo": "bersaglio 50.12 raggiunto (sei a +32.2%): valuta di incassare",
+"giu_dal_max": -11.6,
+"motivo": "bersaglio 50.12 raggiunto (sei a +31.8%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -4261,11 +4251,11 @@
 "notified": true,
 "entry_check": "2026-12-04",
 "incasso": {
-"gain": 33.4,
+"gain": 35.4,
 "max": 9.7,
 "max_date": "2026-11-05 01:25",
-"giu_dal_max": -20.4,
-"motivo": "bersaglio 6.55 raggiunto (sei a +33.4%): valuta di incassare",
+"giu_dal_max": -19.2,
+"motivo": "bersaglio 6.55 raggiunto (sei a +35.4%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -4419,11 +4409,11 @@
 "notified": true,
 "entry_check": "2026-12-04",
 "incasso": {
-"gain": 7.1,
-"max": 29.9501,
-"max_date": "2026-12-04 20:28",
+"gain": 8.1,
+"max": 30.24,
+"max_date": "2026-12-04 22:29",
 "giu_dal_max": 0.0,
-"motivo": "bersaglio 29.07 raggiunto (sei a +7.1%): valuta di incassare",
+"motivo": "bersaglio 29.07 raggiunto (sei a +8.1%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -4574,16 +4564,7 @@
 "max_date": "2026-12-04 20:28",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-04",
-"incasso": {
-"gain": 126.3,
-"max": 62.965,
-"max_date": "2026-12-04 20:28",
-"giu_dal_max": 0.0,
-"motivo": "ipercomprato (RSI 69) con +126.3% di guadagno: il rimbalzo potrebbe essere quasi esaurito",
-"urgenza": "tieni d'occhio",
-"tipo": "ipercomprato"
-}
+"entry_check": "2026-12-04"
 },
 "G.MI": {
 "kind": "short",
@@ -4937,11 +4918,11 @@
 "notified": true,
 "entry_check": "2026-12-04",
 "incasso": {
-"gain": 4.1,
+"gain": 4.5,
 "max": 287.6,
 "max_date": "2026-11-13 16:42",
-"giu_dal_max": -7.0,
-"motivo": "bersaglio 265.26 raggiunto (sei a +4.1%): valuta di incassare",
+"giu_dal_max": -6.7,
+"motivo": "bersaglio 265.26 raggiunto (sei a +4.5%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -5094,11 +5075,11 @@
 "notified": true,
 "entry_check": "2026-12-04",
 "incasso": {
-"gain": 33.2,
+"gain": 33.1,
 "max": 140.25,
 "max_date": "2026-12-04 20:28",
-"giu_dal_max": 0.0,
-"motivo": "bersaglio 138.83 raggiunto (sei a +33.2%): valuta di incassare",
+"giu_dal_max": -0.1,
+"motivo": "bersaglio 138.83 raggiunto (sei a +33.1%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -6396,11 +6377,11 @@
 "notified": true,
 "entry_check": "2026-12-04",
 "incasso": {
-"gain": 6.9,
+"gain": 6.7,
 "max": 71.76,
 "max_date": "2026-11-28 00:47",
-"giu_dal_max": -2.1,
-"motivo": "bersaglio 66.57 raggiunto (sei a +6.9%): valuta di incassare",
+"giu_dal_max": -2.3,
+"motivo": "bersaglio 66.57 raggiunto (sei a +6.7%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -6700,11 +6681,11 @@
 "notified": true,
 "entry_check": "2026-12-04",
 "incasso": {
-"gain": 12.6,
+"gain": 12.5,
 "max": 148.34,
 "max_date": "2026-12-03 20:59",
-"giu_dal_max": -0.7,
-"motivo": "bersaglio 144.77 raggiunto (sei a +12.6%): valuta di incassare",
+"giu_dal_max": -0.8,
+"motivo": "bersaglio 144.77 raggiunto (sei a +12.5%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
@@ -7460,11 +7441,11 @@
 "entry_check": "2026-12-04",
 "exit_notified": true,
 "incasso": {
-"gain": 43.2,
-"max": 176.955,
-"max_date": "2026-12-04 20:28",
+"gain": 44.3,
+"max": 178.25,
+"max_date": "2026-12-04 22:30",
 "giu_dal_max": 0.0,
-"motivo": "bersaglio 166.24 raggiunto (sei a +43.2%): valuta di incassare",
+"motivo": "bersaglio 166.24 raggiunto (sei a +44.3%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
