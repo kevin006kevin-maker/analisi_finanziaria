@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:COO:2026-09-10",
-"ticker": "COO",
-"kind": "short",
-"evento": "promozione",
-"scritto_il": "2026-09-27 12:47",
-"data": "2026-09-27 12:47",
-"prezzo": 55.38,
-"conv": 83,
-"prob_gain": 55,
-"prob_loss": 8,
-"reliab": "🟢 Alta",
-"mkt": null,
-"fonte": "promozione",
-"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
-"dovuto_il": null,
-"soglie": {
-"media50": 68.3858,
-"media20": 60.358,
-"quattro_atr": 63.7929,
-"meta_caduta": 66.1,
-"bollinger": 75.1251,
-"consigliata": 63.7929
-},
-"stop": 51.1735,
-"atr": 2.1032,
-"res": {
-"7g": 1.38,
-"30g": 7.75,
-"soglia": 7.75
-},
-"res_soglia": {
-"media50": {
-"ret": 7.75,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": 8.99,
-"toccato": true,
-"giorni": 25
-},
-"quattro_atr": {
-"ret": 7.75,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 7.75,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 7.75,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": 7.75,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:SMST:2026-09-18",
 "ticker": "SMST",
 "kind": "short",
@@ -39683,5 +39619,32 @@
 },
 "stop": 352.1911,
 "atr": 6.3395
+},
+{
+"episodio": "short:VOO:2026-11-23",
+"ticker": "VOO",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-12-04 11:21",
+"data": "2026-12-03 23:00",
+"prezzo": 679.48,
+"conv": 57,
+"prob_gain": 44,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-12-04",
+"soglie": {
+"media50": 693.804,
+"media20": null,
+"quattro_atr": 727.2623,
+"meta_caduta": 697.84,
+"bollinger": 705.4623,
+"consigliata": 693.804
+},
+"stop": 655.5888,
+"atr": 11.9456
 }
 ]
