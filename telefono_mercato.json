@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-04 13:22",
+"aggiornato": "2026-12-04 15:22",
 "short": [
 {
 "t": "UNF",
@@ -144,6 +144,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "AA",
+"nome": "Alcoa Corp",
+"conv": 56.0,
+"prezzo": 36.92,
+"dal_max": -55.9,
+"perf": -16.1,
+"salita": 61.0,
+"perdita": 30.0,
+"affid": "🟡 Media",
+"settore": "Metals & Mining",
+"perche": "qualità del business 64/100 · ✅ conti che tengono · ROIC 15% · in saldo: 56% sotto il massimo dell'anno · ricavi 3 anni +1%/anno",
+"stato": "in osservazione"
+},
+{
 "t": "M",
 "nome": "Macy's, Inc.",
 "conv": 56.0,
@@ -172,17 +186,17 @@
 "stato": "in osservazione"
 },
 {
-"t": "AA",
-"nome": "Alcoa Corp",
-"conv": 55.0,
-"prezzo": 36.92,
-"dal_max": -55.9,
-"perf": -16.1,
-"salita": 61.0,
-"perdita": 30.0,
+"t": "BKR",
+"nome": "Baker Hughes Company",
+"conv": 54.0,
+"prezzo": 49.41,
+"dal_max": -29.1,
+"perf": -2.4,
+"salita": 63.0,
+"perdita": 22.0,
 "affid": "🟡 Media",
-"settore": "Metals & Mining",
-"perche": "qualità del business 64/100 · ✅ conti che tengono · ROIC 15% · in saldo: 56% sotto il massimo dell'anno · ricavi 3 anni +1%/anno",
+"settore": "Energy",
+"perche": "qualità nella media 51/100 · ✅ conti che tengono · ROIC 9% · in saldo: 29% sotto il massimo dell'anno · ricavi 3 anni +9%/anno",
 "stato": "in osservazione"
 },
 {
@@ -214,23 +228,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "BKR",
-"nome": "Baker Hughes Company",
-"conv": 53.0,
-"prezzo": 49.41,
-"dal_max": -29.1,
-"perf": -2.4,
-"salita": 63.0,
-"perdita": 22.0,
-"affid": "🟡 Media",
-"settore": "Energy",
-"perche": "qualità nella media 51/100 · ✅ conti che tengono · ROIC 9% · in saldo: 29% sotto il massimo dell'anno · ricavi 3 anni +9%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "GFI",
 "nome": "Gold Fields Ltd",
-"conv": 51.0,
+"conv": 52.0,
 "prezzo": 36.38,
 "dal_max": -40.9,
 "perf": -12.6,
@@ -286,7 +286,7 @@
 {
 "t": "EIX",
 "nome": "EDISON INTERNATIONAL",
-"conv": 47.0,
+"conv": 48.0,
 "prezzo": 64.2,
 "dal_max": -20.1,
 "perf": 11.6,
@@ -326,20 +326,6 @@
 "stato": "in osservazione"
 },
 {
-"t": "MU",
-"nome": "Micron Technology, Inc.",
-"conv": 42.0,
-"prezzo": 761.1,
-"dal_max": -37.3,
-"perf": 235.8,
-"salita": 54.0,
-"perdita": 38.0,
-"affid": "🔴 Bassa",
-"settore": "Semiconductors",
-"perche": "qualità del business 86/100 · ✅ conti che tengono · ROIC 84% · in saldo: 37% sotto il massimo dell'anno · ricavi 3 anni +105%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "RELY",
 "nome": "Remitly Global, Inc.",
 "conv": 42.0,
@@ -354,17 +340,17 @@
 "stato": "in osservazione"
 },
 {
-"t": "UMC",
-"nome": "United Microelectronics Corp",
-"conv": 41.0,
-"prezzo": 14.47,
-"dal_max": -48.3,
-"perf": 83.9,
-"salita": 48.0,
-"perdita": 43.0,
+"t": "MU",
+"nome": "Micron Technology, Inc.",
+"conv": 42.0,
+"prezzo": 761.1,
+"dal_max": -37.3,
+"perf": 235.8,
+"salita": 54.0,
+"perdita": 38.0,
 "affid": "🔴 Bassa",
 "settore": "Semiconductors",
-"perche": "qualità del business 72/100 · ✅ conti che tengono · ROIC 17% · in saldo: 48% sotto il massimo dell'anno · ricavi 3 anni -5%/anno",
+"perche": "qualità del business 86/100 · ✅ conti che tengono · ROIC 84% · in saldo: 37% sotto il massimo dell'anno · ricavi 3 anni +105%/anno",
 "stato": "in osservazione"
 },
 {
@@ -379,6 +365,20 @@
 "affid": "🔴 Bassa",
 "settore": "Technology",
 "perche": "qualità del business 72/100 · ✅ conti che tengono · ROIC 93% · in saldo: 56% sotto il massimo dell'anno · ricavi 3 anni +27%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "UMC",
+"nome": "United Microelectronics Corp",
+"conv": 41.0,
+"prezzo": 14.47,
+"dal_max": -48.3,
+"perf": 83.9,
+"salita": 48.0,
+"perdita": 43.0,
+"affid": "🔴 Bassa",
+"settore": "Semiconductors",
+"perche": "qualità del business 72/100 · ✅ conti che tengono · ROIC 17% · in saldo: 48% sotto il massimo dell'anno · ricavi 3 anni -5%/anno",
 "stato": "in osservazione"
 },
 {
@@ -398,15 +398,15 @@
 {
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
-"conv": 37.0,
-"prezzo": 39.83,
-"dal_max": -42.6,
-"perf": 80.5,
-"salita": 60.0,
-"perdita": 29.0,
+"conv": 36.0,
+"prezzo": 39.445,
+"dal_max": -43.1,
+"perf": 78.8,
+"salita": 59.0,
+"perdita": 32.0,
 "affid": "🟡 Media",
 "settore": "Technology",
-"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 43% sotto il massimo dell'anno · ultimo anno +81%",
+"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 43% sotto il massimo dell'anno · ultimo anno +79%",
 "stato": "in osservazione"
 },
 {
@@ -441,11 +441,11 @@
 "t": "LDO.MI",
 "nome": "LEONARDO",
 "conv": 31.0,
-"prezzo": 56.17,
+"prezzo": 56.14,
 "dal_max": -12.6,
 "perf": 18.6,
-"salita": 62.0,
-"perdita": 25.0,
+"salita": 58.0,
+"perdita": 26.0,
 "affid": "🟡 Media",
 "settore": "Industrials",
 "perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 13% sotto il massimo dell'anno · ultimo anno +19%",
