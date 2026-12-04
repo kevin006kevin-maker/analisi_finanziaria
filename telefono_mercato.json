@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-04 11:26",
+"aggiornato": "2026-12-04 13:22",
 "short": [
 {
 "t": "UNF",
@@ -18,7 +18,7 @@
 {
 "t": "SNDK",
 "nome": "SNDK",
-"conv": 51.0,
+"conv": 50.0,
 "prezzo": 101.12,
 "dal_max": -65.4,
 "perf": -22.0,
@@ -48,7 +48,7 @@
 {
 "t": "NVDA",
 "nome": "NVIDIA Corporation",
-"conv": 70.0,
+"conv": 71.0,
 "prezzo": 150.57,
 "dal_max": -37.1,
 "perf": -17.9,
@@ -146,7 +146,7 @@
 {
 "t": "M",
 "nome": "Macy's, Inc.",
-"conv": 55.0,
+"conv": 56.0,
 "prezzo": 20.44,
 "dal_max": -22.0,
 "perf": -8.4,
@@ -230,7 +230,7 @@
 {
 "t": "GFI",
 "nome": "Gold Fields Ltd",
-"conv": 52.0,
+"conv": 51.0,
 "prezzo": 36.38,
 "dal_max": -40.9,
 "perf": -12.6,
@@ -284,20 +284,6 @@
 "stato": "in osservazione"
 },
 {
-"t": "GAP",
-"nome": "GAP INC",
-"conv": 47.0,
-"prezzo": 21.76,
-"dal_max": -25.3,
-"perf": -17.9,
-"salita": 60.0,
-"perdita": 24.0,
-"affid": "🟡 Media",
-"settore": "nan",
-"perche": "qualità del business 64/100 · ⚠️ trend incerto · in saldo: 25% sotto il massimo dell'anno · ultimo anno -18%",
-"stato": "in osservazione"
-},
-{
 "t": "EIX",
 "nome": "EDISON INTERNATIONAL",
 "conv": 47.0,
@@ -314,7 +300,7 @@
 {
 "t": "CVE",
 "nome": "Cenovus Energy Incorporation",
-"conv": 46.0,
+"conv": 47.0,
 "prezzo": 28.42,
 "dal_max": -16.2,
 "perf": 55.0,
@@ -326,31 +312,17 @@
 "stato": "in osservazione"
 },
 {
-"t": "RELY",
-"nome": "Remitly Global, Inc.",
-"conv": 42.0,
-"prezzo": 23.31,
-"dal_max": -13.9,
-"perf": 73.3,
-"salita": 55.0,
-"perdita": 35.0,
+"t": "GAP",
+"nome": "GAP INC",
+"conv": 47.0,
+"prezzo": 21.76,
+"dal_max": -25.3,
+"perf": -17.9,
+"salita": 60.0,
+"perdita": 24.0,
 "affid": "🟡 Media",
-"settore": "Financial Services",
-"perche": "qualità del business 83/100 · ✅ conti che tengono · ROIC 34% · in saldo: 14% sotto il massimo dell'anno · ricavi 3 anni +36%/anno",
-"stato": "in osservazione"
-},
-{
-"t": "WDC",
-"nome": "Western Digital Corp",
-"conv": 42.0,
-"prezzo": 329.78,
-"dal_max": -55.8,
-"perf": 104.8,
-"salita": 50.0,
-"perdita": 41.0,
-"affid": "🔴 Bassa",
-"settore": "Technology",
-"perche": "qualità del business 72/100 · ✅ conti che tengono · ROIC 93% · in saldo: 56% sotto il massimo dell'anno · ricavi 3 anni +27%/anno",
+"settore": "nan",
+"perche": "qualità del business 64/100 · ⚠️ trend incerto · in saldo: 25% sotto il massimo dell'anno · ultimo anno -18%",
 "stato": "in osservazione"
 },
 {
@@ -368,6 +340,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "RELY",
+"nome": "Remitly Global, Inc.",
+"conv": 42.0,
+"prezzo": 23.31,
+"dal_max": -13.9,
+"perf": 73.3,
+"salita": 55.0,
+"perdita": 35.0,
+"affid": "🟡 Media",
+"settore": "Financial Services",
+"perche": "qualità del business 83/100 · ✅ conti che tengono · ROIC 34% · in saldo: 14% sotto il massimo dell'anno · ricavi 3 anni +36%/anno",
+"stato": "in osservazione"
+},
+{
 "t": "UMC",
 "nome": "United Microelectronics Corp",
 "conv": 41.0,
@@ -379,6 +365,20 @@
 "affid": "🔴 Bassa",
 "settore": "Semiconductors",
 "perche": "qualità del business 72/100 · ✅ conti che tengono · ROIC 17% · in saldo: 48% sotto il massimo dell'anno · ricavi 3 anni -5%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "WDC",
+"nome": "Western Digital Corp",
+"conv": 41.0,
+"prezzo": 329.78,
+"dal_max": -55.8,
+"perf": 104.8,
+"salita": 50.0,
+"perdita": 41.0,
+"affid": "🔴 Bassa",
+"settore": "Technology",
+"perche": "qualità del business 72/100 · ✅ conti che tengono · ROIC 93% · in saldo: 56% sotto il massimo dell'anno · ricavi 3 anni +27%/anno",
 "stato": "in osservazione"
 },
 {
@@ -398,15 +398,15 @@
 {
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
-"conv": 36.0,
-"prezzo": 39.56,
-"dal_max": -43.0,
-"perf": 79.3,
-"salita": 56.0,
-"perdita": 32.0,
+"conv": 37.0,
+"prezzo": 39.83,
+"dal_max": -42.6,
+"perf": 80.5,
+"salita": 60.0,
+"perdita": 29.0,
 "affid": "🟡 Media",
 "settore": "Technology",
-"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 43% sotto il massimo dell'anno · ultimo anno +79%",
+"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 43% sotto il massimo dell'anno · ultimo anno +81%",
 "stato": "in osservazione"
 },
 {
@@ -440,15 +440,15 @@
 {
 "t": "LDO.MI",
 "nome": "LEONARDO",
-"conv": 32.0,
-"prezzo": 56.0,
-"dal_max": -12.9,
-"perf": 18.3,
-"salita": 60.0,
-"perdita": 22.0,
+"conv": 31.0,
+"prezzo": 56.17,
+"dal_max": -12.6,
+"perf": 18.6,
+"salita": 62.0,
+"perdita": 25.0,
 "affid": "🟡 Media",
 "settore": "Industrials",
-"perche": "qualità nella media 59/100 · ✅ conti che tengono · in saldo: 13% sotto il massimo dell'anno · ultimo anno +18%",
+"perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 13% sotto il massimo dell'anno · ultimo anno +19%",
 "stato": "in osservazione"
 }
 ]
