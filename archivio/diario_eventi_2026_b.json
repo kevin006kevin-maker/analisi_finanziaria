@@ -5506,5 +5506,69 @@
 "giorni": null
 }
 }
+},
+{
+"episodio": "short:CASY:2026-09-09",
+"ticker": "CASY",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-09-27 12:47",
+"data": "2026-09-27 12:47",
+"prezzo": 598.46,
+"conv": 82,
+"prob_gain": 56,
+"prob_loss": 10,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 770.759,
+"media20": 655.7895,
+"quattro_atr": 698.7336,
+"meta_caduta": 736.855,
+"bollinger": 805.8323,
+"consigliata": 698.7336
+},
+"stop": 548.3232,
+"atr": 25.0684,
+"res": {
+"7g": 2.31,
+"30g": 15.0,
+"soglia": 16.76
+},
+"res_soglia": {
+"media50": {
+"ret": 15.0,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 9.58,
+"toccato": true,
+"giorni": 18
+},
+"quattro_atr": {
+"ret": 16.76,
+"toccato": true,
+"giorni": 25
+},
+"meta_caduta": {
+"ret": 15.0,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 15.0,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 16.76,
+"toccato": true,
+"giorni": 25
+}
+}
 }
 ]
