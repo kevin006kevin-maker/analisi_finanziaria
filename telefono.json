@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-06 11:58",
+"aggiornato": "2026-12-06 13:58",
 "osservazione": [
 {
 "t": "CABO",
@@ -343,7 +343,7 @@
 "tipo": "long",
 "giorni": 3,
 "rend": 4.3,
-"conv": 51.0,
+"conv": 50.0,
 "dconv": -4.0,
 "run": 5,
 "mancano": 4,
@@ -567,7 +567,7 @@
 },
 {
 "t": "EIX",
-"nome": "Edison International",
+"nome": "EDISON INTERNATIONAL",
 "tipo": "long",
 "giorni": 3,
 "rend": 2.5,
@@ -591,12 +591,12 @@
 },
 {
 "t": "PAAS",
-"nome": "Pan American Silver Corp.",
+"nome": "Pan American Silver Corp",
 "tipo": "long",
 "giorni": 3,
 "rend": 2.5,
-"conv": 62.0,
-"dconv": -2.0,
+"conv": 60.0,
+"dconv": -3.0,
 "run": 6,
 "mancano": 4,
 "affid": "🟡 Media"
@@ -691,7 +691,7 @@
 "tipo": "long",
 "giorni": 3,
 "rend": 2.1,
-"conv": 50.0,
+"conv": 49.0,
 "dconv": -12.0,
 "run": 1,
 "mancano": 4,
@@ -763,8 +763,8 @@
 "tipo": "long",
 "giorni": 3,
 "rend": 1.9,
-"conv": 51.0,
-"dconv": -8.0,
+"conv": 52.0,
+"dconv": -7.0,
 "run": 6,
 "mancano": 4,
 "affid": "🟡 Media"
@@ -775,8 +775,8 @@
 "tipo": "long",
 "giorni": 3,
 "rend": 1.8,
-"conv": 43.0,
-"dconv": -5.0,
+"conv": 45.0,
+"dconv": -4.0,
 "run": 5,
 "mancano": 4,
 "affid": "🟡 Media"
@@ -883,7 +883,7 @@
 "tipo": "long",
 "giorni": 3,
 "rend": 1.3,
-"conv": 33.0,
+"conv": 34.0,
 "dconv": -6.0,
 "run": 6,
 "mancano": 4,
@@ -1111,8 +1111,8 @@
 "tipo": "long",
 "giorni": 3,
 "rend": 0.3,
-"conv": 40.0,
-"dconv": -2.0,
+"conv": 39.0,
+"dconv": -3.0,
 "run": 5,
 "mancano": 4,
 "affid": "🔴 Bassa"
@@ -1639,7 +1639,7 @@
 "tipo": "long",
 "giorni": 3,
 "rend": -1.0,
-"conv": 47.0,
+"conv": 48.0,
 "dconv": 4.0,
 "run": 5,
 "mancano": 4,
@@ -1839,12 +1839,12 @@
 },
 {
 "t": "PBR",
-"nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
+"nome": "Petroleo Brasileiro SA Petrobras",
 "tipo": "long",
 "giorni": 3,
 "rend": -1.7,
-"conv": 64.0,
-"dconv": 0.0,
+"conv": 53.0,
+"dconv": -5.0,
 "run": 5,
 "mancano": 4,
 "affid": "🟡 Media"
@@ -1947,12 +1947,12 @@
 },
 {
 "t": "PBR-A",
-"nome": "Petroleo Brasileiro SA Petrobras",
+"nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
 "tipo": "long",
 "giorni": 3,
 "rend": -2.3,
-"conv": 53.0,
-"dconv": -0.0,
+"conv": 64.0,
+"dconv": 4.0,
 "run": 3,
 "mancano": 4,
 "affid": "🟡 Media"
@@ -2083,8 +2083,8 @@
 "tipo": "long",
 "giorni": 3,
 "rend": -3.0,
-"conv": 62.0,
-"dconv": -1.0,
+"conv": 63.0,
+"dconv": -0.0,
 "run": 5,
 "mancano": 4,
 "affid": "🟡 Media"
@@ -2431,8 +2431,8 @@
 "tipo": "short",
 "giorni": 2,
 "rend": -5.9,
-"conv": 75.0,
-"dconv": 2.0,
+"conv": 73.0,
+"dconv": 1.0,
 "run": 5,
 "mancano": 1,
 "affid": "🟡 Media"
@@ -2547,12 +2547,12 @@
 },
 {
 "t": "GAP",
-"nome": "The Gap, Inc.",
+"nome": "GAP INC",
 "tipo": "long",
 "giorni": 3,
 "rend": -7.5,
-"conv": 54.0,
-"dconv": 5.0,
+"conv": 46.0,
+"dconv": 1.0,
 "run": 3,
 "mancano": 4,
 "affid": "🟡 Media"
@@ -3105,14 +3105,14 @@
 "tipo": "long",
 "auto": true,
 "aggiunta": "2026-08-14",
-"conv": 51.0,
+"conv": 43.0,
 "affid": "🟡 Media",
-"salita": 66.0,
-"perdita": 22.0,
+"salita": 49.0,
+"perdita": 38.0,
 "prezzo": 36.03,
 "ingresso": 27.97,
 "rend": 28.8,
-"dconv": -10.0,
+"dconv": -18.0,
 "bersaglio": 31.4472,
 "stop": 24.6404,
 "uscita": "",
@@ -4284,18 +4284,6 @@
 },
 "anticipo": [
 {
-"t": "UNF",
-"nome": "UNF",
-"tipo": "short",
-"conv": 75.0,
-"dconv": 2.0,
-"giorni": 2,
-"rend": -5.9,
-"salita": 53.0,
-"perdita": 3.0,
-"affid": "🟡 Media"
-},
-{
 "t": "ADXN",
 "nome": "ADXN",
 "tipo": "short",
@@ -4306,6 +4294,18 @@
 "salita": 52.0,
 "perdita": 9.0,
 "affid": "🔴 Bassa"
+},
+{
+"t": "UNF",
+"nome": "UNF",
+"tipo": "short",
+"conv": 73.0,
+"dconv": 1.0,
+"giorni": 2,
+"rend": -5.9,
+"salita": 53.0,
+"perdita": 3.0,
+"affid": "🟡 Media"
 },
 {
 "t": "HWC",
@@ -4346,5 +4346,5 @@
 ],
 "portafoglio": [],
 "richieste": [],
-"giro": "2026-12-06 11:58"
+"giro": "2026-12-06 13:58"
 }
