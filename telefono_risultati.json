@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-07 13:13",
+"aggiornato": "2026-12-07 22:58",
 "metodi": {
 "short": {
 "vendite": [
@@ -65,7 +65,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 125,
+"scelte": 126,
 "vendite": {
 "soglia": {
 "n": 66,
@@ -275,7 +275,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 293,
+"scelte": 294,
 "vendite": {
 "soglia": {
 "n": 229,
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-07 12:13",
+"aggiornato": "2026-12-07 21:57",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -634,7 +634,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 18,
+"scelte": 19,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -844,7 +844,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 337,
+"scelte": 338,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-07 12:13",
+"aggiornato": "2026-12-07 21:57",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -951,22 +951,22 @@
 "quante": 246,
 "celle": {
 "soglia": {
-"n": 229,
+"n": 233,
 "med": -2.21,
 "hit": 39.0,
-"netto": -3.2
+"netto": -3.21
 },
 "7g": {
-"n": 244,
-"med": -0.66,
-"hit": 46.0,
-"netto": -2.21
+"n": 245,
+"med": -0.65,
+"hit": 47.0,
+"netto": -2.2
 },
 "30g": {
-"n": 229,
+"n": 233,
 "med": -2.21,
 "hit": 39.0,
-"netto": -3.04
+"netto": -3.06
 }
 }
 },
@@ -976,22 +976,22 @@
 "quante": 183,
 "celle": {
 "soglia": {
-"n": 170,
-"med": -3.08,
+"n": 173,
+"med": -3.03,
 "hit": 40.0,
-"netto": -3.22
+"netto": -3.25
 },
 "7g": {
-"n": 181,
-"med": -0.7,
-"hit": 46.0,
-"netto": -2.46
+"n": 182,
+"med": -0.69,
+"hit": 47.0,
+"netto": -2.45
 },
 "30g": {
-"n": 170,
-"med": -3.08,
+"n": 173,
+"med": -3.03,
 "hit": 39.0,
-"netto": -3.07
+"netto": -3.1
 }
 }
 },
@@ -1001,10 +1001,10 @@
 "quante": 248,
 "celle": {
 "soglia": {
-"n": 226,
-"med": -1.23,
+"n": 231,
+"med": -1.26,
 "hit": 44.0,
-"netto": -3.39
+"netto": -3.36
 },
 "7g": {
 "n": 246,
@@ -1013,10 +1013,10 @@
 "netto": -2.67
 },
 "30g": {
-"n": 226,
-"med": -1.6,
+"n": 231,
+"med": -1.76,
 "hit": 43.0,
-"netto": -3.23
+"netto": -3.2
 }
 }
 },
@@ -1026,10 +1026,10 @@
 "quante": 178,
 "celle": {
 "soglia": {
-"n": 145,
-"med": -2.38,
+"n": 147,
+"med": -1.95,
 "hit": 42.0,
-"netto": -3.29
+"netto": -3.26
 },
 "7g": {
 "n": 175,
@@ -1038,10 +1038,10 @@
 "netto": -2.45
 },
 "30g": {
-"n": 145,
-"med": -2.73,
+"n": 147,
+"med": -2.66,
 "hit": 39.0,
-"netto": -3.23
+"netto": -3.19
 }
 }
 },
@@ -1051,10 +1051,10 @@
 "quante": 175,
 "celle": {
 "soglia": {
-"n": 129,
-"med": -0.04,
-"hit": 50.0,
-"netto": -3.1
+"n": 134,
+"med": -0.24,
+"hit": 49.0,
+"netto": -3.07
 },
 "7g": {
 "n": 165,
@@ -1063,10 +1063,10 @@
 "netto": -2.13
 },
 "30g": {
-"n": 129,
-"med": -1.14,
+"n": 134,
+"med": -1.23,
 "hit": 46.0,
-"netto": -3.04
+"netto": -3.01
 }
 }
 }
@@ -1117,10 +1117,10 @@
 "quante": 82,
 "celle": {
 "30g": {
-"n": 75,
-"med": -0.38,
-"hit": 49.0,
-"netto": -2.68
+"n": 76,
+"med": -0.15,
+"hit": 50.0,
+"netto": -2.67
 }
 }
 },
@@ -1130,10 +1130,10 @@
 "quante": 61,
 "celle": {
 "30g": {
-"n": 48,
-"med": -0.29,
-"hit": 48.0,
-"netto": -2.13
+"n": 52,
+"med": -0.64,
+"hit": 46.0,
+"netto": -2.15
 }
 }
 },
@@ -1143,10 +1143,10 @@
 "quante": 81,
 "celle": {
 "30g": {
-"n": 72,
-"med": -1.95,
-"hit": 43.0,
-"netto": -2.82
+"n": 73,
+"med": -1.98,
+"hit": 42.0,
+"netto": -2.83
 }
 }
 },
@@ -1386,15 +1386,15 @@
 "calcolata_il": "2026-12-07 10:12"
 },
 "righe": {
-"archivio/scatti": 26048,
+"archivio/scatti": 26095,
 "archivio/mondo": 111,
 "archivio/settori": 1221,
-"archivio/profili": 26337,
-"archivio/notizie": 4352,
-"archivio/esiti": 55951,
+"archivio/profili": 26399,
+"archivio/notizie": 4356,
+"archivio/esiti": 55952,
 "archivio/osservazioni": 24758,
 "archivio/regole": 78,
-"archivio/ombra": 6866,
+"archivio/ombra": 6868,
 "archivio/metodi_avvii": 15
 }
 },
