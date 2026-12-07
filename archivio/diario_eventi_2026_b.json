@@ -5855,5 +5855,69 @@
 "atr": 1.1735,
 "res": {},
 "bad_data": "salto di prezzo oltre il 25%: probabile raggruppamento di azioni"
+},
+{
+"episodio": "short:FSLR:2026-09-24",
+"ticker": "FSLR",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-09-28 00:35",
+"data": "2026-09-28 00:33",
+"prezzo": 177.71,
+"conv": 68,
+"prob_gain": 50,
+"prob_loss": 10,
+"reliab": "🟡 Media",
+"mkt": 0.1607,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 210.8416,
+"media20": 199.653,
+"quattro_atr": 218.8601,
+"meta_caduta": 213.88,
+"bollinger": 219.7078,
+"consigliata": 210.8416
+},
+"stop": 157.135,
+"atr": 10.2875,
+"res": {
+"7g": -1.56,
+"30g": -3.13,
+"soglia": -3.13
+},
+"res_soglia": {
+"media50": {
+"ret": -3.13,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -3.13,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -3.13,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -3.13,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -3.13,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -3.13,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
