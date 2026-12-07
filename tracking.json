@@ -99,7 +99,7 @@
 "max_date": "2026-11-04 19:53",
 "exit_notified": false,
 "warn_since": "2026-12-04",
-"warn": "in perdita da 107 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 108 giorni di Borsa: valuta l'uscita"
 },
 "XLE": {
 "kind": "short",
@@ -2916,7 +2916,7 @@
 "notified": true,
 "entry_check": "2026-12-07",
 "warn_since": "2026-12-04",
-"warn": "in perdita da 44 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 45 giorni di Borsa: valuta l'uscita"
 },
 "JLHL": {
 "kind": "short",
@@ -4522,7 +4522,7 @@
 "notified": true,
 "entry_check": "2026-12-06",
 "warn_since": "2026-12-05",
-"warn": "in perdita da 28 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 29 giorni di Borsa: valuta l'uscita"
 },
 "MB.MI": {
 "kind": "short",
@@ -4687,7 +4687,7 @@
 "notified": true,
 "entry_check": "2026-12-06",
 "warn_since": "2026-12-05",
-"warn": "in perdita da 27 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 28 giorni di Borsa: valuta l'uscita"
 },
 "UCG.MI": {
 "kind": "short",
@@ -5284,7 +5284,7 @@
 "notified": true,
 "entry_check": "2026-12-06",
 "warn_since": "2026-12-03",
-"warn": "in perdita da 21 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 22 giorni di Borsa: valuta l'uscita"
 },
 "JBHT": {
 "kind": "short",
@@ -5394,107 +5394,6 @@
 "tipo": "bersaglio"
 },
 "incasso_notified": true
-},
-"NMIH": {
-"kind": "short",
-"added": "2026-11-11",
-"note": "🤖 Promossa il 2026-11-11: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +5.5% e la convenienza (64) regge.",
-"name": "NMIH",
-"snapshots": [
-{
-"name": "NMIH",
-"price": 37.73,
-"rsi": 35.9635,
-"dd_high": -17.4579,
-"occasione": 45,
-"convenienza": 72,
-"prob_gain": 51,
-"prob_loss": 3,
-"exp_ret": 0.3,
-"gain": 6.6411,
-"reliab": "🟢 Alta",
-"target": 40.2357,
-"stop": 35.2552,
-"date": "2026-12-03 09:56"
-},
-{
-"name": "NMIH",
-"price": 37.14,
-"rsi": 32.9332,
-"dd_high": -18.7486,
-"occasione": 22,
-"convenienza": 75,
-"prob_gain": 52,
-"prob_loss": 2,
-"exp_ret": 0.3,
-"gain": 8.0633,
-"reliab": "🟢 Alta",
-"target": 40.1347,
-"stop": 34.7006,
-"date": "2026-12-03 20:59"
-},
-{
-"name": "NMIH",
-"price": 37.2,
-"rsi": 33.2178,
-"dd_high": -18.6174,
-"occasione": 22,
-"convenienza": 75,
-"prob_gain": 52,
-"prob_loss": 3,
-"exp_ret": 0.3,
-"gain": 7.8922,
-"reliab": "🟢 Alta",
-"target": 40.1359,
-"stop": 34.7606,
-"date": "2026-12-03 23:00"
-},
-{
-"name": "NMIH",
-"price": 37.67,
-"rsi": 37.7561,
-"dd_high": -17.5892,
-"occasione": 42,
-"convenienza": 72,
-"prob_gain": 51,
-"prob_loss": 3,
-"exp_ret": 0.2,
-"gain": 6.339,
-"reliab": "🟢 Alta",
-"target": 40.0579,
-"stop": 35.3034,
-"date": "2026-12-04 20:28"
-},
-{
-"name": "NMIH",
-"price": 37.92,
-"rsi": 39.9275,
-"dd_high": -17.0422,
-"occasione": 38,
-"convenienza": 70,
-"prob_gain": 52,
-"prob_loss": 2,
-"exp_ret": 0.2,
-"gain": 5.6511,
-"reliab": "🟢 Alta",
-"target": 40.0629,
-"stop": 35.5363,
-"date": "2026-12-04 22:30"
-}
-],
-"entry_price": 38.73,
-"entry_target": 41.7919,
-"entry_stop": 35.5384,
-"entry_conv": 70,
-"entry_date": "2026-11-11 01:41",
-"entry_src": "scatto",
-"max_price": 39.46,
-"max_date": "2026-11-25 23:31",
-"auto": true,
-"notified": false,
-"entry_check": "2026-12-06",
-"warn_since": "2026-12-01",
-"warn": "in perdita da 16 giorni di Borsa: valuta l'uscita"
 },
 "FFIV": {
 "kind": "short",
@@ -5820,107 +5719,6 @@
 "notified": true,
 "entry_check": "2026-12-06"
 },
-"ACAD": {
-"kind": "short",
-"added": "2026-11-13",
-"note": "🤖 Promossa il 2026-11-13: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +9.9% e la convenienza (67) regge.",
-"name": "ACAD",
-"snapshots": [
-{
-"name": "ACAD",
-"price": 17.62,
-"rsi": 39.3744,
-"dd_high": -42.3618,
-"occasione": 20,
-"convenienza": 76,
-"prob_gain": 54,
-"prob_loss": 12,
-"exp_ret": 1.0,
-"gain": 10.8592,
-"reliab": "🟡 Media",
-"target": 19.5334,
-"stop": 15.8692,
-"date": "2026-12-03 09:56"
-},
-{
-"name": "ACAD",
-"price": 17.805,
-"rsi": 41.2641,
-"dd_high": -41.7566,
-"occasione": 45,
-"convenienza": 75,
-"prob_gain": 53,
-"prob_loss": 14,
-"exp_ret": 0.7,
-"gain": 8.8509,
-"reliab": "🟡 Media",
-"target": 19.3809,
-"stop": 16.1323,
-"date": "2026-12-03 20:59"
-},
-{
-"name": "ACAD",
-"price": 17.9,
-"rsi": 42.1894,
-"dd_high": -41.4459,
-"occasione": 44,
-"convenienza": 74,
-"prob_gain": 53,
-"prob_loss": 12,
-"exp_ret": 1.0,
-"gain": 8.2838,
-"reliab": "🟡 Media",
-"target": 19.3828,
-"stop": 16.2173,
-"date": "2026-12-03 23:00"
-},
-{
-"name": "ACAD",
-"price": 18.01,
-"rsi": 43.2534,
-"dd_high": -41.1024,
-"occasione": 42,
-"convenienza": 74,
-"prob_gain": 55,
-"prob_loss": 10,
-"exp_ret": 0.9,
-"gain": 7.1886,
-"reliab": "🟡 Media",
-"target": 19.2993,
-"stop": 16.3678,
-"date": "2026-12-04 20:28"
-},
-{
-"name": "ACAD",
-"price": 17.87,
-"rsi": 41.9646,
-"dd_high": -41.544,
-"occasione": 15,
-"convenienza": 74,
-"prob_gain": 55,
-"prob_loss": 10,
-"exp_ret": 1.5,
-"gain": 7.9832,
-"reliab": "🟡 Media",
-"target": 19.2966,
-"stop": 16.2328,
-"date": "2026-12-04 22:30"
-}
-],
-"entry_price": 18.14,
-"entry_target": 21.968,
-"entry_stop": 15.9851,
-"entry_conv": 79,
-"entry_date": "2026-11-13 01:18",
-"entry_src": "scatto",
-"max_price": 19.35,
-"max_date": "2026-11-16 18:28",
-"auto": true,
-"notified": false,
-"entry_check": "2026-12-06",
-"warn_since": "2026-12-01",
-"warn": "in perdita da 14 giorni di Borsa: valuta l'uscita"
-},
 "DT": {
 "kind": "short",
 "added": "2026-11-16",
@@ -6218,7 +6016,7 @@
 "notified": false,
 "entry_check": "2026-12-06",
 "warn_since": "2026-12-02",
-"warn": "in perdita da 7 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 8 giorni di Borsa: valuta l'uscita"
 },
 "QQQ": {
 "kind": "short",
@@ -6418,7 +6216,7 @@
 "notified": false,
 "entry_check": "2026-12-06",
 "warn_since": "2026-12-03",
-"warn": "in perdita da 6 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 7 giorni di Borsa: valuta l'uscita"
 },
 "VEA": {
 "kind": "short",
