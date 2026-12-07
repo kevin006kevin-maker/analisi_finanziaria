@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-06 23:00",
+"aggiornato": "2026-12-07 09:18",
 "metodi": {
 "short": {
 "vendite": [
@@ -195,7 +195,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 17,
+"scelte": 19,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -356,8 +356,8 @@
 "scelte": 237,
 "vendite": {
 "soglia": {
-"n": 182,
-"med": -0.96,
+"n": 183,
+"med": -1.07,
 "hit": 44.0,
 "eccesso": null
 },
@@ -368,10 +368,10 @@
 "eccesso": 0.35
 },
 "30g": {
-"n": 182,
-"med": -1.08,
+"n": 183,
+"med": -1.09,
 "hit": 43.0,
-"eccesso": 2.06
+"eccesso": 1.98
 }
 }
 },
@@ -405,12 +405,12 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 568,
+"scelte": 570,
 "vendite": {
 "soglia": {
-"n": 449,
-"med": -1.7,
-"hit": 45.0,
+"n": 450,
+"med": -1.74,
+"hit": 44.0,
 "eccesso": null
 },
 "7g": {
@@ -420,9 +420,9 @@
 "eccesso": 0.21
 },
 "30g": {
-"n": 449,
-"med": -1.7,
-"hit": 45.0,
+"n": 450,
+"med": -1.74,
+"hit": 44.0,
 "eccesso": 1.83
 }
 }
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-06 17:55",
+"aggiornato": "2026-12-07 08:16",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -487,10 +487,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 14,
-"med": -8.34,
-"hit": 29.0,
-"eccesso": -1.63
+"n": 15,
+"med": -8.27,
+"hit": 33.0,
+"eccesso": -1.53
 },
 "365g": {
 "n": 0,
@@ -556,7 +556,7 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 55,
+"scelte": 56,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -591,10 +591,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 48,
-"med": -12.0,
-"hit": 17.0,
-"eccesso": -6.66
+"n": 49,
+"med": -11.89,
+"hit": 18.0,
+"eccesso": -6.54
 },
 "365g": {
 "n": 0,
@@ -634,7 +634,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 14,
+"scelte": 18,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -660,7 +660,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 7,
+"scelte": 9,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -697,10 +697,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 81,
-"med": -3.55,
+"n": 82,
+"med": -3.4,
 "hit": 40.0,
-"eccesso": -0.76
+"eccesso": -0.61
 },
 "365g": {
 "n": 0,
@@ -766,7 +766,7 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 94,
+"scelte": 95,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -801,10 +801,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 135,
-"med": -5.12,
-"hit": 33.0,
-"eccesso": -2.87
+"n": 136,
+"med": -5.03,
+"hit": 34.0,
+"eccesso": -2.74
 },
 "365g": {
 "n": 0,
@@ -844,7 +844,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 333,
+"scelte": 337,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -853,10 +853,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 241,
-"med": -3.75,
+"n": 244,
+"med": -3.5,
 "hit": 37.0,
-"eccesso": -0.98
+"eccesso": -0.92
 },
 "365g": {
 "n": 0,
@@ -870,7 +870,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 219,
+"scelte": 221,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -879,10 +879,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 173,
-"med": -2.4,
+"n": 175,
+"med": -2.2,
 "hit": 38.0,
-"eccesso": 0.2
+"eccesso": 0.39
 },
 "365g": {
 "n": 0,
@@ -909,7 +909,7 @@
 },
 "qualita_forza": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 48 occasioni misurate a 30 giorni (ne servono almeno 30) e 10 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 49 occasioni misurate a 30 giorni (ne servono almeno 30) e 11 giornate con entrambi (ne servono 15)."
 },
 "lezioni_breve": {
 "stato": "presto",
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-06 21:59",
+"aggiornato": "2026-12-07 08:16",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -998,7 +998,7 @@
 {
 "chiave": "s3_fine_osservazione",
 "nome": "Alla fine dei giorni di osservazione",
-"quante": 247,
+"quante": 248,
 "celle": {
 "soglia": {
 "n": 226,
@@ -1084,7 +1084,7 @@
 },
 {
 "nome": "Alla fine dei giorni di osservazione",
-"quante": 248,
+"quante": 249,
 "passa": 100.0
 },
 {
@@ -1386,35 +1386,59 @@
 "calcolata_il": "2026-12-06 21:58"
 },
 "righe": {
-"archivio/scatti": 25904,
-"archivio/mondo": 110,
-"archivio/settori": 1210,
-"archivio/profili": 26192,
-"archivio/notizie": 4333,
-"archivio/esiti": 55448,
-"archivio/osservazioni": 24686,
-"archivio/regole": 77,
-"archivio/ombra": 6857,
+"archivio/scatti": 26048,
+"archivio/mondo": 111,
+"archivio/settori": 1221,
+"archivio/profili": 26335,
+"archivio/notizie": 4349,
+"archivio/esiti": 55634,
+"archivio/osservazioni": 24758,
+"archivio/regole": 78,
+"archivio/ombra": 6866,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1752,
+"righe": 1755,
 "episodi": 442,
 "per_evento": {
 "ingresso_osservazione": 331,
 "ingresso_anticipo": 249,
-"fine_osservazione": 329,
+"fine_osservazione": 330,
 "salita_2pct": 264,
 "promozione": 189,
 "fine_verifica": 186,
-"uscita": 204
+"uscita": 206
 },
 "dal": "2026-08-21",
-"al": "2026-12-04"
+"al": "2026-12-07"
 },
 "ultimi": [
+{
+"t": "UNF",
+"tipo": "short",
+"evento": "fine_osservazione",
+"data": "2026-12-07 09:02",
+"prezzo": 202.5,
+"conv": 74.0
+},
+{
+"t": "ACAD",
+"tipo": "short",
+"evento": "uscita",
+"data": "2026-12-07 09:09",
+"prezzo": 17.87,
+"conv": 74.0
+},
+{
+"t": "NMIH",
+"tipo": "short",
+"evento": "uscita",
+"data": "2026-12-07 09:08",
+"prezzo": 37.92,
+"conv": 70.0
+},
 {
 "t": "XLK",
 "tipo": "short",
@@ -1710,30 +1734,6 @@
 "data": "2026-11-25 23:28",
 "prezzo": 716.7,
 "conv": null
-},
-{
-"t": "VEA",
-"tipo": "short",
-"evento": "fine_osservazione",
-"data": "2026-11-27 00:20",
-"prezzo": 65.67,
-"conv": 71.0
-},
-{
-"t": "SUJA",
-"tipo": "short",
-"evento": "uscita",
-"data": "2026-11-27 00:22",
-"prezzo": 4.85,
-"conv": 69.0
-},
-{
-"t": "MTDR",
-"tipo": "short",
-"evento": "uscita",
-"data": "2026-11-27 00:22",
-"prezzo": 47.94,
-"conv": 74.0
 }
 ]
 }
