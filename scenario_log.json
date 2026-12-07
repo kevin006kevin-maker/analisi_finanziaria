@@ -25126,7 +25126,45 @@
 "prob_gain": 52,
 "prob_loss": 2,
 "conv": 57,
-"res": {}
+"res": {},
+"passaggi": {
+"osservazione": {
+"data": "2026-10-01 16:46",
+"prezzo": 17.235,
+"conv": 64,
+"prob_gain": 52,
+"prob_loss": 3,
+"reliab": "🟢 Alta",
+"mkt": -0.2598
+},
+"anticipo": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-07",
+"prezzo": 17.245,
+"conv": 57,
+"prob_gain": 52,
+"prob_loss": 2,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+}
 },
 {
 "ticker": "UNF",
@@ -25147,6 +25185,44 @@
 "prob_gain": 53,
 "prob_loss": 3,
 "conv": 74,
-"res": {}
+"res": {},
+"passaggi": {
+"osservazione": {
+"data": "2026-12-02 19:11",
+"prezzo": 215.205,
+"conv": 73,
+"prob_gain": 46,
+"prob_loss": 3,
+"reliab": "🟡 Media",
+"mkt": -1.9826
+},
+"anticipo": {
+"data": "2026-12-03",
+"prezzo": 216.17,
+"conv": 74,
+"prob_gain": 50,
+"prob_loss": 2,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-07",
+"prezzo": 202.5,
+"conv": 74,
+"prob_gain": 53,
+"prob_loss": 3,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+}
 }
 ]
