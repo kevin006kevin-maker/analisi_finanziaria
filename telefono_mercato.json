@@ -1,10 +1,10 @@
 {
-"aggiornato": "2026-12-07 09:18",
+"aggiornato": "2026-12-07 11:14",
 "short": [
 {
 "t": "UNF",
 "nome": "UNF",
-"conv": 74.0,
+"conv": 73.0,
 "prezzo": 202.5,
 "dal_max": -32.8,
 "perf": -16.7,
@@ -18,7 +18,7 @@
 {
 "t": "SNDK",
 "nome": "SNDK",
-"conv": 52.0,
+"conv": 53.0,
 "prezzo": 102.46,
 "dal_max": -64.9,
 "perf": 1.6,
@@ -48,7 +48,7 @@
 {
 "t": "NVDA",
 "nome": "NVIDIA Corporation",
-"conv": 74.0,
+"conv": 75.0,
 "prezzo": 138.81,
 "dal_max": -42.0,
 "perf": -23.9,
@@ -62,7 +62,7 @@
 {
 "t": "PBR-A",
 "nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
-"conv": 64.0,
+"conv": 65.0,
 "prezzo": 14.64,
 "dal_max": -37.8,
 "perf": 27.4,
@@ -116,20 +116,6 @@
 "stato": "in osservazione"
 },
 {
-"t": "KGC",
-"nome": "Kinross Gold Corporation",
-"conv": 54.0,
-"prezzo": 20.25,
-"dal_max": -46.8,
-"perf": -25.8,
-"salita": 54.0,
-"perdita": 33.0,
-"affid": "🟡 Media",
-"settore": "Basic Materials",
-"perche": "qualità del business 78/100 · ⚠️ trend incerto · in saldo: 47% sotto il massimo dell'anno · ultimo anno -26%",
-"stato": "in osservazione"
-},
-{
 "t": "T",
 "nome": "AT&T INC.",
 "conv": 54.0,
@@ -146,7 +132,7 @@
 {
 "t": "PBR",
 "nome": "Petroleo Brasileiro SA Petrobras",
-"conv": 53.0,
+"conv": 54.0,
 "prezzo": 16.49,
 "dal_max": -37.0,
 "perf": 35.9,
@@ -155,6 +141,20 @@
 "affid": "🟡 Media",
 "settore": "Energy",
 "perche": "qualità del business 73/100 · ✅ conti che tengono · ROIC 17% · in saldo: 37% sotto il massimo dell'anno · ricavi 3 anni -8%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "KGC",
+"nome": "Kinross Gold Corporation",
+"conv": 54.0,
+"prezzo": 20.25,
+"dal_max": -46.8,
+"perf": -25.8,
+"salita": 54.0,
+"perdita": 33.0,
+"affid": "🟡 Media",
+"settore": "Basic Materials",
+"perche": "qualità del business 78/100 · ⚠️ trend incerto · in saldo: 47% sotto il massimo dell'anno · ultimo anno -26%",
 "stato": "in osservazione"
 },
 {
@@ -200,6 +200,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "GFI",
+"nome": "Gold Fields Ltd",
+"conv": 51.0,
+"prezzo": 36.93,
+"dal_max": -40.0,
+"perf": -12.5,
+"salita": 58.0,
+"perdita": 30.0,
+"affid": "🔴 Bassa",
+"settore": "Metals & Mining",
+"perche": "qualità del business 91/100 · ✅ conti che tengono · ROIC 35% · in saldo: 40% sotto il massimo dell'anno · ricavi 3 anni +27%/anno",
+"stato": "in osservazione"
+},
+{
 "t": "CDE",
 "nome": "Coeur Mining, Inc.",
 "conv": 51.0,
@@ -211,6 +225,20 @@
 "affid": "🔴 Bassa",
 "settore": "Metals & Mining",
 "perche": "qualità del business 78/100 · ✅ conti che tengono · ROIC 7% · in saldo: 51% sotto il massimo dell'anno · ricavi 3 anni +38%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "ECG",
+"nome": "Everus Construction Group, Inc.",
+"conv": 51.0,
+"prezzo": 88.4,
+"dal_max": -47.7,
+"perf": -3.7,
+"salita": 62.0,
+"perdita": 29.0,
+"affid": "🔴 Bassa",
+"settore": "Construction",
+"perche": "qualità del business 71/100 · ✅ conti che tengono · ROIC 27% · in saldo: 48% sotto il massimo dell'anno · ricavi 3 anni +12%/anno",
 "stato": "in osservazione"
 },
 {
@@ -228,37 +256,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "GFI",
-"nome": "Gold Fields Ltd",
-"conv": 50.0,
-"prezzo": 36.93,
-"dal_max": -40.0,
-"perf": -12.5,
-"salita": 58.0,
-"perdita": 30.0,
-"affid": "🔴 Bassa",
-"settore": "Metals & Mining",
-"perche": "qualità del business 91/100 · ✅ conti che tengono · ROIC 35% · in saldo: 40% sotto il massimo dell'anno · ricavi 3 anni +27%/anno",
-"stato": "in osservazione"
-},
-{
-"t": "ECG",
-"nome": "Everus Construction Group, Inc.",
-"conv": 50.0,
-"prezzo": 88.4,
-"dal_max": -47.7,
-"perf": -3.7,
-"salita": 62.0,
-"perdita": 29.0,
-"affid": "🔴 Bassa",
-"settore": "Construction",
-"perche": "qualità del business 71/100 · ✅ conti che tengono · ROIC 27% · in saldo: 48% sotto il massimo dell'anno · ricavi 3 anni +12%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "NU",
 "nome": "Nu Holdings Ltd.",
-"conv": 49.0,
+"conv": 50.0,
 "prezzo": 11.99,
 "dal_max": -36.1,
 "perf": -28.2,
@@ -267,6 +267,20 @@
 "affid": "🟡 Media",
 "settore": "Banking",
 "perche": "qualità del business 64/100 · ✅ conti che tengono · ROIC 6% · in saldo: 36% sotto il massimo dell'anno · ricavi 3 anni +49%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "OXY",
+"nome": "Occidental Petroleum Corp",
+"conv": 49.0,
+"prezzo": 54.56,
+"dal_max": -17.6,
+"perf": 28.6,
+"salita": 67.0,
+"perdita": 20.0,
+"affid": "🟡 Media",
+"settore": "Energy",
+"perche": "qualità del business 75/100 · ✅ conti che tengono · ROIC 15% · in saldo: 18% sotto il massimo dell'anno · ricavi 3 anni -16%/anno",
 "stato": "in osservazione"
 },
 {
@@ -284,23 +298,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "OXY",
-"nome": "Occidental Petroleum Corp",
-"conv": 48.0,
-"prezzo": 54.56,
-"dal_max": -17.6,
-"perf": 28.6,
-"salita": 67.0,
-"perdita": 20.0,
-"affid": "🟡 Media",
-"settore": "Energy",
-"perche": "qualità del business 75/100 · ✅ conti che tengono · ROIC 15% · in saldo: 18% sotto il massimo dell'anno · ricavi 3 anni -16%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "ENVA",
 "nome": "Enova International, Inc.",
-"conv": 47.0,
+"conv": 48.0,
 "prezzo": 165.81,
 "dal_max": -37.5,
 "perf": 22.5,
@@ -384,7 +384,7 @@
 {
 "t": "UMC",
 "nome": "United Microelectronics Corp",
-"conv": 39.0,
+"conv": 40.0,
 "prezzo": 13.84,
 "dal_max": -50.6,
 "perf": 72.6,
@@ -410,23 +410,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "CCL",
-"nome": "Carnival Corporation Ltd",
-"conv": 34.0,
-"prezzo": 29.02,
-"dal_max": -14.6,
-"perf": 12.2,
-"salita": 61.0,
-"perdita": 26.0,
-"affid": "🟡 Media",
-"settore": "Hotels, Restaurants & Leisure",
-"perche": "qualità nella media 60/100 · ✅ conti che tengono · ROIC 8% · in saldo: 15% sotto il massimo dell'anno · ricavi 3 anni +30%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "NCLH",
 "nome": "Norwegian Cruise Line Holdings Ltd",
-"conv": 34.0,
+"conv": 35.0,
 "prezzo": 18.64,
 "dal_max": -25.5,
 "perf": -1.5,
@@ -440,15 +426,29 @@
 {
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
-"conv": 34.0,
-"prezzo": 39.755,
-"dal_max": -42.7,
-"perf": 78.8,
-"salita": 59.0,
-"perdita": 31.0,
+"conv": 35.0,
+"prezzo": 38.905,
+"dal_max": -43.9,
+"perf": 75.0,
+"salita": 61.0,
+"perdita": 30.0,
 "affid": "🟡 Media",
 "settore": "Technology",
-"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 43% sotto il massimo dell'anno · ultimo anno +79%",
+"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 44% sotto il massimo dell'anno · ultimo anno +75%",
+"stato": "in osservazione"
+},
+{
+"t": "CCL",
+"nome": "Carnival Corporation Ltd",
+"conv": 34.0,
+"prezzo": 29.02,
+"dal_max": -14.6,
+"perf": 12.2,
+"salita": 61.0,
+"perdita": 26.0,
+"affid": "🟡 Media",
+"settore": "Hotels, Restaurants & Leisure",
+"perche": "qualità nella media 60/100 · ✅ conti che tengono · ROIC 8% · in saldo: 15% sotto il massimo dell'anno · ricavi 3 anni +30%/anno",
 "stato": "in osservazione"
 },
 {
@@ -468,15 +468,15 @@
 {
 "t": "LDO.MI",
 "nome": "LEONARDO",
-"conv": 29.0,
-"prezzo": 55.64,
-"dal_max": -13.4,
-"perf": 15.5,
-"salita": 61.0,
-"perdita": 24.0,
+"conv": 30.0,
+"prezzo": 55.53,
+"dal_max": -13.6,
+"perf": 15.2,
+"salita": 64.0,
+"perdita": 21.0,
 "affid": "🟡 Media",
 "settore": "Industrials",
-"perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 13% sotto il massimo dell'anno · ultimo anno +15%",
+"perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 14% sotto il massimo dell'anno · ultimo anno +15%",
 "stato": "in osservazione"
 }
 ]
