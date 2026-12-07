@@ -5762,5 +5762,69 @@
 "giorni": null
 }
 }
+},
+{
+"episodio": "short:GIL:2026-09-24",
+"ticker": "GIL",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-09-28 00:35",
+"data": "2026-09-28 00:33",
+"prezzo": 40.98,
+"conv": 84,
+"prob_gain": 54,
+"prob_loss": 4,
+"reliab": "🟡 Media",
+"mkt": 0.1607,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 52.2658,
+"media20": 48.36,
+"quattro_atr": 48.5747,
+"meta_caduta": 49.745,
+"bollinger": 55.7868,
+"consigliata": 48.5747
+},
+"stop": 37.1827,
+"atr": 1.8987,
+"res": {
+"7g": -1.6,
+"30g": -2.66,
+"soglia": -2.66
+},
+"res_soglia": {
+"media50": {
+"ret": -2.66,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -2.66,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -2.66,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -2.66,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -2.66,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -2.66,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
