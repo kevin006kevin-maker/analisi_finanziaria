@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-07 11:14",
+"aggiornato": "2026-12-07 13:13",
 "osservazione": [
 {
 "t": "CABO",
@@ -146,6 +146,18 @@
 "affid": ""
 },
 {
+"t": "LDO.MI",
+"nome": "LEONARDO",
+"tipo": "long",
+"giorni": 3,
+"rend": 6.7,
+"conv": 30.0,
+"dconv": -12.0,
+"run": 5,
+"mancano": 4,
+"affid": "🟡 Media"
+},
+{
 "t": "DELL",
 "nome": "DELL",
 "tipo": "short",
@@ -156,18 +168,6 @@
 "run": 1,
 "mancano": 0,
 "affid": "🔴 Bassa"
-},
-{
-"t": "LDO.MI",
-"nome": "LEONARDO",
-"tipo": "long",
-"giorni": 3,
-"rend": 6.4,
-"conv": 30.0,
-"dconv": -12.0,
-"run": 5,
-"mancano": 4,
-"affid": "🟡 Media"
 },
 {
 "t": "INIO",
@@ -775,8 +775,8 @@
 "tipo": "long",
 "giorni": 3,
 "rend": 1.2,
-"conv": 35.0,
-"dconv": -4.0,
+"conv": 34.0,
+"dconv": -5.0,
 "run": 6,
 "mancano": 4,
 "affid": "🟡 Media"
@@ -2455,8 +2455,8 @@
 "tipo": "short",
 "giorni": 3,
 "rend": -5.9,
-"conv": 73.0,
-"dconv": 0.0,
+"conv": 74.0,
+"dconv": 1.0,
 "run": 6,
 "mancano": 0,
 "affid": "🟡 Media"
@@ -2495,18 +2495,6 @@
 "dconv": 0.0,
 "run": 0,
 "mancano": 0,
-"affid": ""
-},
-{
-"t": "STLAM.MI",
-"nome": "STELLANTIS",
-"tipo": "long",
-"giorni": 3,
-"rend": -6.1,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
 "affid": ""
 },
 {
@@ -2591,6 +2579,18 @@
 "dconv": 0.0,
 "run": 0,
 "mancano": 0,
+"affid": ""
+},
+{
+"t": "STLAM.MI",
+"nome": "STELLANTIS",
+"tipo": "long",
+"giorni": 3,
+"rend": -7.4,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
 "affid": ""
 },
 {
@@ -3187,22 +3187,22 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-09-02",
-"conv": 62.0,
+"conv": 63.0,
 "affid": "🟢 Alta",
 "salita": 53.0,
-"perdita": 2.0,
-"prezzo": 24.59,
+"perdita": 3.0,
+"prezzo": 24.51,
 "ingresso": 23.305,
-"rend": 5.5,
-"dconv": 6.0,
-"bersaglio": 25.2849,
+"rend": 5.2,
+"dconv": 7.0,
+"bersaglio": 25.2834,
 "stop": 22.256,
 "uscita": "",
-"incasso": "scesa 11% dal massimo (27.66) restando in guadagno (+5.5%): il guadagno si sta sgonfiando",
+"incasso": "scesa 11% dal massimo (27.66) restando in guadagno (+5.2%): il guadagno si sta sgonfiando",
 "avviso": "💰 giù 11% dal massimo",
 "nota": "🤖 Promossa il 2026-09-02: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.3% e la convenienza (56) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 28.4446
+"soglia_suggerita": 28.3521
 },
 {
 "t": "TTAN",
@@ -3532,22 +3532,22 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-10-13",
-"conv": 53.0,
+"conv": 52.0,
 "affid": "🟢 Alta",
-"salita": 49.0,
+"salita": 51.0,
 "perdita": 0.0,
-"prezzo": 44.55,
+"prezzo": 44.65,
 "ingresso": 42.3,
-"rend": 5.3,
-"dconv": -8.0,
+"rend": 5.6,
+"dconv": -9.0,
 "bersaglio": 43.8488,
 "stop": 40.6482,
 "uscita": "",
-"incasso": "bersaglio 43.85 raggiunto (sei a +5.3%): valuta di incassare",
+"incasso": "bersaglio 43.85 raggiunto (sei a +5.6%): valuta di incassare",
 "avviso": "🎯 bersaglio raggiunto",
 "nota": "🤖 Promossa il 2026-10-13: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +3.1% e la convenienza (67) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 51.5335
+"soglia_suggerita": 51.6492
 },
 {
 "t": "JNJ",
@@ -3693,14 +3693,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-10-27",
-"conv": 67.0,
+"conv": 66.0,
 "affid": "🟢 Alta",
-"salita": 50.0,
+"salita": 52.0,
 "perdita": 4.0,
-"prezzo": 13.79,
+"prezzo": 13.805,
 "ingresso": 13.645,
-"rend": 1.1,
-"dconv": -3.0,
+"rend": 1.2,
+"dconv": -4.0,
 "bersaglio": 15.4383,
 "stop": 12.8261,
 "uscita": "",
@@ -3708,7 +3708,7 @@
 "avviso": "—",
 "nota": "🤖 Promossa il 2026-10-27: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +4.2% e la convenienza (59) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 15.9517
+"soglia_suggerita": 15.969
 },
 {
 "t": "MB.MI",
@@ -3716,14 +3716,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-10-28",
-"conv": 62.0,
+"conv": 61.0,
 "affid": "🟢 Alta",
-"salita": 56.0,
-"perdita": 6.0,
-"prezzo": 25.96,
+"salita": 53.0,
+"perdita": 7.0,
+"prezzo": 26.02,
 "ingresso": 25.76,
-"rend": 0.8,
-"dconv": 0.0,
+"rend": 1.0,
+"dconv": -1.0,
 "bersaglio": 27.2374,
 "stop": 24.483,
 "uscita": "",
@@ -3731,7 +3731,7 @@
 "avviso": "—",
 "nota": "🤖 Promossa il 2026-10-28: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.7% e la convenienza (64) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 30.0294
+"soglia_suggerita": 30.0988
 },
 {
 "t": "UCG.MI",
@@ -3739,14 +3739,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-10-29",
-"conv": 58.0,
+"conv": 57.0,
 "affid": "🟢 Alta",
-"salita": 47.0,
-"perdita": 4.0,
-"prezzo": 78.17,
+"salita": 50.0,
+"perdita": 3.0,
+"prezzo": 78.52,
 "ingresso": 73.88,
-"rend": 5.8,
-"dconv": -8.0,
+"rend": 6.3,
+"dconv": -9.0,
 "bersaglio": 80.46,
 "stop": 69.9967,
 "uscita": "",
@@ -3754,7 +3754,7 @@
 "avviso": "—",
 "nota": "🤖 Promossa il 2026-10-29: dopo 4 giorni di Borsa di osservazione il prezzo è risalito di +3.2% e la convenienza (57) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 90.4237
+"soglia_suggerita": 90.8285
 },
 {
 "t": "EEFT",
@@ -4289,8 +4289,8 @@
 "t": "UNF",
 "nome": "UNF",
 "tipo": "short",
-"conv": 73.0,
-"dconv": 0.0,
+"conv": 74.0,
+"dconv": 1.0,
 "giorni": 3,
 "rend": -5.9,
 "salita": 53.0,
@@ -4336,5 +4336,5 @@
 ],
 "portafoglio": [],
 "richieste": [],
-"giro": "2026-12-07 11:14"
+"giro": "2026-12-07 13:13"
 }
