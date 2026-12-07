@@ -26389,5 +26389,102 @@
 "date": "2026-12-02 00:09"
 }
 ]
+},
+{
+"ticker": "NMIH",
+"kind": "short",
+"added": "2026-11-11",
+"removed": "2026-12-07",
+"reason": "in perdita da 17 giorni di Borsa: valuta l'uscita",
+"auto": true,
+"first_price": 38.73,
+"last_price": 37.92,
+"first_target": 41.7919,
+"first_stop": 35.5384,
+"first_src": "scatto",
+"first_sicuro": true,
+"my_target_price": null,
+"snapshots": [
+{
+"name": "NMIH",
+"price": 37.73,
+"rsi": 35.9635,
+"dd_high": -17.4579,
+"occasione": 45,
+"convenienza": 72,
+"prob_gain": 51,
+"prob_loss": 3,
+"exp_ret": 0.3,
+"gain": 6.6411,
+"reliab": "🟢 Alta",
+"target": 40.2357,
+"stop": 35.2552,
+"date": "2026-12-03 09:56"
+},
+{
+"name": "NMIH",
+"price": 37.14,
+"rsi": 32.9332,
+"dd_high": -18.7486,
+"occasione": 22,
+"convenienza": 75,
+"prob_gain": 52,
+"prob_loss": 2,
+"exp_ret": 0.3,
+"gain": 8.0633,
+"reliab": "🟢 Alta",
+"target": 40.1347,
+"stop": 34.7006,
+"date": "2026-12-03 20:59"
+},
+{
+"name": "NMIH",
+"price": 37.2,
+"rsi": 33.2178,
+"dd_high": -18.6174,
+"occasione": 22,
+"convenienza": 75,
+"prob_gain": 52,
+"prob_loss": 3,
+"exp_ret": 0.3,
+"gain": 7.8922,
+"reliab": "🟢 Alta",
+"target": 40.1359,
+"stop": 34.7606,
+"date": "2026-12-03 23:00"
+},
+{
+"name": "NMIH",
+"price": 37.67,
+"rsi": 37.7561,
+"dd_high": -17.5892,
+"occasione": 42,
+"convenienza": 72,
+"prob_gain": 51,
+"prob_loss": 3,
+"exp_ret": 0.2,
+"gain": 6.339,
+"reliab": "🟢 Alta",
+"target": 40.0579,
+"stop": 35.3034,
+"date": "2026-12-04 20:28"
+},
+{
+"name": "NMIH",
+"price": 37.92,
+"rsi": 39.9275,
+"dd_high": -17.0422,
+"occasione": 38,
+"convenienza": 70,
+"prob_gain": 52,
+"prob_loss": 2,
+"exp_ret": 0.2,
+"gain": 5.6511,
+"reliab": "🟢 Alta",
+"target": 40.0629,
+"stop": 35.5363,
+"date": "2026-12-04 22:30"
+}
+]
 }
 ]
