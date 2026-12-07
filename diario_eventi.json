@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:FSLR:2026-09-24",
-"ticker": "FSLR",
-"kind": "short",
-"evento": "ingresso_anticipo",
-"scritto_il": "2026-09-28 00:35",
-"data": "2026-09-28 00:33",
-"prezzo": 177.71,
-"conv": 68,
-"prob_gain": 50,
-"prob_loss": 10,
-"reliab": "🟡 Media",
-"mkt": 0.1607,
-"fonte": "osservazione",
-"note": "pre-segnale diventato solido",
-"dovuto_il": null,
-"soglie": {
-"media50": 210.8416,
-"media20": 199.653,
-"quattro_atr": 218.8601,
-"meta_caduta": 213.88,
-"bollinger": 219.7078,
-"consigliata": 210.8416
-},
-"stop": 157.135,
-"atr": 10.2875,
-"res": {
-"7g": -1.56,
-"30g": -3.13,
-"soglia": -3.13
-},
-"res_soglia": {
-"media50": {
-"ret": -3.13,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -3.13,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -3.13,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -3.13,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -3.13,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -3.13,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:GT:2026-09-23",
 "ticker": "GT",
 "kind": "short",
@@ -40145,5 +40081,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:UNF:2026-12-02",
+"ticker": "UNF",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-12-07 09:11",
+"data": "2026-12-07 09:02",
+"prezzo": 202.5,
+"conv": 74,
+"prob_gain": 53,
+"prob_loss": 3,
+"reliab": "🟡 Media",
+"mkt": -0.7705,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-12-07",
+"soglie": {
+"media50": 247.2402,
+"media20": 229.2655,
+"quattro_atr": 244.6153,
+"meta_caduta": 241.895,
+"bollinger": 251.9302,
+"consigliata": 244.6153
+},
+"stop": 181.4424,
+"atr": 10.5288
 }
 ]
