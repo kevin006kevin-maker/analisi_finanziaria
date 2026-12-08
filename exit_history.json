@@ -26502,5 +26502,70 @@
 "date": "2026-12-04 22:30"
 }
 ]
+},
+{
+"ticker": "SAH",
+"kind": "short",
+"added": "2026-11-24",
+"removed": "2026-12-08",
+"reason": "in perdita da 9 giorni di Borsa: valuta l'uscita",
+"auto": true,
+"first_price": 60.37,
+"last_price": 56.58,
+"first_target": 62.523,
+"first_stop": 54.8334,
+"first_src": "scatto",
+"first_sicuro": true,
+"my_target_price": null,
+"snapshots": [
+{
+"name": "SAH",
+"price": 57.12,
+"rsi": 39.805,
+"dd_high": -49.3698,
+"occasione": 51,
+"convenienza": 75,
+"prob_gain": 53,
+"prob_loss": 8,
+"exp_ret": 0.9,
+"gain": 7.3271,
+"reliab": "🟡 Media",
+"target": 61.2194,
+"stop": 51.7674,
+"date": "2026-12-04 20:28"
+},
+{
+"name": "SAH",
+"price": 57.64,
+"rsi": 41.8995,
+"dd_high": -48.8372,
+"occasione": 47,
+"convenienza": 74,
+"prob_gain": 52,
+"prob_loss": 9,
+"exp_ret": 0.9,
+"gain": 6.2307,
+"reliab": "🟡 Media",
+"target": 61.2314,
+"stop": 52.331,
+"date": "2026-12-04 22:30"
+},
+{
+"name": "SAH",
+"price": 56.58,
+"rsi": 39.298,
+"dd_high": -49.7781,
+"occasione": 23,
+"convenienza": 75,
+"prob_gain": 52,
+"prob_loss": 11,
+"exp_ret": 0.5,
+"gain": 7.9251,
+"reliab": "🟡 Media",
+"target": 61.064,
+"stop": 51.3881,
+"date": "2026-12-07 22:51"
+}
+]
 }
 ]
