@@ -753,7 +753,7 @@
 ],
 "auto": true,
 "notified": true,
-"exit_notified": true,
+"exit_notified": false,
 "entry_price": 10.955,
 "entry_target": 9.2539,
 "entry_stop": 8.2102,
@@ -958,7 +958,7 @@
 "incasso_notified": true,
 "max_price": 133.37,
 "max_date": "2026-12-08 20:50",
-"exit_notified": false
+"exit_notified": true
 },
 "TSLL": {
 "kind": "short",
@@ -2919,7 +2919,8 @@
 "motivo": "ipercomprato (RSI 69) con +126.1% di guadagno: il rimbalzo potrebbe essere quasi esaurito",
 "urgenza": "tieni d'occhio",
 "tipo": "ipercomprato"
-}
+},
+"exit_notified": true
 },
 "G.MI": {
 "kind": "short",
@@ -4603,7 +4604,8 @@
 "max_date": "2026-12-08 20:50",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-08"
+"entry_check": "2026-12-08",
+"exit_notified": true
 },
 "FTNT": {
 "kind": "short",
@@ -4687,7 +4689,7 @@
 "auto": true,
 "notified": true,
 "entry_check": "2026-12-08",
-"exit_notified": false,
+"exit_notified": true,
 "incasso": {
 "gain": 36.3,
 "max": 178.25,
