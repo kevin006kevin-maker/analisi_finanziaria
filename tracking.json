@@ -4780,7 +4780,9 @@
 "max_date": "2026-12-04 11:19",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-08"
+"entry_check": "2026-12-08",
+"warn_since": "2026-12-08",
+"warn": "in perdita da 18 giorni di Borsa: valuta l'uscita"
 },
 "DT": {
 "kind": "short",
@@ -5375,9 +5377,7 @@
 "max_date": "2026-12-03 23:00",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-08",
-"warn_since": "2026-12-07",
-"warn": "in perdita da 7 giorni di Borsa: valuta l'uscita"
+"entry_check": "2026-12-08"
 },
 "SPY": {
 "kind": "short",
@@ -5460,9 +5460,7 @@
 "max_date": "2026-12-02 19:14",
 "auto": true,
 "notified": false,
-"entry_check": "2026-12-08",
-"warn_since": "2026-12-07",
-"warn": "in perdita da 7 giorni di Borsa: valuta l'uscita"
+"entry_check": "2026-12-08"
 },
 "VTI": {
 "kind": "short",
@@ -5545,9 +5543,7 @@
 "max_date": "2026-12-02 19:14",
 "auto": true,
 "notified": false,
-"entry_check": "2026-12-08",
-"warn_since": "2026-12-07",
-"warn": "in perdita da 7 giorni di Borsa: valuta l'uscita"
+"entry_check": "2026-12-08"
 },
 "VOO": {
 "kind": "short",
