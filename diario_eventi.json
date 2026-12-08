@@ -1,25 +1,5 @@
 [
 {
-"episodio": "short:EIX:2026-08-31",
-"ticker": "EIX",
-"kind": "short",
-"evento": "uscita",
-"scritto_il": "2026-09-28 00:36",
-"data": "2026-09-28 00:36",
-"prezzo": 52.65,
-"conv": 84,
-"prob_gain": 60,
-"prob_loss": 10,
-"reliab": "🟡 Media",
-"mkt": null,
-"fonte": "monitoraggio",
-"note": "in perdita da 16 giorni di Borsa: valuta l'uscita",
-"dovuto_il": null,
-"soglie": null,
-"stop": null,
-"atr": null
-},
-{
 "episodio": "short:KRMN:2026-09-09",
 "ticker": "KRMN",
 "kind": "short",
@@ -40708,5 +40688,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "long:UCG.MI:2026-11-27",
+"ticker": "UCG.MI",
+"kind": "long",
+"evento": "fine_osservazione",
+"scritto_il": "2026-12-08 08:45",
+"data": "2026-12-08 08:43",
+"prezzo": 77.81,
+"conv": 59,
+"prob_gain": 47,
+"prob_loss": 4,
+"reliab": "🟢 Alta",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 7 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-12-08",
+"soglie": {
+"media50": null,
+"media20": 79.4255,
+"quattro_atr": 86.8251,
+"meta_caduta": 81.14,
+"bollinger": 86.2851,
+"consigliata": 86.8251
+},
+"stop": 73.3024,
+"atr": 2.2538
 }
 ]
