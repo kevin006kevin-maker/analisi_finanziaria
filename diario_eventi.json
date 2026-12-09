@@ -34660,7 +34660,8 @@
 "stop": 25.1223,
 "atr": 1.1639,
 "res": {
-"7g": 3.26
+"7g": 3.26,
+"30g": 2.3
 }
 },
 {
@@ -34925,7 +34926,8 @@
 "stop": 273.0024,
 "atr": 18.9188,
 "res": {
-"7g": -2.72
+"7g": -2.72,
+"30g": 27.78
 }
 },
 {
@@ -35030,7 +35032,8 @@
 "stop": 43.5171,
 "atr": 2.1765,
 "res": {
-"7g": 0.44
+"7g": 0.44,
+"30g": 1.86
 }
 },
 {
@@ -35060,7 +35063,8 @@
 "stop": 11.7734,
 "atr": 1.0383,
 "res": {
-"7g": 4.4
+"7g": 4.4,
+"30g": -2.71
 }
 },
 {
@@ -35090,7 +35094,41 @@
 "stop": 75.2019,
 "atr": 4.0291,
 "res": {
-"7g": -0.86
+"7g": -0.86,
+"30g": -4.8,
+"soglia": -4.8
+},
+"res_soglia": {
+"media50": {
+"ret": -4.8,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -4.8,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -4.8,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -4.8,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -4.8,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -4.8,
+"toccato": false,
+"giorni": null
+}
 }
 },
 {
@@ -35120,7 +35158,41 @@
 "stop": 54.9109,
 "atr": 0.902,
 "res": {
-"7g": -2.87
+"7g": -2.87,
+"30g": -4.87,
+"soglia": -4.87
+},
+"res_soglia": {
+"media50": {
+"ret": -4.87,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 0.47,
+"toccato": true,
+"giorni": 2
+},
+"quattro_atr": {
+"ret": -4.87,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -4.87,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -4.87,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -4.87,
+"toccato": false,
+"giorni": null
+}
 }
 },
 {
@@ -39765,7 +39837,9 @@
 },
 "stop": 19.4938,
 "atr": 0.4906,
-"res": {}
+"res": {
+"7g": -0.68
+}
 },
 {
 "episodio": "long:SMCI:2026-08-17",
@@ -39813,7 +39887,9 @@
 },
 "stop": 132.4922,
 "atr": 12.0889,
-"res": {}
+"res": {
+"7g": -15.63
+}
 },
 {
 "episodio": "short:SAH:2026-11-24",
@@ -39841,7 +39917,9 @@
 },
 "stop": 54.5929,
 "atr": 2.7436,
-"res": {}
+"res": {
+"7g": -10.0
+}
 },
 {
 "episodio": "short:ERO:2026-11-28",
@@ -39869,7 +39947,9 @@
 },
 "stop": 18.4945,
 "atr": 1.7677,
-"res": {}
+"res": {
+"7g": -0.34
+}
 },
 {
 "episodio": "short:UNF:2026-12-02",
@@ -39897,7 +39977,9 @@
 },
 "stop": 194.2698,
 "atr": 10.4676,
-"res": {}
+"res": {
+"7g": -9.27
+}
 },
 {
 "episodio": "long:PBR-A:2026-12-02",
@@ -39925,7 +40007,9 @@
 },
 "stop": 13.7703,
 "atr": 0.6098,
-"res": {}
+"res": {
+"7g": -3.57
+}
 },
 {
 "episodio": "short:ERO:2026-11-28",
@@ -39953,7 +40037,9 @@
 },
 "stop": 18.6556,
 "atr": 1.6972,
-"res": {}
+"res": {
+"7g": -0.43
+}
 },
 {
 "episodio": "short:DT:2026-11-04",
@@ -40621,7 +40707,8 @@
 },
 "soglie_ricalcolate_il": "2026-12-09 08:07",
 "taglio_corretto": true,
-"soglie_ritardo_giorni": 1
+"soglie_ritardo_giorni": 1,
+"res": {}
 },
 {
 "episodio": "short:ZTO:2026-12-02",
@@ -40659,6 +40746,7 @@
 },
 "soglie_ricalcolate_il": "2026-12-09 08:07",
 "taglio_corretto": true,
-"soglie_ritardo_giorni": 1
+"soglie_ritardo_giorni": 1,
+"res": {}
 }
 ]
