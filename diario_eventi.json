@@ -1,80 +1,5 @@
 [
 {
-"episodio": "short:FGL:2026-09-04",
-"ticker": "FGL",
-"kind": "short",
-"evento": "fine_verifica",
-"scritto_il": "2026-09-28 00:36",
-"data": "2026-09-26 07:30",
-"prezzo": 4.33,
-"conv": 67,
-"prob_gain": 56,
-"prob_loss": 32,
-"reliab": "🔴 Bassa",
-"mkt": null,
-"fonte": "monitoraggio",
-"note": "passati 5 giorni di Borsa dalla promozione",
-"dovuto_il": "2026-09-28",
-"soglie": {
-"media50": 45.4991,
-"media20": 7.7727,
-"quattro_atr": 20.2984,
-"meta_caduta": 75.165,
-"bollinger": 17.2462,
-"consigliata": 20.2984
-},
-"stop": null,
-"atr": 3.9921,
-"soglie_contaminate": {
-"media50": 45.4991,
-"media20": 7.7727,
-"quattro_atr": 20.2984,
-"meta_caduta": 75.165,
-"bollinger": 17.2462,
-"consigliata": 20.2984
-},
-"soglie_ricalcolate_il": "2026-09-28 00:37",
-"taglio_corretto": true,
-"soglie_ritardo_giorni": 2,
-"res": {
-"7g": -1.27,
-"30g": -62.59,
-"soglia": -62.59
-},
-"res_soglia": {
-"media50": {
-"ret": -62.59,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -62.59,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -62.59,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -62.59,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -62.59,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -62.59,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:WING:2026-09-16",
 "ticker": "WING",
 "kind": "short",
@@ -40734,5 +40659,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:ERO:2026-11-28",
+"ticker": "ERO",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-12-09 08:07",
+"data": "2026-12-08 22:51",
+"prezzo": 22.14,
+"conv": 72,
+"prob_gain": 48,
+"prob_loss": 21,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-12-09",
+"soglie": {
+"media50": 29.866,
+"media20": 24.367,
+"quattro_atr": 28.0431,
+"meta_caduta": 30.29,
+"bollinger": 31.1058,
+"consigliata": 28.0431
+},
+"stop": 19.1884,
+"atr": 1.4758
 }
 ]
