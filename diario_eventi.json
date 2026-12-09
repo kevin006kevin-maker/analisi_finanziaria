@@ -40610,7 +40610,18 @@
 "consigliata": 28.0431
 },
 "stop": 19.1884,
-"atr": 1.4758
+"atr": 1.4758,
+"soglie_contaminate": {
+"media50": 29.866,
+"media20": 24.367,
+"quattro_atr": 28.0431,
+"meta_caduta": 30.29,
+"bollinger": 31.1058,
+"consigliata": 28.0431
+},
+"soglie_ricalcolate_il": "2026-12-09 08:07",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 1
 },
 {
 "episodio": "short:ZTO:2026-12-02",
@@ -40637,6 +40648,17 @@
 "consigliata": 21.9376
 },
 "stop": 19.2262,
-"atr": 0.4519
+"atr": 0.4519,
+"soglie_contaminate": {
+"media50": null,
+"media20": 20.2205,
+"quattro_atr": 21.9376,
+"meta_caduta": 20.545,
+"bollinger": 20.8738,
+"consigliata": 21.9376
+},
+"soglie_ricalcolate_il": "2026-12-09 08:07",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 1
 }
 ]
