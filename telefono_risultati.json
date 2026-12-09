@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-09 10:07",
+"aggiornato": "2026-12-09 19:59",
 "metodi": {
 "short": {
 "vendite": [
@@ -65,7 +65,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 131,
+"scelte": 136,
 "vendite": {
 "soglia": {
 "n": 67,
@@ -74,10 +74,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 112,
-"med": -1.63,
+"n": 113,
+"med": -1.75,
 "hit": 39.0,
-"eccesso": -0.25
+"eccesso": -0.27
 },
 "30g": {
 "n": 67,
@@ -275,7 +275,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 299,
+"scelte": 304,
 "vendite": {
 "soglia": {
 "n": 230,
@@ -284,10 +284,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 277,
-"med": -0.72,
+"n": 278,
+"med": -0.73,
 "hit": 45.0,
-"eccesso": -0.14
+"eccesso": -0.18
 },
 "30g": {
 "n": 230,
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-09 09:06",
+"aggiornato": "2026-12-09 18:58",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -487,10 +487,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 18,
-"med": -4.36,
-"hit": 44.0,
-"eccesso": 0.3
+"n": 19,
+"med": -3.26,
+"hit": 42.0,
+"eccesso": 0.39
 },
 "365g": {
 "n": 0,
@@ -591,10 +591,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 50,
-"med": -12.0,
+"n": 51,
+"med": -11.89,
 "hit": 18.0,
-"eccesso": -6.66
+"eccesso": -6.54
 },
 "365g": {
 "n": 0,
@@ -634,7 +634,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 29,
+"scelte": 31,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -697,10 +697,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 85,
-"med": -2.02,
+"n": 86,
+"med": -2.37,
 "hit": 42.0,
-"eccesso": 0.0
+"eccesso": 0.2
 },
 "365g": {
 "n": 0,
@@ -801,10 +801,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 137,
-"med": -5.12,
-"hit": 34.0,
-"eccesso": -2.87
+"n": 138,
+"med": -5.03,
+"hit": 33.0,
+"eccesso": -2.74
 },
 "365g": {
 "n": 0,
@@ -844,7 +844,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 348,
+"scelte": 350,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -909,7 +909,7 @@
 },
 "qualita_forza": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 50 occasioni misurate a 30 giorni (ne servono almeno 30) e 12 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 51 occasioni misurate a 30 giorni (ne servono almeno 30) e 13 giornate con entrambi (ne servono 15)."
 },
 "lezioni_breve": {
 "stato": "presto",
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-09 09:06",
+"aggiornato": "2026-12-09 18:58",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -957,10 +957,10 @@
 "netto": -3.21
 },
 "7g": {
-"n": 245,
-"med": -0.65,
-"hit": 47.0,
-"netto": -2.2
+"n": 246,
+"med": -0.66,
+"hit": 46.0,
+"netto": -2.21
 },
 "30g": {
 "n": 233,
@@ -1007,8 +1007,8 @@
 "netto": -3.36
 },
 "7g": {
-"n": 246,
-"med": -1.52,
+"n": 247,
+"med": -1.43,
 "hit": 39.0,
 "netto": -2.67
 },
@@ -1026,22 +1026,22 @@
 "quante": 178,
 "celle": {
 "soglia": {
-"n": 149,
-"med": -1.95,
+"n": 151,
+"med": -2.38,
 "hit": 42.0,
-"netto": -3.26
+"netto": -3.27
 },
 "7g": {
-"n": 175,
-"med": -0.86,
-"hit": 39.0,
+"n": 177,
+"med": -0.84,
+"hit": 38.0,
 "netto": -2.45
 },
 "30g": {
-"n": 149,
-"med": -2.66,
-"hit": 39.0,
-"netto": -3.19
+"n": 151,
+"med": -2.73,
+"hit": 38.0,
+"netto": -3.2
 }
 }
 },
@@ -1057,10 +1057,10 @@
 "netto": -3.07
 },
 "7g": {
-"n": 166,
-"med": -0.88,
+"n": 167,
+"med": -0.91,
 "hit": 45.0,
-"netto": -2.14
+"netto": -2.16
 },
 "30g": {
 "n": 134,
@@ -1117,10 +1117,10 @@
 "quante": 82,
 "celle": {
 "30g": {
-"n": 76,
-"med": -0.15,
-"hit": 50.0,
-"netto": -2.67
+"n": 77,
+"med": 0.09,
+"hit": 51.0,
+"netto": -2.65
 }
 }
 },
@@ -1130,7 +1130,7 @@
 "quante": 61,
 "celle": {
 "30g": {
-"n": 54,
+"n": 56,
 "med": -0.29,
 "hit": 48.0,
 "netto": -2.1
@@ -1143,10 +1143,10 @@
 "quante": 82,
 "celle": {
 "30g": {
-"n": 73,
-"med": -1.98,
-"hit": 42.0,
-"netto": -2.83
+"n": 74,
+"med": -1.95,
+"hit": 43.0,
+"netto": -2.73
 }
 }
 },
@@ -1386,15 +1386,15 @@
 "calcolata_il": "2026-12-09 09:06"
 },
 "righe": {
-"archivio/scatti": 26244,
+"archivio/scatti": 26245,
 "archivio/mondo": 113,
 "archivio/settori": 1243,
-"archivio/profili": 26802,
-"archivio/notizie": 4407,
-"archivio/esiti": 56830,
-"archivio/osservazioni": 25154,
+"archivio/profili": 26852,
+"archivio/notizie": 4414,
+"archivio/esiti": 56999,
+"archivio/osservazioni": 25155,
 "archivio/regole": 80,
-"archivio/ombra": 6911,
+"archivio/ombra": 6918,
 "archivio/metodi_avvii": 15
 }
 },
