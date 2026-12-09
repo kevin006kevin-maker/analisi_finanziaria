@@ -6237,5 +6237,80 @@
 "giorni": null
 }
 }
+},
+{
+"episodio": "short:WING:2026-09-16",
+"ticker": "WING",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-09-28 00:36",
+"data": "2026-09-26 07:30",
+"prezzo": 99.07,
+"conv": 69,
+"prob_gain": 53,
+"prob_loss": 19,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-09-28",
+"soglie": {
+"media50": 117.3351,
+"media20": 107.095,
+"quattro_atr": 123.3154,
+"meta_caduta": 138.53,
+"bollinger": 118.7557,
+"consigliata": 117.3351
+},
+"stop": 86.9473,
+"atr": 6.0613,
+"soglie_contaminate": {
+"media50": 117.3351,
+"media20": 107.095,
+"quattro_atr": 123.3154,
+"meta_caduta": 138.53,
+"bollinger": 118.7557,
+"consigliata": 117.3351
+},
+"soglie_ricalcolate_il": "2026-09-28 00:37",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 2,
+"res": {
+"7g": 6.03,
+"30g": 22.9,
+"soglia": 18.44
+},
+"res_soglia": {
+"media50": {
+"ret": 18.44,
+"toccato": true,
+"giorni": 12
+},
+"media20": {
+"ret": 8.1,
+"toccato": true,
+"giorni": 3
+},
+"quattro_atr": {
+"ret": 24.47,
+"toccato": true,
+"giorni": 16
+},
+"meta_caduta": {
+"ret": 22.9,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 19.87,
+"toccato": true,
+"giorni": 13
+},
+"consigliata": {
+"ret": 18.44,
+"toccato": true,
+"giorni": 12
+}
+}
 }
 ]
