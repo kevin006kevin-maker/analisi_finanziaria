@@ -1,80 +1,5 @@
 [
 {
-"episodio": "short:ENEL.MI:2026-09-02",
-"ticker": "ENEL.MI",
-"kind": "short",
-"evento": "fine_verifica",
-"scritto_il": "2026-09-28 00:36",
-"data": "2026-09-26 12:16",
-"prezzo": 8.913,
-"conv": 71,
-"prob_gain": 50,
-"prob_loss": 0,
-"reliab": "🟢 Alta",
-"mkt": null,
-"fonte": "monitoraggio",
-"note": "passati 5 giorni di Borsa dalla promozione",
-"dovuto_il": "2026-09-28",
-"soglie": {
-"media50": 9.4288,
-"media20": 8.9603,
-"quattro_atr": 9.5354,
-"meta_caduta": 9.5965,
-"bollinger": 9.2752,
-"consigliata": 9.4288
-},
-"stop": 8.6018,
-"atr": 0.1556,
-"soglie_contaminate": {
-"media50": 9.4288,
-"media20": 8.9603,
-"quattro_atr": 9.5354,
-"meta_caduta": 9.5965,
-"bollinger": 9.2752,
-"consigliata": 9.4288
-},
-"soglie_ricalcolate_il": "2026-09-28 00:37",
-"taglio_corretto": true,
-"soglie_ritardo_giorni": 2,
-"res": {
-"7g": -1.83,
-"30g": 4.12,
-"soglia": 4.12
-},
-"res_soglia": {
-"media50": {
-"ret": 4.12,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": 0.53,
-"toccato": true,
-"giorni": 17
-},
-"quattro_atr": {
-"ret": 4.12,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 4.12,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 4.06,
-"toccato": true,
-"giorni": 30
-},
-"consigliata": {
-"ret": 4.12,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:FGL:2026-09-04",
 "ticker": "FGL",
 "kind": "short",
@@ -40785,6 +40710,26 @@
 "mkt": null,
 "fonte": "monitoraggio",
 "note": "in perdita da 24 giorni di Borsa: valuta l'uscita",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
+},
+{
+"episodio": "short:NVDA:2026-11-05",
+"ticker": "NVDA",
+"kind": "short",
+"evento": "uscita",
+"scritto_il": "2026-12-09 08:05",
+"data": "2026-12-09 08:05",
+"prezzo": 129.86,
+"conv": 80,
+"prob_gain": 56,
+"prob_loss": 6,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "in perdita da 9 giorni di Borsa: valuta l'uscita",
 "dovuto_il": null,
 "soglie": null,
 "stop": null,
