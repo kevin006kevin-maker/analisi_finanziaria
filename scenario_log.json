@@ -25290,7 +25290,45 @@
 "prob_gain": null,
 "prob_loss": null,
 "conv": 59,
-"res": {}
+"res": {},
+"passaggi": {
+"osservazione": {
+"data": "2026-09-15 19:40",
+"prezzo": 172.9031,
+"conv": 83,
+"prob_gain": 54,
+"prob_loss": 8,
+"reliab": "🟡 Media",
+"mkt": -2.099
+},
+"anticipo": {
+"data": "2026-09-16",
+"prezzo": 173.61,
+"conv": 84,
+"prob_gain": 54,
+"prob_loss": 8,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-09",
+"prezzo": 177.72,
+"conv": 59,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+}
 },
 {
 "ticker": "RSI",
@@ -25311,7 +25349,45 @@
 "prob_gain": null,
 "prob_loss": null,
 "conv": 60,
-"res": {}
+"res": {},
+"passaggi": {
+"osservazione": {
+"data": "2026-09-19 01:34",
+"prezzo": 23.3,
+"conv": 70,
+"prob_gain": 56,
+"prob_loss": 12,
+"reliab": "🟡 Media",
+"mkt": 0.1222
+},
+"anticipo": {
+"data": "2026-09-21",
+"prezzo": 23.3,
+"conv": 74,
+"prob_gain": 56,
+"prob_loss": 12,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-09",
+"prezzo": 12.185,
+"conv": 60,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+}
 },
 {
 "ticker": "VALE",
@@ -25332,6 +25408,44 @@
 "prob_gain": 49,
 "prob_loss": 6,
 "conv": 70,
-"res": {}
+"res": {},
+"passaggi": {
+"osservazione": {
+"data": "2026-10-26 16:09",
+"prezzo": 12.0,
+"conv": 60,
+"prob_gain": 52,
+"prob_loss": 3,
+"reliab": "🟢 Alta",
+"mkt": 0.145
+},
+"anticipo": {
+"data": "2026-10-27",
+"prezzo": 11.815,
+"conv": 67,
+"prob_gain": 48,
+"prob_loss": 3,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-09",
+"prezzo": 10.46,
+"conv": 70,
+"prob_gain": 49,
+"prob_loss": 6,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+}
 }
 ]
