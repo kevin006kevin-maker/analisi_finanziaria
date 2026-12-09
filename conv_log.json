@@ -1,26 +1,6 @@
 [
 {
 "date": "2026-11-29",
-"ticker": "PBR",
-"kind": "long",
-"price": 16.84,
-"conv": 57,
-"factors": {
-"discount": 35.6269,
-"histcheap": 0.37,
-"riskadj": 0.85,
-"ddpen": -14.05,
-"momentum": -3.3763,
-"prob": 46,
-"quality": 73.2,
-"valcheap": 0.6975,
-"trappen": 3
-},
-"ret_5d": -1.19,
-"ret_21d": null
-},
-{
-"date": "2026-11-29",
 "ticker": "HL",
 "kind": "long",
 "price": 12.12,
@@ -39273,6 +39253,27 @@
 "quality": 95.8,
 "valcheap": 0.3188,
 "trappen": 2
+},
+"ret_5d": null,
+"ret_21d": null
+},
+{
+"date": "2026-12-09",
+"ticker": "UNF",
+"kind": "short",
+"price": 194.96,
+"conv": 76,
+"factors": {
+"discount": 35.2701,
+"histcheap": 1.84,
+"riskadj": 0.22,
+"ddpen": -10.06,
+"momentum": 14.8646,
+"prob": 52,
+"oversold": -25.5804,
+"rebound": 25.5247,
+"trend": -1.0,
+"relstrength": -12.8776
 },
 "ret_5d": null,
 "ret_21d": null
