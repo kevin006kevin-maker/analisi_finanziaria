@@ -6162,5 +6162,80 @@
 "giorni": null
 }
 }
+},
+{
+"episodio": "short:FGL:2026-09-04",
+"ticker": "FGL",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-09-28 00:36",
+"data": "2026-09-26 07:30",
+"prezzo": 4.33,
+"conv": 67,
+"prob_gain": 56,
+"prob_loss": 32,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-09-28",
+"soglie": {
+"media50": 45.4991,
+"media20": 7.7727,
+"quattro_atr": 20.2984,
+"meta_caduta": 75.165,
+"bollinger": 17.2462,
+"consigliata": 20.2984
+},
+"stop": null,
+"atr": 3.9921,
+"soglie_contaminate": {
+"media50": 45.4991,
+"media20": 7.7727,
+"quattro_atr": 20.2984,
+"meta_caduta": 75.165,
+"bollinger": 17.2462,
+"consigliata": 20.2984
+},
+"soglie_ricalcolate_il": "2026-09-28 00:37",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 2,
+"res": {
+"7g": -1.27,
+"30g": -62.59,
+"soglia": -62.59
+},
+"res_soglia": {
+"media50": {
+"ret": -62.59,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -62.59,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -62.59,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -62.59,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -62.59,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -62.59,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
