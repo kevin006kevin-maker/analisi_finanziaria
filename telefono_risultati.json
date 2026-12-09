@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-09 19:59",
+"aggiornato": "2026-12-09 21:57",
 "metodi": {
 "short": {
 "vendite": [
@@ -22,10 +22,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 78,
+"n": 79,
 "med": 0.41,
 "hit": 56.0,
-"eccesso": 0.91
+"eccesso": 0.89
 },
 "30g": {
 "n": 61,
@@ -74,10 +74,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 113,
-"med": -1.75,
+"n": 114,
+"med": -1.67,
 "hit": 39.0,
-"eccesso": -0.27
+"eccesso": -0.25
 },
 "30g": {
 "n": 67,
@@ -126,10 +126,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 36,
-"med": -0.22,
-"hit": 47.0,
-"eccesso": 1.41
+"n": 37,
+"med": -0.27,
+"hit": 46.0,
+"eccesso": 1.36
 },
 "30g": {
 "n": 27,
@@ -232,10 +232,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 260,
-"med": -0.28,
+"n": 261,
+"med": -0.3,
 "hit": 47.0,
-"eccesso": 0.56
+"eccesso": 0.55
 },
 "30g": {
 "n": 243,
@@ -284,10 +284,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 278,
-"med": -0.73,
-"hit": 45.0,
-"eccesso": -0.18
+"n": 279,
+"med": -0.75,
+"hit": 44.0,
+"eccesso": -0.14
 },
 "30g": {
 "n": 230,
@@ -336,10 +336,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 88,
-"med": -0.47,
+"n": 89,
+"med": -0.49,
 "hit": 43.0,
-"eccesso": 0.83
+"eccesso": 0.74
 },
 "30g": {
 "n": 79,
@@ -408,21 +408,21 @@
 "scelte": 583,
 "vendite": {
 "soglia": {
-"n": 451,
-"med": -1.7,
-"hit": 45.0,
+"n": 452,
+"med": -1.74,
+"hit": 44.0,
 "eccesso": null
 },
 "7g": {
-"n": 541,
-"med": -0.45,
+"n": 543,
+"med": -0.46,
 "hit": 48.0,
-"eccesso": 0.22
+"eccesso": 0.2
 },
 "30g": {
-"n": 451,
-"med": -1.7,
-"hit": 45.0,
+"n": 452,
+"med": -1.74,
+"hit": 44.0,
 "eccesso": 1.83
 }
 }
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-09 18:58",
+"aggiornato": "2026-12-09 20:56",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -490,7 +490,7 @@
 "n": 19,
 "med": -3.26,
 "hit": 42.0,
-"eccesso": 0.39
+"eccesso": 0.0
 },
 "365g": {
 "n": 0,
@@ -700,7 +700,7 @@
 "n": 86,
 "med": -2.37,
 "hit": 42.0,
-"eccesso": 0.2
+"eccesso": 0.0
 },
 "365g": {
 "n": 0,
@@ -853,10 +853,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 253,
-"med": -3.41,
+"n": 254,
+"med": -3.32,
 "hit": 37.0,
-"eccesso": -0.73
+"eccesso": -0.68
 },
 "365g": {
 "n": 0,
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-09 18:58",
+"aggiornato": "2026-12-09 20:56",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -1389,9 +1389,9 @@
 "archivio/scatti": 26245,
 "archivio/mondo": 113,
 "archivio/settori": 1243,
-"archivio/profili": 26852,
-"archivio/notizie": 4414,
-"archivio/esiti": 56999,
+"archivio/profili": 26899,
+"archivio/notizie": 4419,
+"archivio/esiti": 57078,
 "archivio/osservazioni": 25155,
 "archivio/regole": 80,
 "archivio/ombra": 6918,
@@ -1400,13 +1400,13 @@
 },
 "diario": {
 "riepilogo": {
-"righe": 1762,
+"righe": 1763,
 "episodi": 444,
 "per_evento": {
 "ingresso_osservazione": 332,
 "ingresso_anticipo": 249,
 "fine_osservazione": 331,
-"salita_2pct": 264,
+"salita_2pct": 265,
 "promozione": 189,
 "fine_verifica": 188,
 "uscita": 209
@@ -1415,6 +1415,14 @@
 "al": "2026-12-09"
 },
 "ultimi": [
+{
+"t": "DDS",
+"tipo": "short",
+"evento": "salita_2pct",
+"data": "2026-12-09 21:52",
+"prezzo": 520.83,
+"conv": null
+},
 {
 "t": "ZTO",
 "tipo": "short",
@@ -1726,14 +1734,6 @@
 "data": "2026-11-27 16:36",
 "prezzo": 664.53,
 "conv": 63.0
-},
-{
-"t": "VTI",
-"tipo": "short",
-"evento": "promozione",
-"data": "2026-11-27 16:36",
-"prezzo": 356.42,
-"conv": 62.0
 }
 ]
 }
