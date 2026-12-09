@@ -1299,7 +1299,9 @@
 "entry_check": "2026-12-09",
 "max_price": 11.9501,
 "max_date": "2026-12-02 19:13",
-"incasso_notified": true
+"incasso_notified": true,
+"warn_since": "2026-12-09",
+"warn": "in perdita da 89 giorni di Borsa: valuta l'uscita"
 },
 "RBLX": {
 "kind": "short",
@@ -5571,7 +5573,9 @@
 "max_date": "2026-12-04 11:19",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-09"
+"entry_check": "2026-12-09",
+"warn_since": "2026-12-09",
+"warn": "in perdita da 19 giorni di Borsa: valuta l'uscita"
 },
 "DT": {
 "kind": "short",
@@ -6676,9 +6680,7 @@
 "max_date": "2026-12-04 20:28",
 "auto": true,
 "notified": false,
-"entry_check": "2026-12-09",
-"warn_since": "2026-12-09",
-"warn": "in perdita da 5 giorni di Borsa: valuta l'uscita"
+"entry_check": "2026-12-09"
 },
 "CW": {
 "kind": "short",
