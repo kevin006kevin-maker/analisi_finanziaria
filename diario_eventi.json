@@ -1,75 +1,5 @@
 [
 {
-"episodio": "short:ON:2026-09-16",
-"ticker": "ON",
-"kind": "short",
-"evento": "fine_verifica",
-"scritto_il": "2026-09-28 00:36",
-"data": "2026-09-26 07:30",
-"prezzo": 77.2,
-"conv": 62,
-"prob_gain": 46,
-"prob_loss": 18,
-"reliab": "🔴 Bassa",
-"mkt": null,
-"fonte": "monitoraggio",
-"note": "passati 5 giorni di Borsa dalla promozione",
-"dovuto_il": "2026-09-28",
-"soglie": {
-"media50": 77.7282,
-"media20": null,
-"quattro_atr": 91.4477,
-"meta_caduta": 87.535,
-"bollinger": 77.3439,
-"consigliata": 77.7282
-},
-"stop": 70.0762,
-"atr": 3.5619,
-"soglie_contaminate": {
-"media50": 77.7282,
-"media20": null,
-"quattro_atr": 91.4477,
-"meta_caduta": 87.535,
-"bollinger": 77.3439,
-"consigliata": 77.7282
-},
-"soglie_ricalcolate_il": "2026-09-28 00:37",
-"taglio_corretto": true,
-"soglie_ritardo_giorni": 2,
-"res": {
-"7g": 10.71,
-"30g": -4.57,
-"soglia": 0.68
-},
-"res_soglia": {
-"media50": {
-"ret": 0.68,
-"toccato": true,
-"giorni": 5
-},
-"quattro_atr": {
-"ret": -4.57,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -4.57,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 0.19,
-"toccato": true,
-"giorni": 5
-},
-"consigliata": {
-"ret": 0.68,
-"toccato": true,
-"giorni": 5
-}
-}
-},
-{
 "episodio": "short:XRAY:2026-09-23",
 "ticker": "XRAY",
 "kind": "short",
@@ -40748,5 +40678,25 @@
 "taglio_corretto": true,
 "soglie_ritardo_giorni": 1,
 "res": {}
+},
+{
+"episodio": "short:DDS:2026-12-08",
+"ticker": "DDS",
+"kind": "short",
+"evento": "salita_2pct",
+"scritto_il": "2026-12-09 21:55",
+"data": "2026-12-09 21:52",
+"prezzo": 520.83,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null,
+"fonte": "osservazione",
+"note": "prezzo salito di almeno il 2% da 504.49",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
 }
 ]
