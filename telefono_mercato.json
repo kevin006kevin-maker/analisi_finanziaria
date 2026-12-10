@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-10 09:22",
+"aggiornato": "2026-12-10 11:18",
 "short": [
 {
 "t": "NVDA",
@@ -30,6 +30,20 @@
 "stato": ""
 },
 {
+"t": "SNDK",
+"nome": "SNDK",
+"conv": 53.0,
+"prezzo": 93.42,
+"dal_max": -68.0,
+"perf": -13.1,
+"salita": 50.0,
+"perdita": 32.0,
+"affid": "🔴 Bassa",
+"settore": "",
+"perche": "RSI 42 (zona bassa) · sceso 68% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.0 · ⚠️ trend di fondo debole (più rischioso)",
+"stato": ""
+},
+{
 "t": "INTC",
 "nome": "INTC",
 "conv": 53.0,
@@ -42,27 +56,13 @@
 "settore": "",
 "perche": "RSI 43 (zona bassa) · sceso 59% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.1 · ⚠️ trend di fondo debole (più rischioso)",
 "stato": "in osservazione"
-},
-{
-"t": "SNDK",
-"nome": "SNDK",
-"conv": 52.0,
-"prezzo": 93.42,
-"dal_max": -68.0,
-"perf": -13.1,
-"salita": 50.0,
-"perdita": 32.0,
-"affid": "🔴 Bassa",
-"settore": "",
-"perche": "RSI 42 (zona bassa) · sceso 68% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.0 · ⚠️ trend di fondo debole (più rischioso)",
-"stato": ""
 }
 ],
 "long": [
 {
 "t": "NVDA",
 "nome": "NVIDIA Corporation",
-"conv": 77.0,
+"conv": 78.0,
 "prezzo": 132.82,
 "dal_max": -44.5,
 "perf": -27.7,
@@ -104,7 +104,7 @@
 {
 "t": "PBR-A",
 "nome": "Petroleo Brasileiro SA Petrobras",
-"conv": 60.0,
+"conv": 61.0,
 "prezzo": 14.53,
 "dal_max": -38.2,
 "perf": 24.6,
@@ -132,7 +132,7 @@
 {
 "t": "PBR",
 "nome": "Petroleo Brasileiro SA Petrobras",
-"conv": 58.0,
+"conv": 59.0,
 "prezzo": 16.42,
 "dal_max": -37.2,
 "perf": 34.3,
@@ -158,20 +158,6 @@
 "stato": "in osservazione"
 },
 {
-"t": "KGC",
-"nome": "Kinross Gold Corporation",
-"conv": 54.0,
-"prezzo": 20.24,
-"dal_max": -46.8,
-"perf": -25.8,
-"salita": 54.0,
-"perdita": 36.0,
-"affid": "🟡 Media",
-"settore": "Basic Materials",
-"perche": "qualità del business 78/100 · ⚠️ trend incerto · in saldo: 47% sotto il massimo dell'anno · ultimo anno -26%",
-"stato": "in osservazione"
-},
-{
 "t": "GAP",
 "nome": "GAP INC",
 "conv": 54.0,
@@ -183,6 +169,20 @@
 "affid": "🟡 Media",
 "settore": "nan",
 "perche": "qualità del business 65/100 · ⚠️ trend incerto · in saldo: 30% sotto il massimo dell'anno · ultimo anno -23%",
+"stato": "in osservazione"
+},
+{
+"t": "KGC",
+"nome": "Kinross Gold Corporation",
+"conv": 54.0,
+"prezzo": 20.24,
+"dal_max": -46.8,
+"perf": -25.8,
+"salita": 54.0,
+"perdita": 36.0,
+"affid": "🟡 Media",
+"settore": "Basic Materials",
+"perche": "qualità del business 78/100 · ⚠️ trend incerto · in saldo: 47% sotto il massimo dell'anno · ultimo anno -26%",
 "stato": "in osservazione"
 },
 {
@@ -230,7 +230,7 @@
 {
 "t": "ORA",
 "nome": "Ormat Technologies Inc",
-"conv": 48.0,
+"conv": 49.0,
 "prezzo": 81.85,
 "dal_max": -43.6,
 "perf": -27.6,
@@ -244,7 +244,7 @@
 {
 "t": "NU",
 "nome": "Nu Holdings Ltd.",
-"conv": 47.0,
+"conv": 48.0,
 "prezzo": 13.03,
 "dal_max": -30.5,
 "perf": -21.9,
@@ -253,20 +253,6 @@
 "affid": "🟡 Media",
 "settore": "Banking",
 "perche": "qualità del business 63/100 · ✅ conti che tengono · ROIC 6% · in saldo: 31% sotto il massimo dell'anno · ricavi 3 anni +49%/anno",
-"stato": "in osservazione"
-},
-{
-"t": "HL",
-"nome": "Hecla Mining Co",
-"conv": 45.0,
-"prezzo": 13.28,
-"dal_max": -58.3,
-"perf": -22.7,
-"salita": 50.0,
-"perdita": 40.0,
-"affid": "🔴 Bassa",
-"settore": "Metals & Mining",
-"perche": "qualità del business 79/100 · ✅ conti che tengono · ROIC 14% · in saldo: 58% sotto il massimo dell'anno · ricavi 3 anni +26%/anno",
 "stato": "in osservazione"
 },
 {
@@ -281,6 +267,20 @@
 "affid": "🔴 Bassa",
 "settore": "Semiconductors",
 "perche": "qualità del business 86/100 · ✅ conti che tengono · ROIC 84% · in saldo: 39% sotto il massimo dell'anno · ricavi 3 anni +105%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "HL",
+"nome": "Hecla Mining Co",
+"conv": 45.0,
+"prezzo": 13.28,
+"dal_max": -58.3,
+"perf": -22.7,
+"salita": 50.0,
+"perdita": 40.0,
+"affid": "🔴 Bassa",
+"settore": "Metals & Mining",
+"perche": "qualità del business 79/100 · ✅ conti che tengono · ROIC 14% · in saldo: 58% sotto il massimo dell'anno · ricavi 3 anni +26%/anno",
 "stato": "in osservazione"
 },
 {
@@ -301,20 +301,20 @@
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
 "conv": 40.0,
-"prezzo": 37.3,
-"dal_max": -46.2,
-"perf": 67.6,
-"salita": 64.0,
-"perdita": 26.0,
+"prezzo": 37.92,
+"dal_max": -45.3,
+"perf": 70.4,
+"salita": 62.0,
+"perdita": 27.0,
 "affid": "🟡 Media",
 "settore": "Technology",
-"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 46% sotto il massimo dell'anno · ultimo anno +68%",
+"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 45% sotto il massimo dell'anno · ultimo anno +70%",
 "stato": "in osservazione"
 },
 {
 "t": "NCLH",
 "nome": "Norwegian Cruise Line Holdings Ltd",
-"conv": 36.0,
+"conv": 37.0,
 "prezzo": 19.07,
 "dal_max": -23.8,
 "perf": -0.9,
@@ -337,20 +337,6 @@
 "affid": "🟡 Media",
 "settore": "Hotels, Restaurants & Leisure",
 "perche": "qualità nella media 60/100 · ✅ conti che tengono · ROIC 8% · in saldo: 12% sotto il massimo dell'anno · ricavi 3 anni +30%/anno",
-"stato": "in osservazione"
-},
-{
-"t": "LDO.MI",
-"nome": "LEONARDO",
-"conv": 34.0,
-"prezzo": 55.94,
-"dal_max": -12.9,
-"perf": 15.0,
-"salita": 63.0,
-"perdita": 21.0,
-"affid": "🟡 Media",
-"settore": "Industrials",
-"perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 13% sotto il massimo dell'anno · ultimo anno +15%",
 "stato": "in osservazione"
 }
 ]
