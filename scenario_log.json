@@ -25496,7 +25496,45 @@
 "prob_gain": 62,
 "prob_loss": 13,
 "conv": 63,
-"res": {}
+"res": {},
+"passaggi": {
+"osservazione": {
+"data": "2026-10-06 23:14",
+"prezzo": 15.09,
+"conv": 70,
+"prob_gain": 63,
+"prob_loss": 7,
+"reliab": "🔴 Bassa",
+"mkt": 1.9067
+},
+"anticipo": {
+"data": "2026-10-07",
+"prezzo": 15.09,
+"conv": 70,
+"prob_gain": 63,
+"prob_loss": 7,
+"reliab": "🔴 Bassa",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-10",
+"prezzo": 13.4,
+"conv": 63,
+"prob_gain": 62,
+"prob_loss": 13,
+"reliab": "🔴 Bassa",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+}
 },
 {
 "ticker": "SKYW",
@@ -25517,6 +25555,44 @@
 "prob_gain": null,
 "prob_loss": null,
 "conv": 60,
-"res": {}
+"res": {},
+"passaggi": {
+"osservazione": {
+"data": "2026-10-31 00:44",
+"prezzo": 82.33,
+"conv": 60,
+"prob_gain": 56,
+"prob_loss": 4,
+"reliab": "🟡 Media",
+"mkt": -1.8472
+},
+"anticipo": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-10",
+"prezzo": 83.26,
+"conv": 60,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+}
 }
 ]
