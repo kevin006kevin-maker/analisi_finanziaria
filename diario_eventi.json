@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:GT:2026-09-23",
-"ticker": "GT",
-"kind": "short",
-"evento": "fine_osservazione",
-"scritto_il": "2026-09-28 00:36",
-"data": "2026-09-28 00:35",
-"prezzo": 5.13,
-"conv": 74,
-"prob_gain": 52,
-"prob_loss": 13,
-"reliab": "🟡 Media",
-"mkt": null,
-"fonte": "monitoraggio",
-"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
-"dovuto_il": "2026-09-28",
-"soglie": {
-"media50": 6.2032,
-"media20": 5.5835,
-"quattro_atr": 6.1691,
-"meta_caduta": 6.29,
-"bollinger": 6.5206,
-"consigliata": 6.1691
-},
-"stop": 4.6104,
-"atr": 0.2598,
-"res": {
-"7g": -7.89,
-"30g": -15.11,
-"soglia": -15.11
-},
-"res_soglia": {
-"media50": {
-"ret": -15.11,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -15.11,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -15.11,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -15.11,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -15.11,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -15.11,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:MBC:2026-09-23",
 "ticker": "MBC",
 "kind": "short",
@@ -40643,5 +40579,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:CW:2026-12-03",
+"ticker": "CW",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-12-10 09:18",
+"data": "2026-12-10 09:17",
+"prezzo": 480.88,
+"conv": 73,
+"prob_gain": 46,
+"prob_loss": 6,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-12-10",
+"soglie": {
+"media50": 483.4062,
+"media20": null,
+"quattro_atr": 542.7601,
+"meta_caduta": 525.46,
+"bollinger": 490.2096,
+"consigliata": 483.4062
+},
+"stop": 449.94,
+"atr": 15.47
 }
 ]
