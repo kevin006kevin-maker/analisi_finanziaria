@@ -37,7 +37,7 @@ null,
 21.02,
 "scartata:punteggio_basso",
 0,
-null,
+1.64,
 null,
 null,
 null,
@@ -867,6 +867,32 @@ null,
 null,
 null,
 5.47
+],
+[
+"2026-12-11",
+"BMY",
+"BRISTOL-MYERS SQUIBB COMPANY",
+61.15,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+10.9
+],
+[
+"2026-12-11",
+"PYPL",
+"PayPal Holdings, Inc.",
+55.65,
+"scartata:sconto_insufficiente",
+0,
+null,
+null,
+null,
+null,
+12.46
 ]
 ],
 "ombra_regole_nuove": [
@@ -1096,6 +1122,19 @@ null,
 null,
 null,
 21.86
+],
+[
+"2026-12-10",
+"RACE.MI",
+"FERRARI",
+377.05,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+9.03
 ]
 ],
 "sistema_corretto": [
@@ -1309,7 +1348,13 @@ null
 -1.0,
 null,
 null
+],
+"2026-12-04": [
+9,
+-2.25,
+null,
+null
 ]
 },
-"aggiornato": "2026-12-10 12:17"
+"aggiornato": "2026-12-11 18:15"
 }
