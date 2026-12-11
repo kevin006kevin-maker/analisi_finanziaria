@@ -1,80 +1,5 @@
 [
 {
-"episodio": "short:MBC:2026-09-23",
-"ticker": "MBC",
-"kind": "short",
-"evento": "fine_osservazione",
-"scritto_il": "2026-09-28 00:36",
-"data": "2026-09-26 07:27",
-"prezzo": 7.23,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
-"mkt": null,
-"fonte": "osservazione",
-"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
-"dovuto_il": "2026-09-28",
-"soglie": {
-"media50": 8.3332,
-"media20": 7.5005,
-"quattro_atr": 8.9196,
-"meta_caduta": 8.555,
-"bollinger": 8.8117,
-"consigliata": 8.3332
-},
-"stop": 6.3852,
-"atr": 0.4224,
-"soglie_contaminate": {
-"media50": 8.3332,
-"media20": 7.5005,
-"quattro_atr": 8.9196,
-"meta_caduta": 8.555,
-"bollinger": 8.8117,
-"consigliata": 8.3332
-},
-"soglie_ricalcolate_il": "2026-09-28 00:37",
-"taglio_corretto": true,
-"soglie_ritardo_giorni": 2,
-"res": {
-"7g": -4.01,
-"30g": -8.23,
-"soglia": -8.23
-},
-"res_soglia": {
-"media50": {
-"ret": -8.23,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -8.23,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -8.23,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -8.23,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -8.23,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -8.23,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:GENI:2026-09-23",
 "ticker": "GENI",
 "kind": "short",
@@ -40606,5 +40531,32 @@
 },
 "stop": 449.94,
 "atr": 15.47
+},
+{
+"episodio": "short:DDS:2026-12-08",
+"ticker": "DDS",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-12-11 19:10",
+"data": "2026-12-11 19:02",
+"prezzo": 472.625,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-12-11",
+"soglie": {
+"media50": 615.0427,
+"media20": 558.9262,
+"quattro_atr": 609.0292,
+"meta_caduta": 596.1175,
+"bollinger": 635.3575,
+"consigliata": 609.0292
+},
+"stop": 404.4229,
+"atr": 34.101
 }
 ]
