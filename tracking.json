@@ -1556,7 +1556,7 @@
 "max_price": 11.9501,
 "max_date": "2026-12-02 19:13",
 "warn_since": "2026-12-09",
-"warn": "in perdita da 90 giorni di Borsa: valuta l'uscita"
+"warn": "in perdita da 91 giorni di Borsa: valuta l'uscita"
 },
 "RBLX": {
 "kind": "short",
@@ -5487,7 +5487,9 @@
 "max_date": "2026-11-10 12:45",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-10"
+"entry_check": "2026-12-10",
+"warn_since": "2026-12-11",
+"warn": "in perdita da 33 giorni di Borsa: valuta l'uscita"
 },
 "MB.MI": {
 "kind": "short",
@@ -6517,7 +6519,9 @@
 "max_date": "2026-12-02 19:13",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-10"
+"entry_check": "2026-12-10",
+"warn_since": "2026-12-11",
+"warn": "in perdita da 22 giorni di Borsa: valuta l'uscita"
 },
 "FFIV": {
 "kind": "short",
@@ -6938,7 +6942,9 @@
 "max_date": "2026-12-04 11:19",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-10"
+"entry_check": "2026-12-10",
+"warn_since": "2026-12-11",
+"warn": "in perdita da 21 giorni di Borsa: valuta l'uscita"
 },
 "DT": {
 "kind": "short",
@@ -7619,7 +7625,9 @@
 "max_date": "2026-12-02 00:10",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-10"
+"entry_check": "2026-12-10",
+"warn_since": "2026-12-11",
+"warn": "in perdita da 10 giorni di Borsa: valuta l'uscita"
 },
 "XLK": {
 "kind": "short",
@@ -7750,7 +7758,9 @@
 "max_date": "2026-12-03 23:00",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-10"
+"entry_check": "2026-12-10",
+"warn_since": "2026-12-11",
+"warn": "in perdita da 10 giorni di Borsa: valuta l'uscita"
 },
 "SPY": {
 "kind": "short",
@@ -7865,7 +7875,9 @@
 "max_date": "2026-12-02 19:14",
 "auto": true,
 "notified": false,
-"entry_check": "2026-12-10"
+"entry_check": "2026-12-10",
+"warn_since": "2026-12-11",
+"warn": "in perdita da 10 giorni di Borsa: valuta l'uscita"
 },
 "VTI": {
 "kind": "short",
@@ -7996,7 +8008,9 @@
 "max_date": "2026-12-02 19:14",
 "auto": true,
 "notified": false,
-"entry_check": "2026-12-10"
+"entry_check": "2026-12-10",
+"warn_since": "2026-12-11",
+"warn": "in perdita da 10 giorni di Borsa: valuta l'uscita"
 },
 "VOO": {
 "kind": "short",
@@ -8127,7 +8141,9 @@
 "max_date": "2026-12-02 19:14",
 "auto": true,
 "notified": false,
-"entry_check": "2026-12-10"
+"entry_check": "2026-12-10",
+"warn_since": "2026-12-11",
+"warn": "in perdita da 10 giorni di Borsa: valuta l'uscita"
 },
 "ZTO": {
 "kind": "short",
@@ -8257,10 +8273,8 @@
 "max_price": 21.115,
 "max_date": "2026-12-11 19:07",
 "auto": true,
-"notified": false,
-"entry_check": "2026-12-10",
-"warn_since": "2026-12-09",
-"warn": "in perdita da 6 giorni di Borsa: valuta l'uscita"
+"notified": true,
+"entry_check": "2026-12-10"
 },
 "ERO": {
 "kind": "short",
@@ -8391,7 +8405,9 @@
 "max_date": "2026-12-04 20:28",
 "auto": true,
 "notified": false,
-"entry_check": "2026-12-10"
+"entry_check": "2026-12-10",
+"warn_since": "2026-12-11",
+"warn": "in perdita da 7 giorni di Borsa: valuta l'uscita"
 },
 "CW": {
 "kind": "short",
