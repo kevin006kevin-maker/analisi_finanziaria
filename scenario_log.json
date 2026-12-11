@@ -22021,7 +22021,15 @@
 "res": {
 "anticipo|7g": -4.7,
 "osservazione|7g": -5.44,
-"promozione|7g": -1.22
+"promozione|7g": -1.22,
+"anticipo|30g": -5.61,
+"osservazione|30g": -6.34,
+"promozione|30g": -2.17,
+"conferma|30g": -0.96,
+"anticipo|bersaglio": 0.08,
+"osservazione|bersaglio": -0.69,
+"promozione|bersaglio": 3.73,
+"conferma|bersaglio": 5.01
 }
 },
 {
@@ -22045,7 +22053,10 @@
 "conv": 60,
 "res": {
 "osservazione|7g": -10.34,
-"promozione|7g": -11.4
+"promozione|7g": -11.4,
+"osservazione|30g": -0.94,
+"promozione|30g": -2.11,
+"conferma|30g": 10.49
 },
 "passaggi": {
 "osservazione": {
@@ -22107,7 +22118,10 @@
 "conv": 69,
 "res": {
 "osservazione|7g": -16.82,
-"promozione|7g": -14.04
+"promozione|7g": -14.04,
+"osservazione|30g": -32.0,
+"promozione|30g": -29.72,
+"conferma|30g": -18.24
 },
 "passaggi": {
 "osservazione": {
@@ -22205,7 +22219,13 @@
 },
 "res": {
 "osservazione|7g": 5.36,
-"promozione|7g": -0.1
+"promozione|7g": -0.1,
+"osservazione|30g": 0.63,
+"promozione|30g": -4.6,
+"conferma|30g": -4.5,
+"osservazione|bersaglio": 0.63,
+"promozione|bersaglio": -4.6,
+"conferma|bersaglio": -4.5
 }
 },
 {
@@ -22266,7 +22286,15 @@
 "res": {
 "anticipo|7g": -12.35,
 "osservazione|7g": -12.84,
-"promozione|7g": 0.4
+"promozione|7g": 0.4,
+"anticipo|30g": 10.71,
+"osservazione|30g": 10.08,
+"promozione|30g": 26.81,
+"conferma|30g": 26.3,
+"anticipo|bersaglio": 10.71,
+"osservazione|bersaglio": 10.08,
+"promozione|bersaglio": 26.81,
+"conferma|bersaglio": 26.3
 }
 },
 {
@@ -22327,7 +22355,15 @@
 "res": {
 "anticipo|7g": -5.28,
 "osservazione|7g": -2.92,
-"promozione|7g": 6.62
+"promozione|7g": 6.62,
+"anticipo|30g": 29.04,
+"osservazione|30g": 32.27,
+"promozione|30g": 45.26,
+"conferma|30g": 36.24,
+"anticipo|bersaglio": 19.51,
+"osservazione|bersaglio": 22.5,
+"promozione|bersaglio": 34.53,
+"conferma|bersaglio": 26.18
 }
 },
 {
@@ -22387,7 +22423,13 @@
 },
 "res": {
 "osservazione|7g": 5.46,
-"promozione|7g": -1.62
+"promozione|7g": -1.62,
+"osservazione|30g": 5.5,
+"promozione|30g": -1.59,
+"conferma|30g": 0.03,
+"osservazione|bersaglio": 5.5,
+"promozione|bersaglio": -1.59,
+"conferma|bersaglio": 0.03
 }
 },
 {
@@ -22448,7 +22490,15 @@
 "res": {
 "anticipo|7g": -0.19,
 "osservazione|7g": -6.02,
-"promozione|7g": -4.34
+"promozione|7g": -4.34,
+"anticipo|30g": -1.1,
+"osservazione|30g": -6.88,
+"promozione|30g": -5.22,
+"conferma|30g": -0.91,
+"anticipo|bersaglio": -1.1,
+"osservazione|bersaglio": -6.88,
+"promozione|bersaglio": -5.22,
+"conferma|bersaglio": -0.91
 }
 },
 {
@@ -22508,7 +22558,13 @@
 },
 "res": {
 "osservazione|7g": -13.35,
-"promozione|7g": -15.37
+"promozione|7g": -15.37,
+"osservazione|30g": 1.41,
+"promozione|30g": -0.95,
+"conferma|30g": 17.04,
+"osservazione|bersaglio": 1.41,
+"promozione|bersaglio": -0.95,
+"conferma|bersaglio": 17.04
 }
 },
 {
@@ -24664,15 +24720,18 @@
 "obs_date": "2026-10-07",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 106.55999755859375,
+"conf_date": "2026-12-10",
 "target": null,
 "stop": null,
 "reliab": "🟡 Media",
 "prob_gain": 49,
 "prob_loss": 10,
 "conv": 61,
-"res": {},
+"res": {
+"osservazione|7g": 6.97,
+"promozione|7g": 5.88
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-09-29 17:05",
@@ -24702,8 +24761,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-10",
+"prezzo": 106.55999755859375,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -24721,8 +24780,8 @@
 "obs_date": "2026-10-07",
 "pre_price": 507.29,
 "pre_date": "2026-10-09",
-"conf_price": null,
-"conf_date": null,
+"conf_price": 472.20001220703125,
+"conf_date": "2026-12-10",
 "target": 489.9736,
 "stop": 444.6028,
 "reliab": "🟡 Media",
@@ -24758,16 +24817,20 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-10",
+"prezzo": 472.20001220703125,
+"conv": 72,
+"prob_gain": 48,
+"prob_loss": 3,
+"reliab": "🟡 Media",
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"anticipo|7g": -6.92,
+"osservazione|7g": -7.47,
+"promozione|7g": -3.04
+}
 },
 {
 "ticker": "FLG",
@@ -24780,15 +24843,18 @@
 "obs_date": "2026-11-04",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 9.34000015258789,
+"conf_date": "2026-12-10",
 "target": null,
 "stop": null,
 "reliab": "🟢 Alta",
 "prob_gain": 48,
 "prob_loss": 2,
 "conv": 63,
-"res": {},
+"res": {
+"osservazione|7g": -15.01,
+"promozione|7g": -11.76
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-10-23 17:27",
@@ -24818,8 +24884,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-10",
+"prezzo": 9.34000015258789,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -24885,7 +24951,8 @@
 "reliab": null,
 "mkt": null
 }
-}
+},
+"bad_data": true
 },
 {
 "ticker": "GOOG",
@@ -24898,8 +24965,8 @@
 "obs_date": "2026-11-11",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 264.92999267578125,
+"conf_date": "2026-12-11",
 "target": null,
 "stop": null,
 "reliab": null,
@@ -24936,8 +25003,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-11",
+"prezzo": 264.92999267578125,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -24957,8 +25024,8 @@
 "obs_date": "2026-11-11",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 93.66999816894531,
+"conf_date": "2026-12-11",
 "target": null,
 "stop": null,
 "reliab": "🟡 Media",
@@ -24995,8 +25062,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-11",
+"prezzo": 93.66999816894531,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -25062,7 +25129,8 @@
 "reliab": null,
 "mkt": null
 }
-}
+},
+"bad_data": true
 },
 {
 "ticker": "BBT",
@@ -25075,8 +25143,8 @@
 "obs_date": "2026-10-07",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 27.575000762939453,
+"conf_date": "2026-12-11",
 "target": null,
 "stop": null,
 "reliab": "🟢 Alta",
@@ -25113,8 +25181,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-11",
+"prezzo": 27.575000762939453,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -25134,8 +25202,8 @@
 "obs_date": "2026-11-11",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 268.75,
+"conf_date": "2026-12-11",
 "target": null,
 "stop": null,
 "reliab": null,
@@ -25172,8 +25240,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-11",
+"prezzo": 268.75,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
