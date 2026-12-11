@@ -1423,7 +1423,7 @@
 "incasso_notified": true,
 "max_price": 133.37,
 "max_date": "2026-12-08 20:50",
-"exit_notified": true
+"exit_notified": false
 },
 "TSLL": {
 "kind": "short",
@@ -4200,7 +4200,7 @@
 "urgenza": "tieni d'occhio",
 "tipo": "ipercomprato"
 },
-"exit_notified": true,
+"exit_notified": false,
 "incasso_notified": true
 },
 "G.MI": {
@@ -4720,7 +4720,8 @@
 "urgenza": "incassa",
 "tipo": "bersaglio"
 },
-"incasso_notified": true
+"incasso_notified": true,
+"exit_notified": true
 },
 "MRP": {
 "kind": "short",
