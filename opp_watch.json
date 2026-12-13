@@ -564,7 +564,7 @@
 "long:CCL": {
 "ticker": "CCL",
 "kind": "long",
-"name": "Carnival Corporation Ltd",
+"name": "Carnival Corporation & plc",
 "obs": [
 {
 "date": "2026-12-07 22:50",
@@ -691,6 +691,16 @@
 "prob_gain": 60,
 "prob_loss": 26,
 "reliab": "🟡 Media"
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 27,
+"price": 29.46,
+"mkt": -6.931,
+"occ": 53,
+"prob_gain": 59,
+"prob_loss": 28,
+"reliab": "🟡 Media"
 }
 ],
 "primo": {
@@ -754,7 +764,7 @@
 "long:PBR-A": {
 "ticker": "PBR-A",
 "kind": "long",
-"name": "PETROBRAS - PETROLEO BRASILEIRO SA",
+"name": "Petroleo Brasileiro SA Petrobras",
 "obs": [
 {
 "date": "2026-12-07 09:04",
@@ -901,6 +911,16 @@
 "mkt": -6.931,
 "occ": 100,
 "prob_gain": 70,
+"prob_loss": 19,
+"reliab": "🟡 Media"
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 54,
+"price": 13.81,
+"mkt": -6.931,
+"occ": 91,
+"prob_gain": 72,
 "prob_loss": 19,
 "reliab": "🟡 Media"
 }
@@ -1370,6 +1390,16 @@
 "prob_gain": 61,
 "prob_loss": 30,
 "reliab": "🟡 Media"
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 36,
+"price": 38.115,
+"mkt": -6.931,
+"occ": 78,
+"prob_gain": 61,
+"prob_loss": 30,
+"reliab": "🟡 Media"
 }
 ],
 "primo": {
@@ -1554,7 +1584,7 @@
 "long:T": {
 "ticker": "T",
 "kind": "long",
-"name": "AT&T INC.",
+"name": "AT&T Inc.",
 "obs": [
 {
 "date": "2026-12-07 09:04",
@@ -1694,6 +1724,16 @@
 "occ": 60,
 "prob_gain": 72,
 "prob_loss": 12,
+"reliab": "🟢 Alta"
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 45,
+"price": 22.53,
+"mkt": -6.931,
+"occ": 57,
+"prob_gain": 57,
+"prob_loss": 25,
 "reliab": "🟢 Alta"
 }
 ],
@@ -2612,6 +2652,16 @@
 "conv": null,
 "price": 108.16,
 "stale": true
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 48,
+"price": 108.16,
+"mkt": -6.931,
+"occ": 82,
+"prob_gain": 65,
+"prob_loss": 25,
+"reliab": "🟡 Media"
 }
 ],
 "ripartita": "2026-10-25",
@@ -2826,6 +2876,16 @@
 "conv": null,
 "price": 17.72,
 "stale": true
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 43,
+"price": 17.72,
+"mkt": -6.931,
+"occ": 87,
+"prob_gain": 57,
+"prob_loss": 33,
+"reliab": "🔴 Bassa"
 }
 ],
 "primo": {
@@ -3482,6 +3542,16 @@
 "conv": null,
 "price": 58.98,
 "stale": true
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 36,
+"price": 58.98,
+"mkt": -6.931,
+"occ": 63,
+"prob_gain": 71,
+"prob_loss": 17,
+"reliab": "🟡 Media"
 }
 ],
 "primo": {
@@ -4117,6 +4187,16 @@
 "conv": null,
 "price": 19.62,
 "stale": true
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 35,
+"price": 19.62,
+"mkt": -6.931,
+"occ": 79,
+"prob_gain": 66,
+"prob_loss": 23,
+"reliab": "🟡 Media"
 }
 ],
 "primo": {
@@ -4133,7 +4213,7 @@
 "long:HMY": {
 "ticker": "HMY",
 "kind": "long",
-"name": "Harmony Gold Mining Company Lim",
+"name": "Harmony Gold Mining Company Ltd",
 "obs": [
 {
 "date": "2026-12-07 09:04",
@@ -4244,6 +4324,16 @@
 {
 "date": "2026-12-12 10:30",
 "conv": 51,
+"price": 14.38,
+"mkt": -6.931,
+"occ": 100,
+"prob_gain": 61,
+"prob_loss": 30,
+"reliab": "🔴 Bassa"
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 54,
 "price": 14.38,
 "mkt": -6.931,
 "occ": 100,
@@ -4560,7 +4650,7 @@
 "long:GAP": {
 "ticker": "GAP",
 "kind": "long",
-"name": "GAP INC",
+"name": "The Gap, Inc.",
 "obs": [
 {
 "date": "2026-12-07 09:04",
@@ -4700,6 +4790,16 @@
 "occ": 69,
 "prob_gain": 67,
 "prob_loss": 20,
+"reliab": "🟡 Media"
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 57,
+"price": 20.25,
+"mkt": -6.931,
+"occ": 81,
+"prob_gain": 74,
+"prob_loss": 15,
 "reliab": "🟡 Media"
 }
 ],
@@ -4895,7 +4995,7 @@
 "long:EIX": {
 "ticker": "EIX",
 "kind": "long",
-"name": "EDISON INTERNATIONAL",
+"name": "Edison International",
 "obs": [
 {
 "date": "2026-12-07 09:04",
@@ -5024,6 +5124,16 @@
 "prob_gain": 75,
 "prob_loss": 14,
 "reliab": "🟡 Media"
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 53,
+"price": 60.62,
+"mkt": -6.931,
+"occ": 65,
+"prob_gain": 75,
+"prob_loss": 14,
+"reliab": "🟡 Media"
 }
 ],
 "primo": {
@@ -5133,6 +5243,16 @@
 "conv": null,
 "price": 13.59,
 "stale": true
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 55,
+"price": 13.59,
+"mkt": -6.931,
+"occ": 60,
+"prob_gain": 76,
+"prob_loss": 14,
+"reliab": "🟡 Media"
 }
 ],
 "primo": {
@@ -9428,7 +9548,7 @@
 "long:DAVE": {
 "ticker": "DAVE",
 "kind": "long",
-"name": "Dave Inc.",
+"name": "Dave Inc./DE",
 "obs": [
 {
 "date": "2026-12-07 09:04",
@@ -9557,6 +9677,16 @@
 {
 "date": "2026-12-12 12:29",
 "conv": 44,
+"price": 238.34,
+"mkt": -6.931,
+"occ": 100,
+"prob_gain": 57,
+"prob_loss": 35,
+"reliab": "🔴 Bassa"
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 46,
 "price": 238.34,
 "mkt": -6.931,
 "occ": 100,
@@ -10507,7 +10637,7 @@
 "long:NESR": {
 "ticker": "NESR",
 "kind": "long",
-"name": "National Energy Services Reunited ",
+"name": "NATIONAL ENERGY SERVICES REUNITED ",
 "obs": [
 {
 "date": "2026-12-07 22:50",
@@ -10578,6 +10708,16 @@
 "conv": null,
 "price": 18.2,
 "stale": true
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 43,
+"price": 18.2,
+"mkt": -6.931,
+"occ": 65,
+"prob_gain": 60,
+"prob_loss": 30,
+"reliab": "🔴 Bassa"
 }
 ],
 "primo": {
@@ -12835,7 +12975,7 @@
 "long:AA": {
 "ticker": "AA",
 "kind": "long",
-"name": "Alcoa Corp",
+"name": "ALCOA CORP",
 "obs": [
 {
 "date": "2026-12-07 09:04",
@@ -15173,7 +15313,7 @@
 "long:AG": {
 "ticker": "AG",
 "kind": "long",
-"name": "First Majestic Silver Corp",
+"name": "First Majestic Silver Corp.",
 "obs": [
 {
 "date": "2026-12-07 22:50",
@@ -15269,6 +15409,16 @@
 "price": 12.18,
 "mkt": -6.931,
 "occ": 93,
+"prob_gain": 62,
+"prob_loss": 29,
+"reliab": "🔴 Bassa"
+},
+{
+"date": "2026-12-13 16:03",
+"conv": 54,
+"price": 12.18,
+"mkt": -6.931,
+"occ": 100,
 "prob_gain": 62,
 "prob_loss": 29,
 "reliab": "🔴 Bassa"
