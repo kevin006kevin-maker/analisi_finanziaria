@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-13 16:11",
+"aggiornato": "2026-12-13 18:10",
 "metodi": {
 "short": {
 "vendite": [
@@ -13,7 +13,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 88,
+"scelte": 89,
 "vendite": {
 "soglia": {
 "n": 68,
@@ -68,9 +68,9 @@
 "scelte": 137,
 "vendite": {
 "soglia": {
-"n": 72,
-"med": -6.45,
-"hit": 28.0,
+"n": 73,
+"med": -6.55,
+"hit": 27.0,
 "eccesso": null
 },
 "7g": {
@@ -80,10 +80,10 @@
 "eccesso": -0.25
 },
 "30g": {
-"n": 72,
-"med": -6.45,
+"n": 73,
+"med": -6.55,
 "hit": 26.0,
-"eccesso": -3.11
+"eccesso": -3.27
 }
 }
 },
@@ -204,9 +204,9 @@
 "eccesso": null
 },
 "7g": {
-"n": 14,
+"n": 15,
 "med": -0.08,
-"hit": 43.0,
+"hit": 47.0,
 "eccesso": 1.36
 },
 "30g": {
@@ -223,7 +223,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 270,
+"scelte": 271,
 "vendite": {
 "soglia": {
 "n": 250,
@@ -278,9 +278,9 @@
 "scelte": 305,
 "vendite": {
 "soglia": {
-"n": 235,
-"med": -2.07,
-"hit": 37.0,
+"n": 236,
+"med": -2.13,
+"hit": 36.0,
 "eccesso": null
 },
 "7g": {
@@ -290,10 +290,10 @@
 "eccesso": -0.14
 },
 "30g": {
-"n": 235,
+"n": 236,
 "med": -2.2,
 "hit": 36.0,
-"eccesso": 0.77
+"eccesso": 0.69
 }
 }
 },
@@ -356,8 +356,8 @@
 "scelte": 241,
 "vendite": {
 "soglia": {
-"n": 189,
-"med": -0.85,
+"n": 190,
+"med": -0.96,
 "hit": 44.0,
 "eccesso": null
 },
@@ -368,10 +368,10 @@
 "eccesso": 0.35
 },
 "30g": {
-"n": 189,
-"med": -1.07,
+"n": 190,
+"med": -1.08,
 "hit": 43.0,
-"eccesso": 2.15
+"eccesso": 2.06
 }
 }
 },
@@ -414,10 +414,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 557,
-"med": -0.45,
+"n": 558,
+"med": -0.43,
 "hit": 48.0,
-"eccesso": 0.19
+"eccesso": 0.2
 },
 "30g": {
 "n": 468,
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-13 15:10",
+"aggiornato": "2026-12-13 17:09",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -487,9 +487,9 @@
 "eccesso": null
 },
 "30g": {
-"n": 20,
+"n": 22,
 "med": -4.36,
-"hit": 40.0,
+"hit": 41.0,
 "eccesso": -0.38
 },
 "365g": {
@@ -539,10 +539,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 31,
-"med": -7.19,
+"n": 32,
+"med": -6.89,
 "hit": 19.0,
-"eccesso": -1.82
+"eccesso": -1.45
 },
 "365g": {
 "n": 0,
@@ -591,9 +591,9 @@
 "eccesso": null
 },
 "30g": {
-"n": 53,
+"n": 55,
 "med": -11.89,
-"hit": 19.0,
+"hit": 20.0,
 "eccesso": -6.54
 },
 "365g": {
@@ -697,9 +697,9 @@
 "eccesso": null
 },
 "30g": {
-"n": 87,
+"n": 89,
 "med": -2.71,
-"hit": 41.0,
+"hit": 42.0,
 "eccesso": 0.0
 },
 "365g": {
@@ -749,10 +749,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 104,
-"med": -2.43,
-"hit": 33.0,
-"eccesso": -0.79
+"n": 105,
+"med": -2.32,
+"hit": 32.0,
+"eccesso": -0.51
 },
 "365g": {
 "n": 0,
@@ -801,7 +801,7 @@
 "eccesso": null
 },
 "30g": {
-"n": 140,
+"n": 142,
 "med": -5.03,
 "hit": 34.0,
 "eccesso": -2.74
@@ -879,10 +879,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 185,
-"med": -2.4,
-"hit": 38.0,
-"eccesso": 0.2
+"n": 186,
+"med": -2.3,
+"hit": 39.0,
+"eccesso": 0.29
 },
 "365g": {
 "n": 0,
@@ -901,7 +901,7 @@
 },
 "vicino_massimi": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 31 occasioni misurate a 30 giorni (ne servono almeno 30) e 7 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 32 occasioni misurate a 30 giorni (ne servono almeno 30) e 8 giornate con entrambi (ne servono 15)."
 },
 "bassa_volatilita": {
 "stato": "presto",
@@ -909,7 +909,7 @@
 },
 "qualita_forza": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 53 occasioni misurate a 30 giorni (ne servono almeno 30) e 13 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 55 occasioni misurate a 30 giorni (ne servono almeno 30) e 14 giornate con entrambi (ne servono 15)."
 },
 "lezioni_breve": {
 "stato": "presto",
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-13 15:10",
+"aggiornato": "2026-12-13 17:09",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -948,7 +948,7 @@
 {
 "chiave": "s1_osservazione",
 "nome": "Appena entra in osservazione",
-"quante": 251,
+"quante": 252,
 "celle": {
 "soglia": {
 "n": 236,
@@ -1074,7 +1074,7 @@
 "imbuto": [
 {
 "nome": "Appena entra in osservazione",
-"quante": 254,
+"quante": 255,
 "passa": null
 },
 {
@@ -1389,21 +1389,21 @@
 "archivio/scatti": 26574,
 "archivio/mondo": 117,
 "archivio/settori": 1287,
-"archivio/profili": 27513,
-"archivio/notizie": 4503,
-"archivio/esiti": 58572,
+"archivio/profili": 27545,
+"archivio/notizie": 4510,
+"archivio/esiti": 58721,
 "archivio/osservazioni": 25721,
 "archivio/regole": 84,
-"archivio/ombra": 6957,
+"archivio/ombra": 6958,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1770,
-"episodi": 448,
+"righe": 1771,
+"episodi": 449,
 "per_evento": {
-"ingresso_osservazione": 336,
+"ingresso_osservazione": 337,
 "ingresso_anticipo": 249,
 "fine_osservazione": 332,
 "salita_2pct": 265,
@@ -1412,9 +1412,17 @@
 "uscita": 210
 },
 "dal": "2026-08-21",
-"al": "2026-12-12"
+"al": "2026-12-13"
 },
 "ultimi": [
+{
+"t": "VALE",
+"tipo": "short",
+"evento": "ingresso_osservazione",
+"data": "2026-12-13 18:02",
+"prezzo": 10.08,
+"conv": 61.0
+},
 {
 "t": "NOG",
 "tipo": "short",
@@ -1726,14 +1734,6 @@
 "data": "2026-12-02 00:10",
 "prezzo": 156.67,
 "conv": 77.0
-},
-{
-"t": "SMCI",
-"tipo": "long",
-"evento": "uscita",
-"data": "2026-12-02 00:10",
-"prezzo": 25.625,
-"conv": 58.0
 }
 ]
 }
