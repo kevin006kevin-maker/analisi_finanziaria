@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-14 08:17",
+"aggiornato": "2026-12-14 10:14",
 "metodi": {
 "short": {
 "vendite": [
@@ -13,7 +13,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 89,
+"scelte": 90,
 "vendite": {
 "soglia": {
 "n": 69,
@@ -68,8 +68,8 @@
 "scelte": 137,
 "vendite": {
 "soglia": {
-"n": 74,
-"med": -6.45,
+"n": 75,
+"med": -6.55,
 "hit": 27.0,
 "eccesso": null
 },
@@ -80,10 +80,10 @@
 "eccesso": -0.25
 },
 "30g": {
-"n": 74,
-"med": -6.45,
-"hit": 26.0,
-"eccesso": -2.54
+"n": 75,
+"med": -6.55,
+"hit": 25.0,
+"eccesso": -2.95
 }
 }
 },
@@ -223,7 +223,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 271,
+"scelte": 272,
 "vendite": {
 "soglia": {
 "n": 251,
@@ -278,7 +278,7 @@
 "scelte": 305,
 "vendite": {
 "soglia": {
-"n": 237,
+"n": 238,
 "med": -2.2,
 "hit": 36.0,
 "eccesso": null
@@ -290,10 +290,10 @@
 "eccesso": -0.14
 },
 "30g": {
-"n": 237,
-"med": -2.2,
+"n": 238,
+"med": -2.21,
 "hit": 35.0,
-"eccesso": 0.77
+"eccesso": 0.69
 }
 }
 },
@@ -436,7 +436,7 @@
 },
 "vicino_massimi": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 7 giornate su 22: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 7 giornate su 23: queste regole non scelgono meglio."
 },
 "bassa_volatilita": {
 "stato": "incerto",
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-14 07:16",
+"aggiornato": "2026-12-14 09:13",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -539,10 +539,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 33,
-"med": -7.19,
+"n": 34,
+"med": -7.57,
 "hit": 18.0,
-"eccesso": -1.82
+"eccesso": -2.84
 },
 "365g": {
 "n": 0,
@@ -749,10 +749,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 106,
-"med": -2.43,
+"n": 107,
+"med": -2.54,
 "hit": 32.0,
-"eccesso": -0.79
+"eccesso": -1.07
 },
 "365g": {
 "n": 0,
@@ -901,7 +901,7 @@
 },
 "vicino_massimi": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 33 occasioni misurate a 30 giorni (ne servono almeno 30) e 8 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 34 occasioni misurate a 30 giorni (ne servono almeno 30) e 8 giornate con entrambi (ne servono 15)."
 },
 "bassa_volatilita": {
 "stato": "presto",
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-14 07:16",
+"aggiornato": "2026-12-14 09:13",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -948,7 +948,7 @@
 {
 "chiave": "s1_osservazione",
 "nome": "Appena entra in osservazione",
-"quante": 252,
+"quante": 253,
 "celle": {
 "soglia": {
 "n": 236,
@@ -973,7 +973,7 @@
 {
 "chiave": "s2_anticipo",
 "nome": "Appena entra in «In anticipo»",
-"quante": 183,
+"quante": 186,
 "celle": {
 "soglia": {
 "n": 175,
@@ -1001,10 +1001,10 @@
 "quante": 249,
 "celle": {
 "soglia": {
-"n": 235,
-"med": -1.59,
+"n": 236,
+"med": -1.68,
 "hit": 43.0,
-"netto": -3.39
+"netto": -3.4
 },
 "7g": {
 "n": 247,
@@ -1013,9 +1013,9 @@
 "netto": -2.67
 },
 "30g": {
-"n": 235,
-"med": -1.83,
-"hit": 43.0,
+"n": 236,
+"med": -1.97,
+"hit": 42.0,
 "netto": -3.23
 }
 }
@@ -1026,8 +1026,8 @@
 "quante": 178,
 "celle": {
 "soglia": {
-"n": 158,
-"med": -1.77,
+"n": 159,
+"med": -1.95,
 "hit": 42.0,
 "netto": -3.15
 },
@@ -1038,10 +1038,10 @@
 "netto": -2.45
 },
 "30g": {
-"n": 158,
-"med": -2.62,
+"n": 159,
+"med": -2.66,
 "hit": 38.0,
-"netto": -3.06
+"netto": -3.07
 }
 }
 },
@@ -1074,13 +1074,13 @@
 "imbuto": [
 {
 "nome": "Appena entra in osservazione",
-"quante": 255,
+"quante": 256,
 "passa": null
 },
 {
 "nome": "Appena entra in «In anticipo»",
-"quante": 188,
-"passa": 74.0
+"quante": 191,
+"passa": 75.0
 },
 {
 "nome": "Alla fine dei giorni di osservazione",
@@ -1386,25 +1386,25 @@
 "calcolata_il": "2026-12-14 07:13"
 },
 "righe": {
-"archivio/scatti": 26630,
+"archivio/scatti": 26635,
 "archivio/mondo": 118,
 "archivio/settori": 1298,
-"archivio/profili": 27697,
-"archivio/notizie": 4531,
-"archivio/esiti": 59049,
+"archivio/profili": 27738,
+"archivio/notizie": 4540,
+"archivio/esiti": 59193,
 "archivio/osservazioni": 25943,
 "archivio/regole": 85,
-"archivio/ombra": 6962,
+"archivio/ombra": 6963,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1771,
-"episodi": 449,
+"righe": 1775,
+"episodi": 450,
 "per_evento": {
-"ingresso_osservazione": 337,
-"ingresso_anticipo": 249,
+"ingresso_osservazione": 338,
+"ingresso_anticipo": 252,
 "fine_osservazione": 332,
 "salita_2pct": 265,
 "promozione": 189,
@@ -1412,9 +1412,41 @@
 "uscita": 210
 },
 "dal": "2026-08-21",
-"al": "2026-12-13"
+"al": "2026-12-14"
 },
 "ultimi": [
+{
+"t": "MTDR",
+"tipo": "short",
+"evento": "ingresso_anticipo",
+"data": "2026-12-14 10:03",
+"prezzo": 42.61,
+"conv": 68.0
+},
+{
+"t": "DDS",
+"tipo": "short",
+"evento": "ingresso_anticipo",
+"data": "2026-12-09 19:52",
+"prezzo": 508.35,
+"conv": 69.0
+},
+{
+"t": "MUR",
+"tipo": "short",
+"evento": "ingresso_anticipo",
+"data": "2026-12-14 10:03",
+"prezzo": 27.44,
+"conv": 75.0
+},
+{
+"t": "HP",
+"tipo": "short",
+"evento": "ingresso_osservazione",
+"data": "2026-12-14 10:03",
+"prezzo": 31.61,
+"conv": 60.0
+},
 {
 "t": "VALE",
 "tipo": "short",
@@ -1702,38 +1734,6 @@
 "data": "2026-12-02 19:12",
 "prezzo": 14.99,
 "conv": 67.0
-},
-{
-"t": "UNF",
-"tipo": "short",
-"evento": "ingresso_osservazione",
-"data": "2026-12-02 19:11",
-"prezzo": 215.205,
-"conv": 73.0
-},
-{
-"t": "ERO",
-"tipo": "short",
-"evento": "fine_osservazione",
-"data": "2026-12-02 00:06",
-"prezzo": 22.03,
-"conv": 66.0
-},
-{
-"t": "SAH",
-"tipo": "short",
-"evento": "fine_verifica",
-"data": "2026-12-02 00:10",
-"prezzo": 60.08,
-"conv": 72.0
-},
-{
-"t": "NVDA",
-"tipo": "long",
-"evento": "fine_osservazione",
-"data": "2026-12-02 00:10",
-"prezzo": 156.67,
-"conv": 77.0
 }
 ]
 }
