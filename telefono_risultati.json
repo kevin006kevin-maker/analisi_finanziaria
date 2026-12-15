@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-15 18:17",
+"aggiornato": "2026-12-15 20:11",
 "metodi": {
 "short": {
 "vendite": [
@@ -13,7 +13,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 90,
+"scelte": 91,
 "vendite": {
 "soglia": {
 "n": 69,
@@ -143,7 +143,7 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 4,
+"scelte": 5,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -204,10 +204,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 21,
-"med": -3.09,
-"hit": 38.0,
-"eccesso": 0.55
+"n": 22,
+"med": -3.73,
+"hit": 36.0,
+"eccesso": 0.02
 },
 "30g": {
 "n": 0,
@@ -223,7 +223,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 272,
+"scelte": 273,
 "vendite": {
 "soglia": {
 "n": 251,
@@ -353,7 +353,7 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 241,
+"scelte": 242,
 "vendite": {
 "soglia": {
 "n": 191,
@@ -408,19 +408,19 @@
 "scelte": 600,
 "vendite": {
 "soglia": {
-"n": 472,
-"med": -1.88,
+"n": 473,
+"med": -1.9,
 "hit": 44.0,
 "eccesso": null
 },
 "7g": {
-"n": 564,
-"med": -0.47,
+"n": 565,
+"med": -0.49,
 "hit": 48.0,
-"eccesso": 0.18
+"eccesso": 0.15
 },
 "30g": {
-"n": 472,
+"n": 473,
 "med": -1.91,
 "hit": 44.0,
 "eccesso": 1.83
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-15 17:15",
+"aggiornato": "2026-12-15 19:10",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -634,7 +634,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 38,
+"scelte": 41,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -844,7 +844,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 357,
+"scelte": 360,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -882,7 +882,7 @@
 "n": 188,
 "med": -2.42,
 "hit": 38.0,
-"eccesso": 0.41
+"eccesso": 0.29
 },
 "365g": {
 "n": 0,
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-15 17:15",
+"aggiornato": "2026-12-15 19:10",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -948,7 +948,7 @@
 {
 "chiave": "s1_osservazione",
 "nome": "Appena entra in osservazione",
-"quante": 253,
+"quante": 254,
 "celle": {
 "soglia": {
 "n": 239,
@@ -1074,18 +1074,18 @@
 "imbuto": [
 {
 "nome": "Appena entra in osservazione",
-"quante": 256,
+"quante": 257,
 "passa": null
 },
 {
 "nome": "Appena entra in «In anticipo»",
 "quante": 191,
-"passa": 75.0
+"passa": 74.0
 },
 {
 "nome": "Alla fine dei giorni di osservazione",
 "quante": 250,
-"passa": 98.0
+"passa": 97.0
 },
 {
 "nome": "Appena entra in monitoraggio",
@@ -1095,7 +1095,7 @@
 {
 "nome": "Dopo la verifica nel monitoraggio",
 "quante": 178,
-"passa": 70.0
+"passa": 69.0
 }
 ]
 },
@@ -1386,35 +1386,59 @@
 "calcolata_il": "2026-12-15 17:13"
 },
 "righe": {
-"archivio/scatti": 26695,
+"archivio/scatti": 26742,
 "archivio/mondo": 119,
 "archivio/settori": 1309,
-"archivio/profili": 27886,
-"archivio/notizie": 4558,
-"archivio/esiti": 59353,
+"archivio/profili": 27935,
+"archivio/notizie": 4563,
+"archivio/esiti": 59495,
 "archivio/osservazioni": 26123,
 "archivio/regole": 86,
-"archivio/ombra": 6965,
+"archivio/ombra": 6970,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1776,
-"episodi": 451,
+"righe": 1779,
+"episodi": 452,
 "per_evento": {
-"ingresso_osservazione": 338,
+"ingresso_osservazione": 339,
 "ingresso_anticipo": 252,
 "fine_osservazione": 332,
 "salita_2pct": 265,
 "promozione": 190,
 "fine_verifica": 189,
-"uscita": 210
+"uscita": 212
 },
 "dal": "2026-08-21",
 "al": "2026-12-15"
 },
 "ultimi": [
+{
+"t": "VOO",
+"tipo": "short",
+"evento": "uscita",
+"data": "2026-12-15 20:06",
+"prezzo": 635.97,
+"conv": 73.0
+},
+{
+"t": "SPY",
+"tipo": "short",
+"evento": "uscita",
+"data": "2026-12-15 20:06",
+"prezzo": 691.98,
+"conv": 72.0
+},
+{
+"t": "DIA",
+"tipo": "short",
+"evento": "ingresso_osservazione",
+"data": "2026-12-15 20:02",
+"prezzo": 478.6696,
+"conv": 62.0
+},
 {
 "t": "SAH",
 "tipo": "short",
@@ -1710,30 +1734,6 @@
 "data": "2026-12-03 10:29",
 "prezzo": 216.17,
 "conv": 74.0
-},
-{
-"t": "ERO",
-"tipo": "short",
-"evento": "salita_2pct",
-"data": "2026-12-02 19:13",
-"prezzo": 22.0646,
-"conv": 73.0
-},
-{
-"t": "DT",
-"tipo": "short",
-"evento": "salita_2pct",
-"data": "2026-12-02 19:14",
-"prezzo": 49.29,
-"conv": 59.0
-},
-{
-"t": "ERO",
-"tipo": "short",
-"evento": "promozione",
-"data": "2026-12-02 19:13",
-"prezzo": 22.05,
-"conv": 73.0
 }
 ]
 }
