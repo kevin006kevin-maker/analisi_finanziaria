@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-15 20:11",
+"aggiornato": "2026-12-15 22:12",
 "metodi": {
 "short": {
 "vendite": [
@@ -13,7 +13,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 91,
+"scelte": 93,
 "vendite": {
 "soglia": {
 "n": 69,
@@ -68,22 +68,22 @@
 "scelte": 137,
 "vendite": {
 "soglia": {
-"n": 75,
-"med": -6.55,
-"hit": 27.0,
+"n": 76,
+"med": -6.45,
+"hit": 26.0,
 "eccesso": null
 },
 "7g": {
-"n": 118,
-"med": -1.72,
+"n": 122,
+"med": -1.64,
 "hit": 37.0,
-"eccesso": -0.25
+"eccesso": -0.18
 },
 "30g": {
-"n": 75,
-"med": -6.55,
+"n": 76,
+"med": -6.45,
 "hit": 25.0,
-"eccesso": -2.95
+"eccesso": -2.96
 }
 }
 },
@@ -152,10 +152,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 0,
-"med": null,
-"hit": null,
-"eccesso": null
+"n": 1,
+"med": -1.29,
+"hit": 0.0,
+"eccesso": 3.04
 },
 "30g": {
 "n": 0,
@@ -204,10 +204,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 22,
-"med": -3.73,
-"hit": 36.0,
-"eccesso": 0.02
+"n": 23,
+"med": -3.09,
+"hit": 39.0,
+"eccesso": 0.0
 },
 "30g": {
 "n": 0,
@@ -223,7 +223,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 273,
+"scelte": 275,
 "vendite": {
 "soglia": {
 "n": 251,
@@ -241,7 +241,7 @@
 "n": 251,
 "med": -2.64,
 "hit": 39.0,
-"eccesso": 0.69
+"eccesso": 0.68
 }
 }
 },
@@ -278,22 +278,22 @@
 "scelte": 305,
 "vendite": {
 "soglia": {
-"n": 238,
+"n": 239,
 "med": -2.2,
 "hit": 36.0,
 "eccesso": null
 },
 "7g": {
-"n": 283,
+"n": 287,
 "med": -0.88,
 "hit": 44.0,
 "eccesso": -0.14
 },
 "30g": {
-"n": 238,
-"med": -2.21,
+"n": 239,
+"med": -2.22,
 "hit": 35.0,
-"eccesso": 0.69
+"eccesso": 0.77
 }
 }
 },
@@ -362,8 +362,8 @@
 "eccesso": null
 },
 "7g": {
-"n": 235,
-"med": 0.14,
+"n": 236,
+"med": 0.03,
 "hit": 50.0,
 "eccesso": 0.35
 },
@@ -414,10 +414,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 565,
-"med": -0.49,
+"n": 566,
+"med": -0.47,
 "hit": 48.0,
-"eccesso": 0.15
+"eccesso": 0.17
 },
 "30g": {
 "n": 473,
@@ -436,7 +436,7 @@
 },
 "vicino_massimi": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 7 giornate su 23: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 8 giornate su 24: queste regole non scelgono meglio."
 },
 "bassa_volatilita": {
 "stato": "incerto",
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-15 19:10",
+"aggiornato": "2026-12-15 21:12",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -487,10 +487,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 22,
-"med": -4.36,
-"hit": 41.0,
-"eccesso": -0.38
+"n": 23,
+"med": -5.46,
+"hit": 39.0,
+"eccesso": -0.58
 },
 "365g": {
 "n": 0,
@@ -539,10 +539,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 34,
-"med": -7.57,
-"hit": 18.0,
-"eccesso": -2.84
+"n": 35,
+"med": -7.19,
+"hit": 17.0,
+"eccesso": -1.82
 },
 "365g": {
 "n": 0,
@@ -697,10 +697,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 89,
-"med": -2.71,
-"hit": 42.0,
-"eccesso": 0.0
+"n": 90,
+"med": -2.98,
+"hit": 41.0,
+"eccesso": -0.23
 },
 "365g": {
 "n": 0,
@@ -749,10 +749,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 107,
-"med": -2.54,
-"hit": 32.0,
-"eccesso": -1.07
+"n": 108,
+"med": -2.66,
+"hit": 31.0,
+"eccesso": -0.79
 },
 "365g": {
 "n": 0,
@@ -853,8 +853,8 @@
 "eccesso": null
 },
 "30g": {
-"n": 263,
-"med": -3.41,
+"n": 265,
+"med": -3.44,
 "hit": 37.0,
 "eccesso": -0.51
 },
@@ -879,10 +879,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 188,
-"med": -2.42,
+"n": 189,
+"med": -2.44,
 "hit": 38.0,
-"eccesso": 0.29
+"eccesso": 0.2
 },
 "365g": {
 "n": 0,
@@ -901,15 +901,15 @@
 },
 "vicino_massimi": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 34 occasioni misurate a 30 giorni (ne servono almeno 30) e 8 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 35 occasioni misurate a 30 giorni (ne servono almeno 30) e 8 giornate con entrambi (ne servono 15)."
 },
 "bassa_volatilita": {
 "stato": "presto",
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 22 occasioni misurate a 30 giorni (ne servono almeno 30) e 5 giornate con entrambi (ne servono 15)."
 },
 "qualita_forza": {
-"stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 59 occasioni misurate a 30 giorni (ne servono almeno 30) e 14 giornate con entrambi (ne servono 15)."
+"stato": "no",
+"testo": "❌ Nella prova vera batte il sistema vero solo in 5 giornate su 15: queste regole non scelgono meglio."
 },
 "lezioni_breve": {
 "stato": "presto",
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-15 19:10",
+"aggiornato": "2026-12-15 21:12",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -948,7 +948,7 @@
 {
 "chiave": "s1_osservazione",
 "nome": "Appena entra in osservazione",
-"quante": 254,
+"quante": 256,
 "celle": {
 "soglia": {
 "n": 239,
@@ -1074,7 +1074,7 @@
 "imbuto": [
 {
 "nome": "Appena entra in osservazione",
-"quante": 257,
+"quante": 259,
 "passa": null
 },
 {
@@ -1090,7 +1090,7 @@
 {
 "nome": "Appena entra in monitoraggio",
 "quante": 179,
-"passa": 70.0
+"passa": 69.0
 },
 {
 "nome": "Dopo la verifica nel monitoraggio",
@@ -1386,35 +1386,59 @@
 "calcolata_il": "2026-12-15 17:13"
 },
 "righe": {
-"archivio/scatti": 26742,
+"archivio/scatti": 26745,
 "archivio/mondo": 119,
 "archivio/settori": 1309,
-"archivio/profili": 27935,
-"archivio/notizie": 4563,
-"archivio/esiti": 59495,
+"archivio/profili": 27962,
+"archivio/notizie": 4566,
+"archivio/esiti": 59721,
 "archivio/osservazioni": 26123,
 "archivio/regole": 86,
-"archivio/ombra": 6970,
+"archivio/ombra": 6972,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1779,
-"episodi": 452,
+"righe": 1782,
+"episodi": 454,
 "per_evento": {
-"ingresso_osservazione": 339,
+"ingresso_osservazione": 341,
 "ingresso_anticipo": 252,
 "fine_osservazione": 332,
 "salita_2pct": 265,
 "promozione": 190,
 "fine_verifica": 189,
-"uscita": 212
+"uscita": 213
 },
 "dal": "2026-08-21",
 "al": "2026-12-15"
 },
 "ultimi": [
+{
+"t": "VTI",
+"tipo": "short",
+"evento": "uscita",
+"data": "2026-12-15 22:07",
+"prezzo": 340.33,
+"conv": 73.0
+},
+{
+"t": "DEMAX",
+"tipo": "short",
+"evento": "ingresso_osservazione",
+"data": "2026-12-15 22:04",
+"prezzo": 28.15,
+"conv": 67.0
+},
+{
+"t": "EFA",
+"tipo": "short",
+"evento": "ingresso_osservazione",
+"data": "2026-12-15 22:04",
+"prezzo": 95.79,
+"conv": 68.0
+},
 {
 "t": "VOO",
 "tipo": "short",
@@ -1710,30 +1734,6 @@
 "data": "2026-12-03 09:56",
 "prezzo": 666.26,
 "conv": 62.0
-},
-{
-"t": "NVDA",
-"tipo": "short",
-"evento": "fine_verifica",
-"data": "2026-12-03 09:56",
-"prezzo": 151.72,
-"conv": 78.0
-},
-{
-"t": "CW",
-"tipo": "short",
-"evento": "promozione",
-"data": "2026-12-03 10:33",
-"prezzo": 486.995,
-"conv": 74.0
-},
-{
-"t": "UNF",
-"tipo": "short",
-"evento": "ingresso_anticipo",
-"data": "2026-12-03 10:29",
-"prezzo": 216.17,
-"conv": 74.0
 }
 ]
 }
