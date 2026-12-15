@@ -4263,5 +4263,37 @@
 "auto": true,
 "notified": false,
 "entry_check": "2026-12-13"
+},
+"SAH": {
+"kind": "short",
+"added": "2026-12-15",
+"note": "🤖 Promossa il 2026-12-15: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.2% e la convenienza (66) regge.",
+"name": "SAH",
+"snapshots": [
+{
+"name": "SAH",
+"price": 55.41,
+"rsi": 40.0592,
+"dd_high": -50.8166,
+"occasione": 22,
+"convenienza": 74,
+"prob_gain": 57,
+"prob_loss": 7,
+"exp_ret": 1.8,
+"gain": 8.9006,
+"reliab": "🟡 Media",
+"target": 60.3418,
+"stop": 50.3004,
+"date": "2026-12-15 18:07"
+}
+],
+"entry_price": 55.41,
+"entry_target": 60.3418,
+"entry_stop": 50.3004,
+"entry_conv": 74,
+"entry_date": "2026-12-15 18:07",
+"entry_src": "scatto",
+"max_price": 55.41,
+"max_date": "2026-12-15 18:07"
 }
 }
