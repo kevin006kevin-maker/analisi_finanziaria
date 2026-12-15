@@ -6822,6 +6822,16 @@
 "prob_gain": 54,
 "prob_loss": 1,
 "reliab": "🟢 Alta"
+},
+{
+"date": "2026-12-15 22:04",
+"conv": 80,
+"price": 12.63,
+"mkt": -7.0427,
+"occ": 53,
+"prob_gain": 50,
+"prob_loss": 1,
+"reliab": "🟢 Alta"
 }
 ],
 "primo": {
@@ -14813,6 +14823,16 @@
 "prob_gain": 54,
 "prob_loss": 7,
 "reliab": "🟡 Media"
+},
+{
+"date": "2026-12-15 22:04",
+"conv": 66,
+"price": 41.9,
+"mkt": -7.0427,
+"occ": 53,
+"prob_gain": 56,
+"prob_loss": 7,
+"reliab": "🟡 Media"
 }
 ],
 "primo": {
@@ -14868,6 +14888,16 @@
 "mkt": -6.6377,
 "occ": 50,
 "prob_gain": 50,
+"prob_loss": 11,
+"reliab": "🟡 Media"
+},
+{
+"date": "2026-12-15 22:04",
+"conv": 61,
+"price": 19.075,
+"mkt": -7.0427,
+"occ": 52,
+"prob_gain": 51,
 "prob_loss": 11,
 "reliab": "🟡 Media"
 }
@@ -14936,6 +14966,16 @@
 "prob_gain": 55,
 "prob_loss": 0,
 "reliab": "🟢 Alta"
+},
+{
+"date": "2026-12-15 22:04",
+"conv": 61,
+"price": 477.59,
+"mkt": -7.0427,
+"occ": 36,
+"prob_gain": 56,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
 }
 ],
 "primo": {
@@ -14947,6 +14987,60 @@
 "prob_gain": 55,
 "prob_loss": 0,
 "reliab": "🟢 Alta"
+}
+},
+"short:EFA": {
+"ticker": "EFA",
+"kind": "short",
+"name": "EFA",
+"obs": [
+{
+"date": "2026-12-15 22:04",
+"conv": 68,
+"price": 95.79,
+"mkt": -7.0427,
+"occ": 35,
+"prob_gain": 54,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
+}
+],
+"primo": {
+"date": "2026-12-15 22:04",
+"conv": 68,
+"price": 95.79,
+"mkt": -7.0427,
+"occ": 35,
+"prob_gain": 54,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
+}
+},
+"short:DEMAX": {
+"ticker": "DEMAX",
+"kind": "short",
+"name": "DEMAX",
+"obs": [
+{
+"date": "2026-12-15 22:04",
+"conv": 67,
+"price": 28.15,
+"mkt": -7.0427,
+"occ": 42,
+"prob_gain": 60,
+"prob_loss": 9,
+"reliab": "🔴 Bassa"
+}
+],
+"primo": {
+"date": "2026-12-15 22:04",
+"conv": 67,
+"price": 28.15,
+"mkt": -7.0427,
+"occ": 42,
+"prob_gain": 60,
+"prob_loss": 9,
+"reliab": "🔴 Bassa"
 }
 }
 }
