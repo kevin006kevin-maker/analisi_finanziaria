@@ -38632,5 +38632,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:EFA:2026-12-15",
+"ticker": "EFA",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-12-15 22:04",
+"data": "2026-12-15 22:04",
+"prezzo": 95.79,
+"conv": 68,
+"prob_gain": 54,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": -7.0427,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 102.0392,
+"media20": 99.793,
+"quattro_atr": 101.2346,
+"meta_caduta": 101.145,
+"bollinger": 103.597,
+"consigliata": 101.2346
+},
+"stop": 93.0677,
+"atr": 1.3611
 }
 ]
