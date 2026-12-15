@@ -26376,5 +26376,86 @@
 "date": "2026-12-15 20:06"
 }
 ]
+},
+{
+"ticker": "VOO",
+"kind": "short",
+"added": "2026-11-27",
+"removed": "2026-12-15",
+"reason": "sceso sotto lo stop (−2×ATR): valuta l'uscita",
+"auto": true,
+"first_price": 665.89,
+"last_price": 635.97,
+"first_target": 696.1812,
+"first_stop": 637.1723,
+"first_src": "scatto",
+"first_sicuro": true,
+"my_target_price": null,
+"snapshots": [
+{
+"name": "VOO",
+"price": 648.96,
+"rsi": 37.2908,
+"dd_high": -9.3179,
+"occasione": 40,
+"convenienza": 67,
+"prob_gain": 52,
+"prob_loss": 0,
+"exp_ret": 0.2,
+"gain": 6.0059,
+"reliab": "🟢 Alta",
+"target": 688.4711,
+"stop": 625.8134,
+"date": "2026-12-11 21:07"
+},
+{
+"name": "VOO",
+"price": 648.43,
+"rsi": 36.6225,
+"dd_high": -9.4624,
+"occasione": 41,
+"convenienza": 68,
+"prob_gain": 50,
+"prob_loss": 0,
+"exp_ret": 0.0,
+"gain": 6.1719,
+"reliab": "🟢 Alta",
+"target": 688.4504,
+"stop": 624.7734,
+"date": "2026-12-12 10:33"
+},
+{
+"name": "VOO",
+"price": 638.07,
+"rsi": 32.8998,
+"dd_high": -10.8594,
+"occasione": 19,
+"convenienza": 72,
+"prob_gain": 51,
+"prob_loss": 0,
+"exp_ret": 0.1,
+"gain": 7.3959,
+"reliab": "🟢 Alta",
+"target": 685.6421,
+"stop": 615.1616,
+"date": "2026-12-15 18:08"
+},
+{
+"name": "VOO",
+"price": 635.97,
+"rsi": 31.9321,
+"dd_high": -11.2538,
+"occasione": 21,
+"convenienza": 73,
+"prob_gain": 55,
+"prob_loss": 0,
+"exp_ret": 0.5,
+"gain": 7.8643,
+"reliab": "🟢 Alta",
+"target": 685.5856,
+"stop": 612.0566,
+"date": "2026-12-15 20:06"
+}
+]
 }
 ]
