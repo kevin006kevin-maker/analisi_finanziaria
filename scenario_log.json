@@ -25843,5 +25843,62 @@
 "mkt": null
 }
 }
+},
+{
+"ticker": "SAH",
+"kind": "short",
+"date": "2026-12-15",
+"promo_price": 61.69,
+"obs_price": 65.95,
+"obs_date": "2026-09-18",
+"pre_price": 63.66,
+"pre_date": "2026-09-21",
+"conf_price": null,
+"conf_date": null,
+"target": 60.3418,
+"stop": 50.3004,
+"reliab": "🟡 Media",
+"prob_gain": 57,
+"prob_loss": 7,
+"conv": 74,
+"passaggi": {
+"osservazione": {
+"data": "2026-09-18 00:26",
+"prezzo": 65.95,
+"conv": 81,
+"prob_gain": 56,
+"prob_loss": 7,
+"reliab": "🟡 Media",
+"mkt": -0.911
+},
+"anticipo": {
+"data": "2026-09-21",
+"prezzo": 63.66,
+"conv": 84,
+"prob_gain": 60,
+"prob_loss": 7,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-15 18:07",
+"prezzo": 61.69,
+"conv": 74,
+"prob_gain": 57,
+"prob_loss": 7,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
