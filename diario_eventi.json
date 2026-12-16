@@ -38991,5 +38991,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:VEA:2026-12-16",
+"ticker": "VEA",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-12-16 19:54",
+"data": "2026-12-16 19:54",
+"prezzo": 64.525,
+"conv": 60,
+"prob_gain": 52,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": -4.8811,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 68.2801,
+"media20": 66.4242,
+"quattro_atr": 68.3609,
+"meta_caduta": 68.1825,
+"bollinger": 69.2658,
+"consigliata": 68.2801
+},
+"stop": 62.6071,
+"atr": 0.959
 }
 ]
