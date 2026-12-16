@@ -38841,5 +38841,32 @@
 },
 "stop": 11.9331,
 "atr": 0.4485
+},
+{
+"episodio": "short:MUR:2026-12-12",
+"ticker": "MUR",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-12-16 09:08",
+"data": "2026-12-16 09:01",
+"prezzo": 27.17,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-12-16",
+"soglie": {
+"media50": 36.5702,
+"media20": 31.9925,
+"quattro_atr": 32.7754,
+"meta_caduta": 35.755,
+"bollinger": 35.9346,
+"consigliata": 32.7754
+},
+"stop": 24.3673,
+"atr": 1.4013
 }
 ]
