@@ -23292,7 +23292,15 @@
 "res": {
 "anticipo|7g": -1.28,
 "osservazione|7g": -1.81,
-"promozione|7g": 3.08
+"promozione|7g": 3.08,
+"anticipo|30g": 6.0,
+"osservazione|30g": 5.43,
+"promozione|30g": 10.68,
+"conferma|30g": 7.37,
+"anticipo|bersaglio": 6.0,
+"osservazione|bersaglio": 5.43,
+"promozione|bersaglio": 10.68,
+"conferma|bersaglio": 7.37
 }
 },
 {
@@ -25451,15 +25459,18 @@
 "obs_date": "2026-10-07",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 161.5,
+"conf_date": "2026-12-16",
 "target": null,
 "stop": null,
 "reliab": null,
 "prob_gain": null,
 "prob_loss": null,
 "conv": 59,
-"res": {},
+"res": {
+"osservazione|7g": -12.29,
+"promozione|7g": -9.13
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-09-15 19:40",
@@ -25489,8 +25500,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-16",
+"prezzo": 161.5,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -25510,15 +25521,18 @@
 "obs_date": "2026-11-04",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 12.744999885559082,
+"conf_date": "2026-12-16",
 "target": null,
 "stop": null,
 "reliab": null,
 "prob_gain": null,
 "prob_loss": null,
 "conv": 60,
-"res": {},
+"res": {
+"osservazione|7g": 4.94,
+"promozione|7g": 4.6
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-09-19 01:34",
@@ -25548,8 +25562,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-16",
+"prezzo": 12.744999885559082,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -25569,15 +25583,18 @@
 "obs_date": "2026-11-09",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 9.40999984741211,
+"conf_date": "2026-12-16",
 "target": null,
 "stop": null,
 "reliab": "🟡 Media",
 "prob_gain": 49,
 "prob_loss": 6,
 "conv": 70,
-"res": {},
+"res": {
+"osservazione|7g": -21.26,
+"promozione|7g": -10.04
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-10-26 16:09",
@@ -25607,8 +25624,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-16",
+"prezzo": 9.40999984741211,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
