@@ -38706,5 +38706,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:BAC:2026-12-16",
+"ticker": "BAC",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-12-16 09:01",
+"data": "2026-12-16 09:01",
+"prezzo": 44.26,
+"conv": 71,
+"prob_gain": 52,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": -7.6318,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 49.9086,
+"media20": 47.6455,
+"quattro_atr": 48.8279,
+"meta_caduta": 51.11,
+"bollinger": 50.7431,
+"consigliata": 48.8279
+},
+"stop": 41.9761,
+"atr": 1.142
 }
 ]
