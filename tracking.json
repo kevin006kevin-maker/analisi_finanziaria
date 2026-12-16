@@ -2058,8 +2058,7 @@
 "max_date": "2026-11-04 19:53",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-16",
-"incasso_notified": true
+"entry_check": "2026-12-16"
 },
 "SMST": {
 "kind": "short",
@@ -2604,8 +2603,7 @@
 "max_date": "2026-12-04 22:29",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-16",
-"incasso_notified": true
+"entry_check": "2026-12-16"
 },
 "LQDA": {
 "kind": "short",
@@ -2783,15 +2781,6 @@
 "auto": true,
 "notified": true,
 "entry_check": "2026-12-16",
-"incasso": {
-"gain": 3.8,
-"max": 45.72,
-"max_date": "2026-12-09 19:55",
-"giu_dal_max": -4.0,
-"motivo": "bersaglio 43.85 raggiunto (sei a +3.8%): valuta di incassare",
-"urgenza": "incassa",
-"tipo": "bersaglio"
-},
 "incasso_notified": true
 },
 "JNJ": {
@@ -3561,7 +3550,16 @@
 "auto": true,
 "notified": true,
 "entry_check": "2026-12-16",
-"incasso_notified": true
+"incasso_notified": true,
+"incasso": {
+"gain": 3.5,
+"max": 84.5,
+"max_date": "2026-11-12 12:00",
+"giu_dal_max": -9.5,
+"motivo": "scesa 9% dal massimo (84.50) restando in guadagno (+3.5%): il guadagno si sta sgonfiando",
+"urgenza": "incassa",
+"tipo": "sgonfia"
+}
 },
 "EEFT": {
 "kind": "short",
@@ -3830,8 +3828,7 @@
 "max_date": "2026-12-03 20:59",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-16",
-"incasso_notified": true
+"entry_check": "2026-12-16"
 },
 "JBHT": {
 "kind": "short",
