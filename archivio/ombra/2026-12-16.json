@@ -1,0 +1,72 @@
+[
+{
+"id": "2026-12-16:short:BAC:sistema_vero",
+"giorno": "2026-12-16",
+"metodo": "sistema_vero",
+"kind": "short",
+"ticker": "BAC",
+"nome": "Bank of America Corporation",
+"prezzo": 44.26,
+"profilo": "2026-12-16:short:BAC:ingresso_osservazione",
+"origine_viva": "comprata:ingresso_osservazione",
+"retroattiva": false,
+"atr_pct": 2.5801,
+"ora": "2026-12-16 08:11"
+},
+{
+"id": "2026-12-16:short:CNK:vicino_massimi",
+"giorno": "2026-12-16",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "CNK",
+"nome": "CNK",
+"prezzo": 40.650001525878906,
+"profilo": "2026-12-16:short:CNK:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 3.1743,
+"ora": "2026-12-16 08:11"
+},
+{
+"id": "2026-12-16:short:PFE:vicino_massimi",
+"giorno": "2026-12-16",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "PFE",
+"nome": "PFE",
+"prezzo": 27.959999084472656,
+"profilo": "2026-12-16:short:PFE:rischio_rendimento",
+"origine_viva": "scartata:rischio_rendimento",
+"retroattiva": false,
+"atr_pct": 2.2429,
+"ora": "2026-12-16 08:11"
+},
+{
+"id": "2026-12-16:long:ACI:lezioni_lungo",
+"giorno": "2026-12-16",
+"metodo": "lezioni_lungo",
+"kind": "long",
+"ticker": "ACI",
+"nome": "Albertsons Companies, Inc.",
+"prezzo": 11.920000076293945,
+"profilo": "2026-12-16:long:ACI:crollato_nell_anno",
+"origine_viva": "scartata:crollato_nell_anno",
+"retroattiva": false,
+"atr_pct": 3.8918,
+"ora": "2026-12-16 08:11"
+},
+{
+"id": "2026-12-16:long:GRAL:lezioni_lungo",
+"giorno": "2026-12-16",
+"metodo": "lezioni_lungo",
+"kind": "long",
+"ticker": "GRAL",
+"nome": "Grail Inc",
+"prezzo": 97.95999908447266,
+"profilo": "2026-12-16:long:GRAL:convenienza_sotto_cancello",
+"origine_viva": "scartata:convenienza_sotto_cancello",
+"retroattiva": false,
+"atr_pct": 8.2076,
+"ora": "2026-12-16 08:11"
+}
+]
