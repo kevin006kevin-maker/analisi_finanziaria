@@ -34297,7 +34297,41 @@
 "stop": 272.811,
 "atr": 35.8595,
 "res": {
-"7g": -2.79
+"7g": -2.79,
+"30g": -6.73,
+"soglia": -6.73
+},
+"res_soglia": {
+"media50": {
+"ret": -6.73,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -6.73,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -6.73,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -6.73,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -6.73,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -6.73,
+"toccato": false,
+"giorni": null
+}
 }
 },
 {
@@ -34327,7 +34361,8 @@
 "stop": 33.7771,
 "atr": 1.8615,
 "res": {
-"7g": -13.81
+"7g": -13.81,
+"30g": -12.2
 }
 },
 {
@@ -34659,7 +34694,41 @@
 "stop": 39.8796,
 "atr": 2.4602,
 "res": {
-"7g": 3.08
+"7g": 3.08,
+"30g": 10.68,
+"soglia": 10.68
+},
+"res_soglia": {
+"media50": {
+"ret": 10.68,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 10.68,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 10.68,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 10.68,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 10.68,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 10.68,
+"toccato": false,
+"giorni": null
+}
 }
 },
 {
@@ -38497,7 +38566,9 @@
 },
 "stop": 440.2401,
 "atr": 34.0549,
-"res": {},
+"res": {
+"7g": -12.29
+},
 "soglie_contaminate": {
 "media50": 621.7938,
 "media20": 570.8455,
@@ -38591,7 +38662,8 @@
 "consigliata": 510.1827
 },
 "stop": 462.913,
-"atr": 7.8783
+"atr": 7.8783,
+"res": {}
 },
 {
 "episodio": "short:SPY:2026-11-23",
@@ -38658,7 +38730,8 @@
 "consigliata": 101.2346
 },
 "stop": 93.0677,
-"atr": 1.3611
+"atr": 1.3611,
+"res": {}
 },
 {
 "episodio": "short:DEMAX:2026-12-15",
@@ -38685,7 +38758,8 @@
 "consigliata": 39.1673
 },
 "stop": 22.6414,
-"atr": 2.7543
+"atr": 2.7543,
+"res": {}
 },
 {
 "episodio": "short:VTI:2026-11-23",
@@ -38732,7 +38806,8 @@
 "consigliata": 48.8279
 },
 "stop": 41.9761,
-"atr": 1.142
+"atr": 1.142,
+"res": {}
 },
 {
 "episodio": "short:NVDA:2026-12-16",
@@ -38770,7 +38845,8 @@
 },
 "soglie_ricalcolate_il": "2026-12-16 09:09",
 "taglio_corretto": true,
-"soglie_ritardo_giorni": 2
+"soglie_ritardo_giorni": 2,
+"res": {}
 },
 {
 "episodio": "short:EFA:2026-12-15",
@@ -38808,7 +38884,8 @@
 },
 "soglie_ricalcolate_il": "2026-12-16 09:09",
 "taglio_corretto": true,
-"soglie_ritardo_giorni": 1
+"soglie_ritardo_giorni": 1,
+"res": {}
 },
 {
 "episodio": "short:DEMAX:2026-12-15",
@@ -38835,7 +38912,8 @@
 "consigliata": 39.1673
 },
 "stop": 22.6414,
-"atr": 2.7543
+"atr": 2.7543,
+"res": {}
 },
 {
 "episodio": "short:HBAN:2026-12-11",
@@ -38862,7 +38940,8 @@
 "consigliata": 14.6239
 },
 "stop": 11.9331,
-"atr": 0.4485
+"atr": 0.4485,
+"res": {}
 },
 {
 "episodio": "short:MUR:2026-12-12",
@@ -38889,7 +38968,8 @@
 "consigliata": 32.7754
 },
 "stop": 24.3673,
-"atr": 1.4013
+"atr": 1.4013,
+"res": {}
 },
 {
 "episodio": "short:MTDR:2026-12-12",
@@ -38916,7 +38996,8 @@
 "consigliata": 50.5311
 },
 "stop": 38.6045,
-"atr": 1.9878
+"atr": 1.9878,
+"res": {}
 },
 {
 "episodio": "short:NOG:2026-12-12",
@@ -38943,7 +39024,8 @@
 "consigliata": 23.6544
 },
 "stop": 17.9028,
-"atr": 0.9586
+"atr": 0.9586,
+"res": {}
 },
 {
 "episodio": "short:VALE:2026-12-13",
@@ -38970,7 +39052,8 @@
 "consigliata": 11.0022
 },
 "stop": 8.8539,
-"atr": 0.3581
+"atr": 0.3581,
+"res": {}
 },
 {
 "episodio": "short:HP:2026-12-14",
@@ -39017,6 +39100,7 @@
 "consigliata": 68.2801
 },
 "stop": 62.6071,
-"atr": 0.959
+"atr": 0.959,
+"res": {}
 }
 ]
