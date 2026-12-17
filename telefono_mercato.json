@@ -1,10 +1,10 @@
 {
-"aggiornato": "2026-12-17 10:20",
+"aggiornato": "2026-12-17 12:20",
 "short": [
 {
 "t": "NVDA",
 "nome": "NVDA",
-"conv": 75.0,
+"conv": 74.0,
 "prezzo": 123.28,
 "dal_max": -48.5,
 "perf": -20.7,
@@ -58,20 +58,6 @@
 "stato": "in osservazione"
 },
 {
-"t": "DIA",
-"nome": "DIA",
-"conv": 63.0,
-"prezzo": 479.43,
-"dal_max": -11.7,
-"perf": -5.5,
-"salita": 56.0,
-"perdita": 0.0,
-"affid": "🟢 Alta",
-"settore": "",
-"perche": "ipervenduto (RSI 32) · sceso 12% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.0 · ⚠️ trend di fondo debole (più rischioso)",
-"stato": "in osservazione"
-},
-{
 "t": "VEA",
 "nome": "VEA",
 "conv": 62.0,
@@ -84,6 +70,20 @@
 "settore": "",
 "perche": "ipervenduto (RSI 35) · sceso 13% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 1.4× la media (ripartenza con scambi sopra la norma) · rapporto rischio/r…",
 "stato": "seguita"
+},
+{
+"t": "DIA",
+"nome": "DIA",
+"conv": 62.0,
+"prezzo": 479.43,
+"dal_max": -11.7,
+"perf": -5.5,
+"salita": 56.0,
+"perdita": 0.0,
+"affid": "🟢 Alta",
+"settore": "",
+"perche": "ipervenduto (RSI 32) · sceso 12% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.0 · ⚠️ trend di fondo debole (più rischioso)",
+"stato": "in osservazione"
 },
 {
 "t": "EEM",
@@ -102,7 +102,7 @@
 {
 "t": "IWM",
 "nome": "IWM",
-"conv": 57.0,
+"conv": 56.0,
 "prezzo": 258.54,
 "dal_max": -15.3,
 "perf": -3.9,
@@ -111,20 +111,6 @@
 "affid": "🟢 Alta",
 "settore": "",
 "perche": "ipervenduto (RSI 36) · sceso 15% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.5 · ⚠️ trend di fondo debole (più rischioso)",
-"stato": "in osservazione"
-},
-{
-"t": "VOO",
-"nome": "VOO",
-"conv": 55.0,
-"prezzo": 639.83,
-"dal_max": -10.7,
-"perf": -5.0,
-"salita": 50.0,
-"perdita": 0.0,
-"affid": "🟢 Alta",
-"settore": "",
-"perche": "ipervenduto (RSI 36) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 1.8× la media (ripartenza con scambi sopra la norma) · rapporto rischio/r…",
 "stato": "in osservazione"
 },
 {
@@ -142,6 +128,20 @@
 "stato": "seguita"
 },
 {
+"t": "SPY",
+"nome": "SPY",
+"conv": 54.0,
+"prezzo": 696.15,
+"dal_max": -10.6,
+"perf": -5.0,
+"salita": 49.0,
+"perdita": 0.0,
+"affid": "🟢 Alta",
+"settore": "",
+"perche": "ipervenduto (RSI 36) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.9 · ⚠️ trend di fondo debole (più rischioso)",
+"stato": "in osservazione"
+},
+{
 "t": "VTI",
 "nome": "VTI",
 "conv": 54.0,
@@ -156,17 +156,17 @@
 "stato": "in osservazione"
 },
 {
-"t": "SPY",
-"nome": "SPY",
+"t": "VOO",
+"nome": "VOO",
 "conv": 54.0,
-"prezzo": 696.15,
-"dal_max": -10.6,
+"prezzo": 639.83,
+"dal_max": -10.7,
 "perf": -5.0,
-"salita": 49.0,
+"salita": 50.0,
 "perdita": 0.0,
 "affid": "🟢 Alta",
 "settore": "",
-"perche": "ipervenduto (RSI 36) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.9 · ⚠️ trend di fondo debole (più rischioso)",
+"perche": "ipervenduto (RSI 36) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 1.8× la media (ripartenza con scambi sopra la norma) · rapporto rischio/r…",
 "stato": "in osservazione"
 },
 {
@@ -186,7 +186,7 @@
 {
 "t": "INTC",
 "nome": "INTC",
-"conv": 48.0,
+"conv": 47.0,
 "prezzo": 53.65,
 "dal_max": -61.9,
 "perf": -2.8,
@@ -200,15 +200,15 @@
 {
 "t": "ENI.MI",
 "nome": "ENI.MI",
-"conv": 46.0,
-"prezzo": 22.895,
-"dal_max": -17.2,
-"perf": -7.3,
+"conv": 45.0,
+"prezzo": 22.975,
+"dal_max": -16.9,
+"perf": -7.0,
 "salita": 54.0,
 "perdita": 2.0,
 "affid": "🟢 Alta",
 "settore": "",
-"perche": "ipervenduto (RSI 34) · sceso 17% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.2 · ⚠️ trend di fondo debole (più rischioso)",
+"perche": "ipervenduto (RSI 35) · sceso 17% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.1 · ⚠️ trend di fondo debole (più rischioso)",
 "stato": "seguita"
 },
 {
@@ -354,9 +354,23 @@
 "stato": "in osservazione"
 },
 {
+"t": "NEM",
+"nome": "NEWMONT CORPORATION",
+"conv": 50.0,
+"prezzo": 102.86,
+"dal_max": -23.9,
+"perf": 3.4,
+"salita": 70.0,
+"perdita": 21.0,
+"affid": "🟡 Media",
+"settore": "nan",
+"perche": "qualità del business 87/100 · ✅ conti che tengono · in saldo: 24% sotto il massimo dell'anno · ultimo anno +3%",
+"stato": "seguita"
+},
+{
 "t": "SMCI",
 "nome": "Super Micro Computer Inc",
-"conv": 51.0,
+"conv": 50.0,
 "prezzo": 23.04,
 "dal_max": -54.1,
 "perf": -22.8,
@@ -382,20 +396,6 @@
 "stato": "in osservazione"
 },
 {
-"t": "NEM",
-"nome": "NEWMONT CORPORATION",
-"conv": 49.0,
-"prezzo": 102.86,
-"dal_max": -23.9,
-"perf": 3.4,
-"salita": 70.0,
-"perdita": 21.0,
-"affid": "🟡 Media",
-"settore": "nan",
-"perche": "qualità del business 87/100 · ✅ conti che tengono · in saldo: 24% sotto il massimo dell'anno · ultimo anno +3%",
-"stato": "seguita"
-},
-{
 "t": "GFI",
 "nome": "Gold Fields Ltd",
 "conv": 49.0,
@@ -410,6 +410,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "T",
+"nome": "AT&T INC.",
+"conv": 48.0,
+"prezzo": 22.43,
+"dal_max": -22.9,
+"perf": -7.9,
+"salita": 70.0,
+"perdita": 15.0,
+"affid": "🟢 Alta",
+"settore": "nan",
+"perche": "qualità del business 63/100 · ⚠️ trend incerto · in saldo: 23% sotto il massimo dell'anno · ultimo anno -8%",
+"stato": "seguita"
+},
+{
 "t": "GAP",
 "nome": "GAP INC",
 "conv": 47.0,
@@ -422,20 +436,6 @@
 "settore": "nan",
 "perche": "qualità del business 65/100 · ⚠️ trend incerto · in saldo: 32% sotto il massimo dell'anno · ultimo anno -27%",
 "stato": "in osservazione"
-},
-{
-"t": "T",
-"nome": "AT&T INC.",
-"conv": 47.0,
-"prezzo": 22.43,
-"dal_max": -22.9,
-"perf": -7.9,
-"salita": 70.0,
-"perdita": 15.0,
-"affid": "🟢 Alta",
-"settore": "nan",
-"perche": "qualità del business 63/100 · ⚠️ trend incerto · in saldo: 23% sotto il massimo dell'anno · ultimo anno -8%",
-"stato": "seguita"
 },
 {
 "t": "ECG",
@@ -580,26 +580,26 @@
 {
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
-"conv": 27.0,
-"prezzo": 42.15,
-"dal_max": -39.2,
-"perf": 93.3,
-"salita": 54.0,
-"perdita": 35.0,
+"conv": 26.0,
+"prezzo": 42.715,
+"dal_max": -38.4,
+"perf": 95.9,
+"salita": 50.0,
+"perdita": 36.0,
 "affid": "🔴 Bassa",
 "settore": "Technology",
-"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 39% sotto il massimo dell'anno · ultimo anno +93%",
+"perche": "qualità nella media 53/100 · ✅ conti che tengono · in saldo: 38% sotto il massimo dell'anno · ultimo anno +96%",
 "stato": "in osservazione"
 },
 {
 "t": "LDO.MI",
 "nome": "LEONARDO",
-"conv": 23.0,
-"prezzo": 56.19,
-"dal_max": -12.6,
-"perf": 21.1,
-"salita": 61.0,
-"perdita": 24.0,
+"conv": 24.0,
+"prezzo": 55.93,
+"dal_max": -13.0,
+"perf": 20.5,
+"salita": 60.0,
+"perdita": 23.0,
 "affid": "🟡 Media",
 "settore": "Industrials",
 "perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 13% sotto il massimo dell'anno · ultimo anno +21%",
