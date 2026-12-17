@@ -26221,5 +26221,62 @@
 "mkt": null
 }
 }
+},
+{
+"ticker": "NVDA",
+"kind": "short",
+"date": "2026-12-17",
+"promo_price": 132.675,
+"obs_price": 184.65,
+"obs_date": "2026-11-05",
+"pre_price": 184.65,
+"pre_date": "2026-11-06",
+"conf_price": null,
+"conf_date": null,
+"target": 175.8217,
+"stop": 114.2042,
+"reliab": "🟡 Media",
+"prob_gain": 50,
+"prob_loss": 10,
+"conv": 77,
+"passaggi": {
+"osservazione": {
+"data": "2026-11-05 16:48",
+"prezzo": 184.65,
+"conv": 68,
+"prob_gain": 52,
+"prob_loss": 1,
+"reliab": "🟡 Media",
+"mkt": -4.1052
+},
+"anticipo": {
+"data": "2026-11-06",
+"prezzo": 184.65,
+"conv": 68,
+"prob_gain": 52,
+"prob_loss": 1,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-17 15:39",
+"prezzo": 132.675,
+"conv": 77,
+"prob_gain": 50,
+"prob_loss": 10,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
