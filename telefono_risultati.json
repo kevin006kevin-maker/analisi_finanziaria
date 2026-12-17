@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-17 12:20",
+"aggiornato": "2026-12-17 15:46",
 "metodi": {
 "short": {
 "vendite": [
@@ -13,7 +13,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 97,
+"scelte": 98,
 "vendite": {
 "soglia": {
 "n": 71,
@@ -22,10 +22,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 82,
+"n": 84,
 "med": 0.1,
 "hit": 52.0,
-"eccesso": 0.81
+"eccesso": 0.71
 },
 "30g": {
 "n": 71,
@@ -65,23 +65,23 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 140,
+"scelte": 143,
 "vendite": {
 "soglia": {
-"n": 80,
-"med": -5.74,
-"hit": 28.0,
+"n": 82,
+"med": -6.45,
+"hit": 27.0,
 "eccesso": null
 },
 "7g": {
-"n": 133,
-"med": -1.54,
+"n": 134,
+"med": -1.56,
 "hit": 37.0,
 "eccesso": -0.14
 },
 "30g": {
-"n": 80,
-"med": -5.74,
+"n": 82,
+"med": -6.45,
 "hit": 26.0,
 "eccesso": -2.54
 }
@@ -94,22 +94,22 @@
 "scelte": 100,
 "vendite": {
 "soglia": {
-"n": 53,
-"med": -2.17,
-"hit": 34.0,
+"n": 54,
+"med": -2.3,
+"hit": 33.0,
 "eccesso": null
 },
 "7g": {
-"n": 94,
+"n": 95,
 "med": -0.22,
 "hit": 47.0,
 "eccesso": 0.42
 },
 "30g": {
-"n": 53,
-"med": -2.43,
+"n": 54,
+"med": -2.46,
 "hit": 30.0,
-"eccesso": 2.14
+"eccesso": 2.06
 }
 }
 },
@@ -143,7 +143,7 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 6,
+"scelte": 8,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -155,7 +155,7 @@
 "n": 3,
 "med": -2.3,
 "hit": 0.0,
-"eccesso": 2.21
+"eccesso": 2.28
 },
 "30g": {
 "n": 0,
@@ -204,10 +204,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 36,
-"med": -3.48,
+"n": 39,
+"med": -3.38,
 "hit": 36.0,
-"eccesso": 0.1
+"eccesso": 0.19
 },
 "30g": {
 "n": 0,
@@ -223,7 +223,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 279,
+"scelte": 280,
 "vendite": {
 "soglia": {
 "n": 253,
@@ -232,7 +232,7 @@
 "eccesso": null
 },
 "7g": {
-"n": 264,
+"n": 266,
 "med": -0.47,
 "hit": 46.0,
 "eccesso": 0.43
@@ -261,7 +261,7 @@
 "n": 63,
 "med": -1.01,
 "hit": 40.0,
-"eccesso": 0.74
+"eccesso": 0.53
 },
 "30g": {
 "n": 60,
@@ -275,25 +275,25 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 308,
+"scelte": 311,
 "vendite": {
 "soglia": {
-"n": 243,
+"n": 245,
 "med": -2.2,
 "hit": 36.0,
 "eccesso": null
 },
 "7g": {
-"n": 298,
-"med": -0.85,
+"n": 299,
+"med": -0.88,
 "hit": 43.0,
-"eccesso": -0.08
+"eccesso": -0.09
 },
 "30g": {
-"n": 243,
-"med": -2.2,
+"n": 245,
+"med": -2.22,
 "hit": 35.0,
-"eccesso": 0.81
+"eccesso": 0.77
 }
 }
 },
@@ -304,22 +304,22 @@
 "scelte": 219,
 "vendite": {
 "soglia": {
-"n": 167,
-"med": -2.17,
+"n": 168,
+"med": -2.19,
 "hit": 32.0,
 "eccesso": null
 },
 "7g": {
-"n": 210,
+"n": 211,
 "med": -0.22,
 "hit": 47.0,
-"eccesso": 0.18
+"eccesso": 0.19
 },
 "30g": {
-"n": 167,
+"n": 168,
 "med": -2.2,
 "hit": 30.0,
-"eccesso": 1.59
+"eccesso": 1.5
 }
 }
 },
@@ -353,11 +353,11 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 243,
+"scelte": 245,
 "vendite": {
 "soglia": {
-"n": 192,
-"med": -1.08,
+"n": 193,
+"med": -1.09,
 "hit": 43.0,
 "eccesso": null
 },
@@ -368,10 +368,10 @@
 "eccesso": 0.35
 },
 "30g": {
-"n": 192,
-"med": -1.18,
+"n": 193,
+"med": -1.27,
 "hit": 42.0,
-"eccesso": 2.06
+"eccesso": 1.98
 }
 }
 },
@@ -408,22 +408,22 @@
 "scelte": 608,
 "vendite": {
 "soglia": {
-"n": 487,
-"med": -1.91,
-"hit": 44.0,
+"n": 490,
+"med": -1.94,
+"hit": 43.0,
 "eccesso": null
 },
 "7g": {
-"n": 581,
-"med": -0.57,
+"n": 586,
+"med": -0.61,
 "hit": 47.0,
-"eccesso": 0.15
+"eccesso": 0.17
 },
 "30g": {
-"n": 487,
-"med": -1.94,
+"n": 490,
+"med": -1.97,
 "hit": 43.0,
-"eccesso": 1.83
+"eccesso": 1.56
 }
 }
 }
@@ -436,11 +436,11 @@
 },
 "vicino_massimi": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 8 giornate su 25: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 7 giornate su 25: queste regole non scelgono meglio."
 },
 "bassa_volatilita": {
 "stato": "incerto",
-"testo": "➖ Nella prova vera batte il sistema vero in 6 giornate su 15: nessuno dei due prevale, serve più tempo."
+"testo": "➖ Nella prova vera batte il sistema vero in 7 giornate su 16: nessuno dei due prevale, serve più tempo."
 },
 "qualita_forza": {
 "stato": "no",
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-17 11:19",
+"aggiornato": "2026-12-17 14:45",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -516,7 +516,7 @@
 "n": 8,
 "med": -13.31,
 "hit": 12.0,
-"eccesso": -6.04
+"eccesso": -6.53
 },
 "365g": {
 "n": 0,
@@ -856,7 +856,7 @@
 "n": 268,
 "med": -3.65,
 "hit": 36.0,
-"eccesso": -0.53
+"eccesso": -0.48
 },
 "365g": {
 "n": 0,
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-17 11:19",
+"aggiornato": "2026-12-17 14:45",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -948,11 +948,11 @@
 {
 "chiave": "s1_osservazione",
 "nome": "Appena entra in osservazione",
-"quante": 260,
+"quante": 261,
 "celle": {
 "soglia": {
-"n": 239,
-"med": -2.5,
+"n": 240,
+"med": -2.56,
 "hit": 39.0,
 "netto": -3.22
 },
@@ -963,8 +963,8 @@
 "netto": -2.23
 },
 "30g": {
-"n": 239,
-"med": -2.5,
+"n": 240,
+"med": -2.56,
 "hit": 39.0,
 "netto": -3.07
 }
@@ -976,10 +976,10 @@
 "quante": 189,
 "celle": {
 "soglia": {
-"n": 179,
-"med": -3.03,
+"n": 181,
+"med": -3.13,
 "hit": 40.0,
-"netto": -3.25
+"netto": -3.26
 },
 "7g": {
 "n": 184,
@@ -988,10 +988,10 @@
 "netto": -2.49
 },
 "30g": {
-"n": 179,
-"med": -3.03,
-"hit": 40.0,
-"netto": -3.11
+"n": 181,
+"med": -3.13,
+"hit": 39.0,
+"netto": -3.12
 }
 }
 },
@@ -1001,7 +1001,7 @@
 "quante": 255,
 "celle": {
 "soglia": {
-"n": 238,
+"n": 240,
 "med": -1.68,
 "hit": 43.0,
 "netto": -3.38
@@ -1013,17 +1013,17 @@
 "netto": -2.67
 },
 "30g": {
-"n": 238,
+"n": 240,
 "med": -1.97,
 "hit": 42.0,
-"netto": -3.22
+"netto": -3.23
 }
 }
 },
 {
 "chiave": "s4_monitoraggio",
 "nome": "Appena entra in monitoraggio",
-"quante": 179,
+"quante": 180,
 "celle": {
 "soglia": {
 "n": 165,
@@ -1051,22 +1051,22 @@
 "quante": 178,
 "celle": {
 "soglia": {
-"n": 151,
-"med": -0.94,
+"n": 152,
+"med": -0.82,
 "hit": 48.0,
-"netto": -3.08
+"netto": -3.07
 },
 "7g": {
-"n": 177,
-"med": -1.04,
+"n": 178,
+"med": -1.02,
 "hit": 43.0,
 "netto": -2.25
 },
 "30g": {
-"n": 151,
-"med": -1.39,
+"n": 152,
+"med": -1.5,
 "hit": 44.0,
-"netto": -3.02
+"netto": -3.03
 }
 }
 }
@@ -1074,13 +1074,13 @@
 "imbuto": [
 {
 "nome": "Appena entra in osservazione",
-"quante": 263,
+"quante": 264,
 "passa": null
 },
 {
 "nome": "Appena entra in «In anticipo»",
 "quante": 194,
-"passa": 74.0
+"passa": 73.0
 },
 {
 "nome": "Alla fine dei giorni di osservazione",
@@ -1089,13 +1089,13 @@
 },
 {
 "nome": "Appena entra in monitoraggio",
-"quante": 179,
+"quante": 180,
 "passa": 68.0
 },
 {
 "nome": "Dopo la verifica nel monitoraggio",
 "quante": 178,
-"passa": 68.0
+"passa": 67.0
 }
 ]
 },
@@ -1143,10 +1143,10 @@
 "quante": 82,
 "celle": {
 "30g": {
-"n": 75,
-"med": -1.98,
-"hit": 43.0,
-"netto": -2.74
+"n": 76,
+"med": -2.33,
+"hit": 42.0,
+"netto": -2.79
 }
 }
 },
@@ -1389,32 +1389,64 @@
 "archivio/scatti": 26800,
 "archivio/mondo": 121,
 "archivio/settori": 1331,
-"archivio/profili": 28370,
-"archivio/notizie": 4620,
-"archivio/esiti": 61499,
+"archivio/profili": 28426,
+"archivio/notizie": 4628,
+"archivio/esiti": 61872,
 "archivio/osservazioni": 26344,
 "archivio/regole": 88,
-"archivio/ombra": 7010,
+"archivio/ombra": 7016,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1802,
-"episodi": 463,
+"righe": 1806,
+"episodi": 465,
 "per_evento": {
-"ingresso_osservazione": 345,
+"ingresso_osservazione": 346,
 "ingresso_anticipo": 255,
 "fine_osservazione": 338,
-"salita_2pct": 266,
-"promozione": 190,
+"salita_2pct": 267,
+"promozione": 191,
 "fine_verifica": 189,
-"uscita": 219
+"uscita": 220
 },
 "dal": "2026-08-21",
 "al": "2026-12-17"
 },
 "ultimi": [
+{
+"t": "BAC",
+"tipo": "short",
+"evento": "salita_2pct",
+"data": "2026-12-17 15:36",
+"prezzo": 45.27,
+"conv": 62.0
+},
+{
+"t": "MHO",
+"tipo": "short",
+"evento": "uscita",
+"data": "2026-12-17 15:40",
+"prezzo": 111.37,
+"conv": 82.0
+},
+{
+"t": "NVDA",
+"tipo": "short",
+"evento": "promozione",
+"data": "2026-12-17 15:39",
+"prezzo": 132.675,
+"conv": 77.0
+},
+{
+"t": "MRP",
+"tipo": "short",
+"evento": "ingresso_osservazione",
+"data": "2026-12-17 15:36",
+"prezzo": 22.16,
+"conv": 72.0
+},
 {
 "t": "HP",
 "tipo": "short",
@@ -1702,38 +1734,6 @@
 "data": "2026-12-11 21:04",
 "prezzo": 12.81,
 "conv": 84.0
-},
-{
-"t": "DDS",
-"tipo": "short",
-"evento": "fine_osservazione",
-"data": "2026-12-11 19:02",
-"prezzo": 472.625,
-"conv": null
-},
-{
-"t": "CW",
-"tipo": "short",
-"evento": "fine_verifica",
-"data": "2026-12-10 09:17",
-"prezzo": 480.88,
-"conv": 73.0
-},
-{
-"t": "FICO",
-"tipo": "short",
-"evento": "uscita",
-"data": "2026-12-10 09:17",
-"prezzo": 643.17,
-"conv": 71.0
-},
-{
-"t": "DDS",
-"tipo": "short",
-"evento": "salita_2pct",
-"data": "2026-12-09 21:52",
-"prezzo": 520.83,
-"conv": null
 }
 ]
 }
