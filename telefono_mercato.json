@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-17 08:25",
+"aggiornato": "2026-12-17 10:20",
 "short": [
 {
 "t": "NVDA",
@@ -88,7 +88,7 @@
 {
 "t": "EEM",
 "nome": "EEM",
-"conv": 61.0,
+"conv": 60.0,
 "prezzo": 55.85,
 "dal_max": -21.6,
 "perf": -4.2,
@@ -114,6 +114,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "VOO",
+"nome": "VOO",
+"conv": 55.0,
+"prezzo": 639.83,
+"dal_max": -10.7,
+"perf": -5.0,
+"salita": 50.0,
+"perdita": 0.0,
+"affid": "🟢 Alta",
+"settore": "",
+"perche": "ipervenduto (RSI 36) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 1.8× la media (ripartenza con scambi sopra la norma) · rapporto rischio/r…",
+"stato": "in osservazione"
+},
+{
 "t": "XLE",
 "nome": "XLE",
 "conv": 55.0,
@@ -126,20 +140,6 @@
 "settore": "",
 "perche": "molto ipervenduto (RSI 29): dopo cali forti spesso arriva un rimbalzo · sceso 18% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.…",
 "stato": "seguita"
-},
-{
-"t": "SPY",
-"nome": "SPY",
-"conv": 54.0,
-"prezzo": 696.15,
-"dal_max": -10.6,
-"perf": -5.0,
-"salita": 49.0,
-"perdita": 0.0,
-"affid": "🟢 Alta",
-"settore": "",
-"perche": "ipervenduto (RSI 36) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.9 · ⚠️ trend di fondo debole (più rischioso)",
-"stato": "in osservazione"
 },
 {
 "t": "VTI",
@@ -156,32 +156,18 @@
 "stato": "in osservazione"
 },
 {
-"t": "VOO",
-"nome": "VOO",
+"t": "SPY",
+"nome": "SPY",
 "conv": 54.0,
-"prezzo": 639.83,
-"dal_max": -10.7,
+"prezzo": 696.15,
+"dal_max": -10.6,
 "perf": -5.0,
-"salita": 50.0,
+"salita": 49.0,
 "perdita": 0.0,
 "affid": "🟢 Alta",
 "settore": "",
-"perche": "ipervenduto (RSI 36) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 1.8× la media (ripartenza con scambi sopra la norma) · rapporto rischio/r…",
+"perche": "ipervenduto (RSI 36) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.9 · ⚠️ trend di fondo debole (più rischioso)",
 "stato": "in osservazione"
-},
-{
-"t": "ENI.MI",
-"nome": "ENI.MI",
-"conv": 49.0,
-"prezzo": 22.66,
-"dal_max": -18.0,
-"perf": -11.5,
-"salita": 52.0,
-"perdita": 2.0,
-"affid": "🟢 Alta",
-"settore": "",
-"perche": "molto ipervenduto (RSI 28): dopo cali forti spesso arriva un rimbalzo · sceso 18% dai massimi dell'anno · prezzo a un estremo (sotto la banda di Bollinger) · ⏳ ancora in calo: nessuna conferma di rimbalzo · rapporto ris…",
-"stato": "seguita"
 },
 {
 "t": "XLF",
@@ -200,7 +186,7 @@
 {
 "t": "INTC",
 "nome": "INTC",
-"conv": 47.0,
+"conv": 48.0,
 "prezzo": 53.65,
 "dal_max": -61.9,
 "perf": -2.8,
@@ -212,9 +198,23 @@
 "stato": "in osservazione"
 },
 {
+"t": "ENI.MI",
+"nome": "ENI.MI",
+"conv": 46.0,
+"prezzo": 22.895,
+"dal_max": -17.2,
+"perf": -7.3,
+"salita": 54.0,
+"perdita": 2.0,
+"affid": "🟢 Alta",
+"settore": "",
+"perche": "ipervenduto (RSI 34) · sceso 17% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.2 · ⚠️ trend di fondo debole (più rischioso)",
+"stato": "seguita"
+},
+{
 "t": "SNDK",
 "nome": "SNDK",
-"conv": 43.0,
+"conv": 44.0,
 "prezzo": 92.01,
 "dal_max": -68.5,
 "perf": -7.7,
@@ -244,7 +244,7 @@
 {
 "t": "BMY",
 "nome": "Bristol-Myers Squibb Company",
-"conv": 72.0,
+"conv": 73.0,
 "prezzo": 53.46,
 "dal_max": -21.5,
 "perf": -0.2,
@@ -272,7 +272,7 @@
 {
 "t": "PBR-A",
 "nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
-"conv": 62.0,
+"conv": 63.0,
 "prezzo": 13.53,
 "dal_max": -42.5,
 "perf": 20.3,
@@ -286,7 +286,7 @@
 {
 "t": "OXY",
 "nome": "Occidental Petroleum Corp",
-"conv": 59.0,
+"conv": 60.0,
 "prezzo": 48.34,
 "dal_max": -27.0,
 "perf": 19.0,
@@ -314,7 +314,7 @@
 {
 "t": "PBR",
 "nome": "Petroleo Brasileiro SA Petrobras",
-"conv": 54.0,
+"conv": 55.0,
 "prezzo": 15.14,
 "dal_max": -42.1,
 "perf": 28.6,
@@ -323,6 +323,20 @@
 "affid": "🟡 Media",
 "settore": "Energy",
 "perche": "qualità del business 73/100 · ✅ conti che tengono · ROIC 17% · in saldo: 42% sotto il massimo dell'anno · ricavi 3 anni -8%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "CVE",
+"nome": "Cenovus Energy Incorporation",
+"conv": 52.0,
+"prezzo": 24.73,
+"dal_max": -27.1,
+"perf": 45.6,
+"salita": 70.0,
+"perdita": 18.0,
+"affid": "🟡 Media",
+"settore": "Energy",
+"perche": "qualità del business 76/100 · ✅ conti che tengono · ROIC 19% · in saldo: 27% sotto il massimo dell'anno · ricavi 3 anni -9%/anno",
 "stato": "in osservazione"
 },
 {
@@ -340,23 +354,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "CVE",
-"nome": "Cenovus Energy Incorporation",
-"conv": 51.0,
-"prezzo": 24.73,
-"dal_max": -27.1,
-"perf": 45.6,
-"salita": 70.0,
-"perdita": 18.0,
-"affid": "🟡 Media",
-"settore": "Energy",
-"perche": "qualità del business 76/100 · ✅ conti che tengono · ROIC 19% · in saldo: 27% sotto il massimo dell'anno · ricavi 3 anni -9%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "SMCI",
 "nome": "Super Micro Computer Inc",
-"conv": 50.0,
+"conv": 51.0,
 "prezzo": 23.04,
 "dal_max": -54.1,
 "perf": -22.8,
@@ -365,6 +365,20 @@
 "affid": "🔴 Bassa",
 "settore": "Technology",
 "perche": "qualità del business 80/100 · ✅ conti che tengono · ROIC 19% · in saldo: 54% sotto il massimo dell'anno · ricavi 3 anni +76%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "AA",
+"nome": "Alcoa Corp",
+"conv": 49.0,
+"prezzo": 33.83,
+"dal_max": -59.6,
+"perf": -27.8,
+"salita": 57.0,
+"perdita": 33.0,
+"affid": "🟡 Media",
+"settore": "Metals & Mining",
+"perche": "qualità del business 64/100 · ✅ conti che tengono · ROIC 15% · in saldo: 60% sotto il massimo dell'anno · ricavi 3 anni +1%/anno",
 "stato": "in osservazione"
 },
 {
@@ -380,20 +394,6 @@
 "settore": "nan",
 "perche": "qualità del business 87/100 · ✅ conti che tengono · in saldo: 24% sotto il massimo dell'anno · ultimo anno +3%",
 "stato": "seguita"
-},
-{
-"t": "AA",
-"nome": "Alcoa Corp",
-"conv": 49.0,
-"prezzo": 33.83,
-"dal_max": -59.6,
-"perf": -27.8,
-"salita": 57.0,
-"perdita": 33.0,
-"affid": "🟡 Media",
-"settore": "Metals & Mining",
-"perche": "qualità del business 64/100 · ✅ conti che tengono · ROIC 15% · in saldo: 60% sotto il massimo dell'anno · ricavi 3 anni +1%/anno",
-"stato": "in osservazione"
 },
 {
 "t": "GFI",
@@ -494,37 +494,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "EIX",
-"nome": "Edison International",
-"conv": 42.0,
-"prezzo": 62.54,
-"dal_max": -22.2,
-"perf": 5.0,
-"salita": 68.0,
-"perdita": 20.0,
-"affid": "🟡 Media",
-"settore": "Utilities",
-"perche": "qualità nella media 59/100 · ✅ conti che tengono · ROIC 6% · in saldo: 22% sotto il massimo dell'anno · ricavi 3 anni +4%/anno",
-"stato": "in osservazione"
-},
-{
-"t": "AXSM",
-"nome": "Axsome Therapeutics, Inc.",
-"conv": 41.0,
-"prezzo": 135.61,
-"dal_max": -46.9,
-"perf": -8.4,
-"salita": 70.0,
-"perdita": 17.0,
-"affid": "🟡 Media",
-"settore": "Pharmaceuticals",
-"perche": "qualità nella media 32/100 · ✅ conti che tengono · ROIC -56% · in saldo: 47% sotto il massimo dell'anno · ricavi 3 anni +134%/anno",
-"stato": ""
-},
-{
 "t": "DAVE",
 "nome": "Dave Inc.",
-"conv": 41.0,
+"conv": 42.0,
 "prezzo": 233.56,
 "dal_max": -47.2,
 "perf": 18.6,
@@ -536,23 +508,23 @@
 "stato": "in osservazione"
 },
 {
-"t": "PCG",
-"nome": "PG&E Corp",
-"conv": 41.0,
-"prezzo": 14.43,
-"dal_max": -24.5,
-"perf": -8.0,
+"t": "AXSM",
+"nome": "Axsome Therapeutics, Inc.",
+"conv": 42.0,
+"prezzo": 135.61,
+"dal_max": -46.9,
+"perf": -8.4,
 "salita": 70.0,
-"perdita": 19.0,
+"perdita": 17.0,
 "affid": "🟡 Media",
-"settore": "Utilities",
-"perche": "qualità nella media 44/100 · ✅ conti che tengono · ROIC 3% · in saldo: 24% sotto il massimo dell'anno · ricavi 3 anni +5%/anno",
-"stato": "in osservazione"
+"settore": "Pharmaceuticals",
+"perche": "qualità nella media 32/100 · ✅ conti che tengono · ROIC -56% · in saldo: 47% sotto il massimo dell'anno · ricavi 3 anni +134%/anno",
+"stato": ""
 },
 {
 "t": "NCLH",
 "nome": "Norwegian Cruise Line Holdings Ltd",
-"conv": 35.0,
+"conv": 36.0,
 "prezzo": 17.87,
 "dal_max": -28.6,
 "perf": -17.0,
@@ -566,7 +538,7 @@
 {
 "t": "WDC",
 "nome": "Western Digital Corp",
-"conv": 33.0,
+"conv": 34.0,
 "prezzo": 347.8,
 "dal_max": -53.4,
 "perf": 109.2,
@@ -575,20 +547,6 @@
 "affid": "🔴 Bassa",
 "settore": "Technology",
 "perche": "qualità del business 71/100 · ✅ conti che tengono · ROIC 93% · in saldo: 53% sotto il massimo dell'anno · ricavi 3 anni +27%/anno",
-"stato": "in osservazione"
-},
-{
-"t": "STMMI.MI",
-"nome": "STMICROELECTRONICS",
-"conv": 33.0,
-"prezzo": 37.375,
-"dal_max": -46.1,
-"perf": 69.5,
-"salita": 67.0,
-"perdita": 24.0,
-"affid": "🟡 Media",
-"settore": "Technology",
-"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 46% sotto il massimo dell'anno · ultimo anno +70%",
 "stato": "in osservazione"
 },
 {
@@ -608,7 +566,7 @@
 {
 "t": "CCL",
 "nome": "Carnival Corporation Ltd",
-"conv": 28.0,
+"conv": 29.0,
 "prezzo": 28.68,
 "dal_max": -15.6,
 "perf": 2.3,
@@ -617,6 +575,34 @@
 "affid": "🟡 Media",
 "settore": "Hotels, Restaurants & Leisure",
 "perche": "qualità nella media 60/100 · ✅ conti che tengono · ROIC 8% · in saldo: 16% sotto il massimo dell'anno · ricavi 3 anni +30%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "STMMI.MI",
+"nome": "STMICROELECTRONICS",
+"conv": 27.0,
+"prezzo": 42.15,
+"dal_max": -39.2,
+"perf": 93.3,
+"salita": 54.0,
+"perdita": 35.0,
+"affid": "🔴 Bassa",
+"settore": "Technology",
+"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 39% sotto il massimo dell'anno · ultimo anno +93%",
+"stato": "in osservazione"
+},
+{
+"t": "LDO.MI",
+"nome": "LEONARDO",
+"conv": 23.0,
+"prezzo": 56.19,
+"dal_max": -12.6,
+"perf": 21.1,
+"salita": 61.0,
+"perdita": 24.0,
+"affid": "🟡 Media",
+"settore": "Industrials",
+"perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 13% sotto il massimo dell'anno · ultimo anno +21%",
 "stato": "in osservazione"
 }
 ]
