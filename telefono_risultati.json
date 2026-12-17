@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-17 15:46",
+"aggiornato": "2026-12-17 17:44",
 "metodi": {
 "short": {
 "vendite": [
@@ -65,7 +65,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 143,
+"scelte": 144,
 "vendite": {
 "soglia": {
 "n": 82,
@@ -275,7 +275,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 311,
+"scelte": 312,
 "vendite": {
 "soglia": {
 "n": 245,
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-17 14:45",
+"aggiornato": "2026-12-17 16:43",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -1389,24 +1389,24 @@
 "archivio/scatti": 26800,
 "archivio/mondo": 121,
 "archivio/settori": 1331,
-"archivio/profili": 28426,
-"archivio/notizie": 4628,
+"archivio/profili": 28453,
+"archivio/notizie": 4629,
 "archivio/esiti": 61872,
 "archivio/osservazioni": 26344,
 "archivio/regole": 88,
-"archivio/ombra": 7016,
+"archivio/ombra": 7017,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1806,
+"righe": 1808,
 "episodi": 465,
 "per_evento": {
 "ingresso_osservazione": 346,
 "ingresso_anticipo": 255,
 "fine_osservazione": 338,
-"salita_2pct": 267,
+"salita_2pct": 269,
 "promozione": 191,
 "fine_verifica": 189,
 "uscita": 220
@@ -1415,6 +1415,22 @@
 "al": "2026-12-17"
 },
 "ultimi": [
+{
+"t": "EEM",
+"tipo": "short",
+"evento": "salita_2pct",
+"data": "2026-12-17 17:37",
+"prezzo": 57.185,
+"conv": null
+},
+{
+"t": "GHC",
+"tipo": "short",
+"evento": "salita_2pct",
+"data": "2026-12-17 17:37",
+"prezzo": 1100.6646,
+"conv": null
+},
 {
 "t": "BAC",
 "tipo": "short",
@@ -1718,22 +1734,6 @@
 "data": "2026-12-12 10:28",
 "prezzo": 42.61,
 "conv": 67.0
-},
-{
-"t": "MUR",
-"tipo": "short",
-"evento": "ingresso_osservazione",
-"data": "2026-12-12 10:28",
-"prezzo": 27.44,
-"conv": 74.0
-},
-{
-"t": "HBAN",
-"tipo": "short",
-"evento": "ingresso_osservazione",
-"data": "2026-12-11 21:04",
-"prezzo": 12.81,
-"conv": 84.0
 }
 ]
 }
