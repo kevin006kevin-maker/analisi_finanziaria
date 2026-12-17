@@ -10255,26 +10255,7 @@
 "ticker": "IWM",
 "kind": "short",
 "name": "IWM",
-"obs": [
-{
-"date": "2026-10-28 20:06",
-"conv": null,
-"price": 279.95,
-"stale": true
-},
-{
-"date": "2026-11-01 14:13",
-"conv": null,
-"price": 279.33,
-"stale": true
-},
-{
-"date": "2026-11-02 20:47",
-"conv": null,
-"price": 279.645,
-"stale": true
-}
-],
+"obs": [],
 "primo": {
 "date": "2026-09-28 17:57",
 "conv": 62,
@@ -10284,7 +10265,8 @@
 "prob_gain": 49,
 "prob_loss": 0,
 "reliab": "🟢 Alta"
-}
+},
+"ripartita": "2026-12-17"
 },
 "long:GFI": {
 "ticker": "GFI",
@@ -11477,6 +11459,16 @@
 "mkt": -4.9161,
 "occ": 63,
 "prob_gain": 51,
+"prob_loss": 1,
+"reliab": "🟢 Alta"
+},
+{
+"date": "2026-12-17 08:11",
+"conv": 65,
+"price": 44.78,
+"mkt": -4.9921,
+"occ": 68,
+"prob_gain": 52,
 "prob_loss": 1,
 "reliab": "🟢 Alta"
 }
@@ -13380,14 +13372,25 @@
 "ticker": "EEM",
 "kind": "short",
 "name": "EEM",
-"obs": [],
-"primo": {
-"date": "2026-10-22 20:10",
+"obs": [
+{
+"date": "2026-12-17 08:11",
 "conv": 61,
-"price": 61.65,
-"mkt": -0.7116,
-"occ": 36,
-"prob_gain": 52,
+"price": 55.85,
+"mkt": -4.9921,
+"occ": 39,
+"prob_gain": 51,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
+}
+],
+"primo": {
+"date": "2026-12-17 08:11",
+"conv": 61,
+"price": 55.85,
+"mkt": -4.9921,
+"occ": 39,
+"prob_gain": 51,
 "prob_loss": 0,
 "reliab": "🟢 Alta"
 },
@@ -15014,6 +15017,16 @@
 "conv": null,
 "price": 123.7772,
 "stale": true
+},
+{
+"date": "2026-12-17 08:11",
+"conv": 75,
+"price": 123.28,
+"mkt": -4.9921,
+"occ": 62,
+"prob_gain": 50,
+"prob_loss": 13,
+"reliab": "🟡 Media"
 }
 ],
 "primo": {
@@ -15975,6 +15988,16 @@
 "prob_gain": 56,
 "prob_loss": 0,
 "reliab": "🟢 Alta"
+},
+{
+"date": "2026-12-17 08:11",
+"conv": 62,
+"price": 64.54,
+"mkt": -4.9921,
+"occ": 51,
+"prob_gain": 51,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
 }
 ],
 "primo": {
@@ -16101,6 +16124,16 @@
 "prob_gain": 51,
 "prob_loss": 0,
 "reliab": "🟢 Alta"
+},
+{
+"date": "2026-12-17 08:11",
+"conv": 54,
+"price": 696.15,
+"mkt": -4.9921,
+"occ": 43,
+"prob_gain": 49,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
 }
 ],
 "primo": {
@@ -16214,6 +16247,16 @@
 "mkt": -4.9161,
 "occ": 40,
 "prob_gain": 52,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
+},
+{
+"date": "2026-12-17 08:11",
+"conv": 54,
+"price": 343.82,
+"mkt": -4.9921,
+"occ": 42,
+"prob_gain": 51,
 "prob_loss": 0,
 "reliab": "🟢 Alta"
 }
@@ -16339,6 +16382,16 @@
 "mkt": -4.9161,
 "occ": 41,
 "prob_gain": 48,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
+},
+{
+"date": "2026-12-17 08:11",
+"conv": 54,
+"price": 639.83,
+"mkt": -4.9921,
+"occ": 52,
+"prob_gain": 50,
 "prob_loss": 0,
 "reliab": "🟢 Alta"
 }
@@ -17030,6 +17083,16 @@
 "prob_gain": 54,
 "prob_loss": 0,
 "reliab": "🟢 Alta"
+},
+{
+"date": "2026-12-17 08:11",
+"conv": 63,
+"price": 479.43,
+"mkt": -4.9921,
+"occ": 50,
+"prob_gain": 56,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
 }
 ],
 "primo": {
@@ -17132,6 +17195,16 @@
 "prob_gain": 58,
 "prob_loss": 12,
 "reliab": "🔴 Bassa"
+},
+{
+"date": "2026-12-17 08:11",
+"conv": 67,
+"price": 28.69,
+"mkt": -4.9921,
+"occ": 89,
+"prob_gain": 61,
+"prob_loss": 10,
+"reliab": "🔴 Bassa"
 }
 ],
 "primo": {
@@ -17143,6 +17216,33 @@
 "prob_gain": 60,
 "prob_loss": 9,
 "reliab": "🔴 Bassa"
+}
+},
+"short:GHC": {
+"ticker": "GHC",
+"kind": "short",
+"name": "GHC",
+"obs": [
+{
+"date": "2026-12-17 08:11",
+"conv": 72,
+"price": 1072.11,
+"mkt": -4.9921,
+"occ": 46,
+"prob_gain": 61,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
+}
+],
+"primo": {
+"date": "2026-12-17 08:11",
+"conv": 72,
+"price": 1072.11,
+"mkt": -4.9921,
+"occ": 46,
+"prob_gain": 61,
+"prob_loss": 0,
+"reliab": "🟢 Alta"
 }
 }
 }
