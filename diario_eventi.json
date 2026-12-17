@@ -39276,5 +39276,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:HP:2026-12-14",
+"ticker": "HP",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-12-17 08:20",
+"data": "2026-12-17 08:11",
+"prezzo": 32.28,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-12-17",
+"soglie": {
+"media50": 36.7232,
+"media20": 34.5055,
+"quattro_atr": 38.4162,
+"meta_caduta": 37.635,
+"bollinger": 38.3687,
+"consigliata": 36.7232
+},
+"stop": 29.2119,
+"atr": 1.534
 }
 ]
