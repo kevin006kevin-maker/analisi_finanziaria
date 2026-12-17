@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-17 17:44",
+"aggiornato": "2026-12-17 19:44",
 "metodi": {
 "short": {
 "vendite": [
@@ -65,7 +65,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 144,
+"scelte": 146,
 "vendite": {
 "soglia": {
 "n": 82,
@@ -143,7 +143,7 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 8,
+"scelte": 9,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -275,7 +275,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 312,
+"scelte": 314,
 "vendite": {
 "soglia": {
 "n": 245,
@@ -353,7 +353,7 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 245,
+"scelte": 246,
 "vendite": {
 "soglia": {
 "n": 193,
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-17 16:43",
+"aggiornato": "2026-12-17 18:43",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -1389,24 +1389,24 @@
 "archivio/scatti": 26800,
 "archivio/mondo": 121,
 "archivio/settori": 1331,
-"archivio/profili": 28453,
-"archivio/notizie": 4629,
+"archivio/profili": 28472,
+"archivio/notizie": 4631,
 "archivio/esiti": 61872,
 "archivio/osservazioni": 26344,
 "archivio/regole": 88,
-"archivio/ombra": 7017,
+"archivio/ombra": 7020,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1808,
+"righe": 1809,
 "episodi": 465,
 "per_evento": {
 "ingresso_osservazione": 346,
 "ingresso_anticipo": 255,
 "fine_osservazione": 338,
-"salita_2pct": 269,
+"salita_2pct": 270,
 "promozione": 191,
 "fine_verifica": 189,
 "uscita": 220
@@ -1415,6 +1415,14 @@
 "al": "2026-12-17"
 },
 "ultimi": [
+{
+"t": "DIA",
+"tipo": "short",
+"evento": "salita_2pct",
+"data": "2026-12-17 19:37",
+"prezzo": 489.285,
+"conv": null
+},
 {
 "t": "EEM",
 "tipo": "short",
@@ -1726,14 +1734,6 @@
 "data": "2026-12-12 10:28",
 "prezzo": 19.53,
 "conv": 62.0
-},
-{
-"t": "MTDR",
-"tipo": "short",
-"evento": "ingresso_osservazione",
-"data": "2026-12-12 10:28",
-"prezzo": 42.61,
-"conv": 67.0
 }
 ]
 }
