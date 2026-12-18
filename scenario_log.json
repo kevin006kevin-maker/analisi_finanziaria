@@ -26413,5 +26413,62 @@
 "prob_loss": 0,
 "conv": 66,
 "res": {}
+},
+{
+"ticker": "DEMAX",
+"kind": "short",
+"date": "2026-12-18",
+"promo_price": 30.02,
+"obs_price": 28.15,
+"obs_date": "2026-12-15",
+"pre_price": 28.15,
+"pre_date": "2026-12-16",
+"conf_price": null,
+"conf_date": null,
+"target": 48.1378,
+"stop": 25.1381,
+"reliab": "🔴 Bassa",
+"prob_gain": 58,
+"prob_loss": 13,
+"conv": 75,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-15 22:04",
+"prezzo": 28.15,
+"conv": 67,
+"prob_gain": 60,
+"prob_loss": 9,
+"reliab": "🔴 Bassa",
+"mkt": -7.0427
+},
+"anticipo": {
+"data": "2026-12-16",
+"prezzo": 28.15,
+"conv": 68,
+"prob_gain": 60,
+"prob_loss": 9,
+"reliab": "🔴 Bassa",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-18 08:14",
+"prezzo": 30.02,
+"conv": 75,
+"prob_gain": 58,
+"prob_loss": 13,
+"reliab": "🔴 Bassa",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
