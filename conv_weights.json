@@ -2,35 +2,36 @@
 "_audit": {
 "short": {
 "versione": 2,
-"data": "2026-12-17",
+"data": "2026-12-18",
 "adottati": true,
-"righe": 11139,
+"righe": 11228,
 "giorni": 90,
-"scartate_frazionamenti": 670,
+"scartate_frazionamenti": 679,
 "confine": "2026-10-22",
 "righe_train": 8048,
-"righe_verifica": 3091,
-"ordina_meglio_appresi": 0.143,
-"ordina_meglio_a_mano": -0.0287,
+"righe_verifica": 3180,
+"ordina_meglio_appresi": 0.1685,
+"ordina_meglio_a_mano": -0.0036,
 "asticella": 0.01,
 "esito": "adottati: ordinano meglio dei pesi a mano",
 "quota_appresa": 0.6,
 "fattori_spenti": [
-"discount"
+"discount",
+"relstrength"
 ]
 },
 "long": {
 "versione": 2,
-"data": "2026-12-17",
+"data": "2026-12-18",
 "adottati": true,
-"righe": 6735,
+"righe": 6812,
 "giorni": 90,
-"scartate_frazionamenti": 88,
+"scartate_frazionamenti": 90,
 "confine": "2026-10-22",
 "righe_train": 4348,
-"righe_verifica": 2387,
-"ordina_meglio_appresi": 0.1697,
-"ordina_meglio_a_mano": -0.0582,
+"righe_verifica": 2464,
+"ordina_meglio_appresi": 0.1772,
+"ordina_meglio_a_mano": -0.0386,
 "asticella": 0.01,
 "esito": "adottati: ordinano meglio dei pesi a mano",
 "quota_appresa": 0.6,
@@ -41,26 +42,26 @@
 }
 },
 "short": {
-"oversold": 0.348,
-"rebound": 0.303,
-"momentum": 0.151,
+"oversold": 0.344,
+"rebound": 0.314,
+"momentum": 0.116,
 "discount": 0.0,
-"riskadj": 0.14,
-"ddpen": 0.575,
-"histcheap": 1.086,
-"trend": 0.421,
-"prob": 0.222,
-"relstrength": 0.02
+"riskadj": 0.149,
+"ddpen": 0.561,
+"histcheap": 1.069,
+"trend": 0.411,
+"prob": 0.221,
+"relstrength": 0.0
 },
 "long": {
-"quality": 0.447,
-"valcheap": 0.166,
+"quality": 0.451,
+"valcheap": 0.163,
 "discount": 0.0,
-"histcheap": 1.231,
+"histcheap": 1.23,
 "riskadj": 0.0,
-"ddpen": 0.573,
-"momentum": 0.056,
-"prob": 0.386,
-"trappen": 0.196
+"ddpen": 0.598,
+"momentum": 0.057,
+"prob": 0.385,
+"trappen": 0.204
 }
 }
