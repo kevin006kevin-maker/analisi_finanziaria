@@ -26641,5 +26641,62 @@
 }
 },
 "res": {}
+},
+{
+"ticker": "DDS",
+"kind": "short",
+"date": "2026-12-18",
+"promo_price": 460.69,
+"obs_price": 504.49,
+"obs_date": "2026-12-08",
+"pre_price": 508.35,
+"pre_date": "2026-12-14",
+"conf_price": null,
+"conf_date": null,
+"target": 598.0538,
+"stop": 398.948,
+"reliab": "🟡 Media",
+"prob_gain": 56,
+"prob_loss": 5,
+"conv": 79,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-08 08:38",
+"prezzo": 504.49,
+"conv": 75,
+"prob_gain": 51,
+"prob_loss": 4,
+"reliab": "🟡 Media",
+"mkt": -2.0919
+},
+"anticipo": {
+"data": "2026-12-14",
+"prezzo": 508.35,
+"conv": 69,
+"prob_gain": 53,
+"prob_loss": 3,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-18 10:12",
+"prezzo": 460.69,
+"conv": 79,
+"prob_gain": 56,
+"prob_loss": 5,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
