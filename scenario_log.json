@@ -23520,7 +23520,10 @@
 "conv": 56,
 "res": {
 "osservazione|7g": 8.0,
-"promozione|7g": 6.35
+"promozione|7g": 6.35,
+"osservazione|30g": 7.5,
+"promozione|30g": 5.86,
+"conferma|30g": -0.46
 },
 "passaggi": {
 "osservazione": {
@@ -23582,7 +23585,10 @@
 "conv": 60,
 "res": {
 "osservazione|7g": -13.78,
-"promozione|7g": -7.33
+"promozione|7g": -7.33,
+"osservazione|30g": 2.54,
+"promozione|30g": 10.21,
+"conferma|30g": 18.93
 },
 "passaggi": {
 "osservazione": {
@@ -25779,15 +25785,18 @@
 "obs_date": "2026-12-08",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 458.9700012207031,
+"conf_date": "2026-12-18",
 "target": null,
 "stop": null,
 "reliab": null,
 "prob_gain": null,
 "prob_loss": null,
 "conv": 69,
-"res": {},
+"res": {
+"osservazione|7g": -9.02,
+"promozione|7g": -2.89
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-12-08 08:38",
@@ -25817,8 +25826,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-18",
+"prezzo": 458.9700012207031,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -25838,8 +25847,8 @@
 "obs_date": "2026-11-16",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 56.67499923706055,
+"conf_date": "2026-12-18",
 "target": null,
 "stop": null,
 "reliab": "🟢 Alta",
@@ -25876,8 +25885,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-18",
+"prezzo": 56.67499923706055,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
