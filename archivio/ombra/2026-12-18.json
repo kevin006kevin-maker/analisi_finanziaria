@@ -1,0 +1,72 @@
+[
+{
+"id": "2026-12-18:short:ENI.MI:sistema_vero",
+"giorno": "2026-12-18",
+"metodo": "sistema_vero",
+"kind": "short",
+"ticker": "ENI.MI",
+"nome": "ENI",
+"prezzo": 22.45,
+"profilo": "2026-12-18:short:ENI.MI:ingresso_osservazione",
+"origine_viva": "comprata:ingresso_osservazione",
+"retroattiva": false,
+"atr_pct": 2.3567,
+"ora": "2026-12-18 07:18"
+},
+{
+"id": "2026-12-18:short:TKO:vicino_massimi",
+"giorno": "2026-12-18",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "TKO",
+"nome": "TKO",
+"prezzo": 210.5399932861328,
+"profilo": "2026-12-18:short:TKO:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 3.2406,
+"ora": "2026-12-18 07:18"
+},
+{
+"id": "2026-12-18:short:ORKA:vicino_massimi",
+"giorno": "2026-12-18",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "ORKA",
+"nome": "ORKA",
+"prezzo": 116.51000213623047,
+"profilo": "2026-12-18:short:ORKA:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 6.62,
+"ora": "2026-12-18 07:18"
+},
+{
+"id": "2026-12-18:short:TKO:lezioni_breve",
+"giorno": "2026-12-18",
+"metodo": "lezioni_breve",
+"kind": "short",
+"ticker": "TKO",
+"nome": "TKO",
+"prezzo": 210.5399932861328,
+"profilo": "2026-12-18:short:TKO:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 3.2406,
+"ora": "2026-12-18 07:18"
+},
+{
+"id": "2026-12-18:long:ENVA:lezioni_lungo",
+"giorno": "2026-12-18",
+"metodo": "lezioni_lungo",
+"kind": "long",
+"ticker": "ENVA",
+"nome": "Enova International, Inc.",
+"prezzo": 168.11000061035156,
+"profilo": "2026-12-18:long:ENVA:troppi_dello_stesso_settore",
+"origine_viva": "scartata:troppi_dello_stesso_settore",
+"retroattiva": false,
+"atr_pct": 3.5106,
+"ora": "2026-12-18 07:18"
+}
+]
