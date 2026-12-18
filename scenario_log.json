@@ -26708,5 +26708,62 @@
 }
 },
 "res": {}
+},
+{
+"ticker": "EFA",
+"kind": "short",
+"date": "2026-12-18",
+"promo_price": 97.815,
+"obs_price": 95.79,
+"obs_date": "2026-12-15",
+"pre_price": 95.79,
+"pre_date": "2026-12-16",
+"conf_price": null,
+"conf_date": null,
+"target": 101.6559,
+"stop": 95.2053,
+"reliab": "🟢 Alta",
+"prob_gain": 50,
+"prob_loss": 0,
+"conv": 71,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-15 22:04",
+"prezzo": 95.79,
+"conv": 68,
+"prob_gain": 54,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": -7.0427
+},
+"anticipo": {
+"data": "2026-12-16",
+"prezzo": 95.79,
+"conv": 68,
+"prob_gain": 54,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-18 17:46",
+"prezzo": 97.815,
+"conv": 71,
+"prob_gain": 50,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
