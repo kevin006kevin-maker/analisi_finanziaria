@@ -26584,5 +26584,62 @@
 }
 },
 "res": {}
+},
+{
+"ticker": "HBAN",
+"kind": "short",
+"date": "2026-12-18",
+"promo_price": 13.07,
+"obs_price": 12.81,
+"obs_date": "2026-12-11",
+"pre_price": null,
+"pre_date": null,
+"conf_price": null,
+"conf_date": null,
+"target": 14.9754,
+"stop": 12.1947,
+"reliab": "🟢 Alta",
+"prob_gain": 52,
+"prob_loss": 1,
+"conv": 80,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-11 21:04",
+"prezzo": 12.81,
+"conv": 84,
+"prob_gain": 58,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": -6.7378
+},
+"anticipo": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-18 10:12",
+"prezzo": 13.07,
+"conv": 80,
+"prob_gain": 52,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
