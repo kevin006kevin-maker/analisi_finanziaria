@@ -39664,5 +39664,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:ENI.MI:2026-12-18",
+"ticker": "ENI.MI",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-12-18 08:11",
+"data": "2026-12-18 08:11",
+"prezzo": 22.45,
+"conv": 64,
+"prob_gain": 56,
+"prob_loss": 3,
+"reliab": "🟢 Alta",
+"mkt": -1.7345,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 25.2094,
+"media20": 24.1885,
+"quattro_atr": 24.5663,
+"meta_caduta": 25.05,
+"bollinger": 25.7147,
+"consigliata": 24.5663
+},
+"stop": 21.3918,
+"atr": 0.5291
 }
 ]
