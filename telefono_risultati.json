@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-18 19:21",
+"aggiornato": "2026-12-18 21:22",
 "metodi": {
 "short": {
 "vendite": [
@@ -1209,8 +1209,8 @@
 "archivio": {
 "short": {
 "chiuse": {
-"quante": 12003,
-"mediana": -4.51,
+"quante": 12079,
+"mediana": -4.5,
 "in_guadagno_pct": 34
 },
 "aperte": {
@@ -1223,8 +1223,8 @@
 {
 "nome": "Prezzo",
 "gruppo": "titolo",
-"guadagna": 27.43,
-"perde": 19.48,
+"guadagna": 27.39,
+"perde": 19.71,
 "concordi": 78.0,
 "conferma": "confermata",
 "solidita": "solida"
@@ -1233,9 +1233,18 @@
 "nome": "Movimento tipico in valuta",
 "gruppo": "titolo",
 "guadagna": 1.173,
-"perde": 0.874,
+"perde": 0.877,
 "concordi": 67.0,
 "conferma": "si rovescia",
+"solidita": "solida"
+},
+{
+"nome": "Margine lordo",
+"gruppo": "titolo",
+"guadagna": 0.481,
+"perde": 0.35,
+"concordi": 69.0,
+"conferma": "confermata",
 "solidita": "solida"
 },
 {
@@ -1251,27 +1260,27 @@
 "nome": "Quanto è affidabile il dato",
 "gruppo": "punteggi",
 "guadagna": 0.843,
-"perde": 0.796,
+"perde": 0.797,
 "concordi": 66.0,
-"conferma": "confermata",
-"solidita": "solida"
-},
-{
-"nome": "Margine lordo",
-"gruppo": "titolo",
-"guadagna": 0.465,
-"perde": 0.35,
-"concordi": 69.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
 {
 "nome": "Quanto viene scambiata al giorno",
 "gruppo": "titolo",
-"guadagna": 119188125.891,
-"perde": 95034579.7,
+"guadagna": 118771557.76,
+"perde": 95179088.748,
 "concordi": 62.0,
 "conferma": "si rovescia",
+"solidita": "solida"
+},
+{
+"nome": "Rimbalzo possibile",
+"gruppo": "titolo",
+"guadagna": 6.376,
+"perde": 4.396,
+"concordi": 61.0,
+"conferma": "confermata",
 "solidita": "solida"
 },
 {
@@ -1279,26 +1288,17 @@
 "gruppo": "titolo",
 "guadagna": 1.42,
 "perde": 1.27,
-"concordi": 65.0,
-"conferma": "confermata",
-"solidita": "solida"
-},
-{
-"nome": "Rimbalzo possibile",
-"gruppo": "titolo",
-"guadagna": 6.261,
-"perde": 4.405,
-"concordi": 61.0,
+"concordi": 66.0,
 "conferma": "confermata",
 "solidita": "solida"
 }
 ],
 "avvertenza": "I conteggi sono di OCCASIONI distinte, non di righe: la stessa occasione compare in più scenari e contarla più volte gonfia la fiducia. Sotto le 30 occasioni per lato nessuna differenza è distinguibile dal caso. Guarda anche «in quante giornate» — sessanta casi di un giorno valgono meno di sessanta casi di venti giorni — e la colonna «conferma», che dice se la differenza tiene anche sulla metà pi…",
-"calcolata_il": "2026-12-18 07:18"
+"calcolata_il": "2026-12-18 20:21"
 },
 "long": {
 "chiuse": {
-"quante": 6409,
+"quante": 6462,
 "mediana": -3.68,
 "in_guadagno_pct": 33
 },
@@ -1312,17 +1312,17 @@
 {
 "nome": "Copertura degli interessi",
 "gruppo": "titolo",
-"guadagna": 4.606,
+"guadagna": 4.641,
 "perde": 7.004,
-"concordi": 68.0,
+"concordi": 67.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
 {
 "nome": "Quanto viene scambiata al giorno",
 "gruppo": "titolo",
-"guadagna": 205197261.598,
-"perde": 277153284.615,
+"guadagna": 205197831.812,
+"perde": 277428007.442,
 "concordi": 71.0,
 "conferma": "confermata",
 "solidita": "solida"
@@ -1341,15 +1341,15 @@
 "gruppo": "titolo",
 "guadagna": 0.32,
 "perde": 0.48,
-"concordi": 64.0,
+"concordi": 65.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
 {
 "nome": "Prezzo",
 "gruppo": "titolo",
-"guadagna": 36.868,
-"perde": 30.21,
+"guadagna": 36.82,
+"perde": 30.185,
 "concordi": 57.0,
 "conferma": "si rovescia",
 "solidita": "solida"
@@ -1357,9 +1357,9 @@
 {
 "nome": "Rispetto alla sua media storica",
 "gruppo": "titolo",
-"guadagna": 0.36,
-"perde": 0.6,
-"concordi": 80.0,
+"guadagna": 0.35,
+"perde": 0.59,
+"concordi": 81.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
@@ -1375,22 +1375,22 @@
 {
 "nome": "Movimento tipico in valuta",
 "gruppo": "titolo",
-"guadagna": 1.164,
+"guadagna": 1.172,
 "perde": 1.008,
-"concordi": 65.0,
+"concordi": 66.0,
 "conferma": "confermata",
 "solidita": "solida"
 }
 ],
 "avvertenza": "I conteggi sono di OCCASIONI distinte, non di righe: la stessa occasione compare in più scenari e contarla più volte gonfia la fiducia. Sotto le 30 occasioni per lato nessuna differenza è distinguibile dal caso. Guarda anche «in quante giornate» — sessanta casi di un giorno valgono meno di sessanta casi di venti giorni — e la colonna «conferma», che dice se la differenza tiene anche sulla metà pi…",
-"calcolata_il": "2026-12-18 07:18"
+"calcolata_il": "2026-12-18 20:21"
 },
 "righe": {
 "archivio/scatti": 26806,
 "archivio/mondo": 122,
 "archivio/settori": 1342,
-"archivio/profili": 28787,
-"archivio/notizie": 4670,
+"archivio/profili": 28836,
+"archivio/notizie": 4674,
 "archivio/esiti": 62477,
 "archivio/osservazioni": 26425,
 "archivio/regole": 89,
