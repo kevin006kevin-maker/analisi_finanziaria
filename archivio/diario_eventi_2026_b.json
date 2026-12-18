@@ -10505,5 +10505,429 @@
 "7g": 5.79,
 "30g": 15.6
 }
+},
+{
+"episodio": "short:ACAD:2026-09-25",
+"ticker": "ACAD",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-09-30 01:50",
+"data": "2026-09-30 01:41",
+"prezzo": 20.22,
+"conv": 81,
+"prob_gain": 59,
+"prob_loss": 7,
+"reliab": "🟡 Media",
+"mkt": -0.1991,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-09-30",
+"soglie": {
+"media50": 27.2548,
+"media20": 26.147,
+"quattro_atr": 24.3847,
+"meta_caduta": 25.395,
+"bollinger": 31.7972,
+"consigliata": 24.3847
+},
+"stop": 18.1376,
+"atr": 1.0412,
+"res": {
+"7g": -2.23,
+"30g": 2.32,
+"soglia": 2.32
+},
+"res_soglia": {
+"media50": {
+"ret": 2.32,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 2.32,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 2.32,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 2.32,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 2.32,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 2.32,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:WYY:2026-09-25",
+"ticker": "WYY",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-09-30 01:50",
+"data": "2026-09-30 01:46",
+"prezzo": 7.35,
+"conv": 66,
+"prob_gain": 55,
+"prob_loss": 23,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-09-30",
+"soglie": {
+"media50": 10.3842,
+"media20": 10.5365,
+"quattro_atr": 12.0852,
+"meta_caduta": 10.75,
+"bollinger": 14.5452,
+"consigliata": 10.3842
+},
+"stop": 4.9824,
+"atr": 1.1838,
+"res": {
+"7g": -2.18,
+"30g": 3.81,
+"soglia": 3.81
+},
+"res_soglia": {
+"media50": {
+"ret": 3.81,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 3.81,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 3.81,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 3.81,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 3.81,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 3.81,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:TIT.MI:2026-09-29",
+"ticker": "TIT.MI",
+"kind": "short",
+"evento": "salita_2pct",
+"scritto_il": "2026-09-30 01:50",
+"data": "2026-09-30 01:41",
+"prezzo": 7.116,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null,
+"fonte": "osservazione",
+"note": "prezzo salito di almeno il 2% da 6.85",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
+},
+{
+"episodio": "short:JLHL:2026-09-29",
+"ticker": "JLHL",
+"kind": "short",
+"evento": "salita_2pct",
+"scritto_il": "2026-09-30 01:50",
+"data": "2026-09-30 01:41",
+"prezzo": 4.03,
+"conv": 70,
+"prob_gain": 58,
+"prob_loss": 29,
+"reliab": "🔴 Bassa",
+"mkt": -0.1991,
+"fonte": "osservazione",
+"note": "prezzo salito di almeno il 2% da 3.9",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
+},
+{
+"episodio": "short:CAR:2026-09-22",
+"ticker": "CAR",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-09-30 13:24",
+"data": "2026-09-30 13:24",
+"prezzo": 106.79,
+"conv": 66,
+"prob_gain": 48,
+"prob_loss": 24,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 135.9294,
+"media20": 120.604,
+"quattro_atr": 130.3466,
+"meta_caduta": 136.555,
+"bollinger": 145.9292,
+"consigliata": 130.3466
+},
+"stop": 95.0117,
+"atr": 5.8891,
+"res": {
+"7g": 4.34,
+"30g": -0.35,
+"soglia": -0.35
+},
+"res_soglia": {
+"media50": {
+"ret": -0.35,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -0.35,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -0.35,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -0.35,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -0.35,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -0.35,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:FSLR:2026-09-24",
+"ticker": "FSLR",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-09-30 13:24",
+"data": "2026-09-30 13:24",
+"prezzo": 176.93,
+"conv": 75,
+"prob_gain": 49,
+"prob_loss": 14,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 209.4936,
+"media20": 196.83,
+"quattro_atr": 215.4541,
+"meta_caduta": 213.49,
+"bollinger": 221.756,
+"consigliata": 209.4936
+},
+"stop": 157.668,
+"atr": 9.631,
+"res": {
+"7g": -0.19,
+"30g": -2.59,
+"soglia": -2.59
+},
+"res_soglia": {
+"media50": {
+"ret": -2.59,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -2.59,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -2.59,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -2.59,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -2.59,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -2.59,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:TRT:2026-09-24",
+"ticker": "TRT",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-09-30 13:24",
+"data": "2026-09-30 13:24",
+"prezzo": 6.62,
+"conv": 69,
+"prob_gain": 52,
+"prob_loss": 28,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 10.2462,
+"media20": 9.7725,
+"quattro_atr": 10.5452,
+"meta_caduta": 9.15,
+"bollinger": 13.1433,
+"consigliata": 10.2462
+},
+"stop": 4.6574,
+"atr": 0.9813,
+"res": {
+"7g": -7.82,
+"30g": -24.62,
+"soglia": -24.62
+},
+"res_soglia": {
+"media50": {
+"ret": -24.62,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -24.62,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -24.62,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -24.62,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -24.62,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -24.62,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:NMIH:2026-09-30",
+"ticker": "NMIH",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-09-30 19:01",
+"data": "2026-09-30 19:01",
+"prezzo": 37.83,
+"conv": 80,
+"prob_gain": 57,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": 1.0504,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 43.8303,
+"media20": 42.8792,
+"quattro_atr": 42.0144,
+"meta_caduta": 41.77,
+"bollinger": 46.472,
+"consigliata": 42.0144
+},
+"stop": 35.7378,
+"atr": 1.0461,
+"res": {
+"7g": 4.94,
+"30g": 12.94,
+"soglia": 11.06
+},
+"res_soglia": {
+"media50": {
+"ret": 12.94,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 13.35,
+"toccato": true,
+"giorni": 29
+},
+"quattro_atr": {
+"ret": 11.06,
+"toccato": true,
+"giorni": 23
+},
+"meta_caduta": {
+"ret": 10.42,
+"toccato": true,
+"giorni": 23
+},
+"bollinger": {
+"ret": 12.94,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 11.06,
+"toccato": true,
+"giorni": 23
+}
+}
 }
 ]
