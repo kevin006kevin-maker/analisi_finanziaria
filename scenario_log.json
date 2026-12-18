@@ -26335,5 +26335,62 @@
 "prob_loss": null,
 "conv": 72,
 "res": {}
+},
+{
+"ticker": "DIA",
+"kind": "short",
+"date": "2026-12-18",
+"promo_price": 490.23,
+"obs_price": 478.6696,
+"obs_date": "2026-12-15",
+"pre_price": null,
+"pre_date": null,
+"conf_price": null,
+"conf_date": null,
+"target": 510.8658,
+"stop": 474.1876,
+"reliab": "🟢 Alta",
+"prob_gain": 55,
+"prob_loss": 0,
+"conv": 67,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-15 20:02",
+"prezzo": 478.6696,
+"conv": 62,
+"prob_gain": 55,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": -6.6377
+},
+"anticipo": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-18 08:14",
+"prezzo": 490.23,
+"conv": 67,
+"prob_gain": 55,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
