@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-18 10:17",
+"aggiornato": "2026-12-18 12:16",
 "short": [
 {
 "t": "DDS",
@@ -18,7 +18,7 @@
 {
 "t": "HBAN",
 "nome": "HBAN",
-"conv": 75.0,
+"conv": 74.0,
 "prezzo": 13.07,
 "dal_max": -32.2,
 "perf": -12.5,
@@ -32,7 +32,7 @@
 {
 "t": "MRP",
 "nome": "MRP",
-"conv": 75.0,
+"conv": 74.0,
 "prezzo": 22.18,
 "dal_max": -30.7,
 "perf": -11.5,
@@ -44,18 +44,18 @@
 "stato": "seguita"
 },
 {
-"t": "EFA",
-"nome": "EFA",
+"t": "NVDA",
+"nome": "NVDA",
 "conv": 66.0,
-"prezzo": 97.34,
-"dal_max": -10.5,
-"perf": -2.9,
-"salita": 51.0,
-"perdita": 0.0,
-"affid": "🟢 Alta",
+"prezzo": 137.77,
+"dal_max": -42.4,
+"perf": -8.7,
+"salita": 50.0,
+"perdita": 11.0,
+"affid": "🟡 Media",
 "settore": "",
-"perche": "ipervenduto (RSI 39) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.6 · ⚠️ trend di fondo debole (più rischioso)",
-"stato": "in osservazione"
+"perche": "RSI 44 (zona bassa) · sceso 42% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.0 · ⚠️ trend di fondo debole (più rischioso)",
+"stato": "seguita"
 },
 {
 "t": "DEMAX",
@@ -72,18 +72,18 @@
 "stato": "seguita"
 },
 {
-"t": "NVDA",
-"nome": "NVDA",
-"conv": 65.0,
-"prezzo": 137.77,
-"dal_max": -42.4,
-"perf": -8.7,
-"salita": 50.0,
-"perdita": 11.0,
-"affid": "🟡 Media",
+"t": "EFA",
+"nome": "EFA",
+"conv": 66.0,
+"prezzo": 97.34,
+"dal_max": -10.5,
+"perf": -2.9,
+"salita": 51.0,
+"perdita": 0.0,
+"affid": "🟢 Alta",
 "settore": "",
-"perche": "RSI 44 (zona bassa) · sceso 42% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~2.0 · ⚠️ trend di fondo debole (più rischioso)",
-"stato": "seguita"
+"perche": "ipervenduto (RSI 39) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.6 · ⚠️ trend di fondo debole (più rischioso)",
+"stato": "in osservazione"
 },
 {
 "t": "XLE",
@@ -116,21 +116,21 @@
 {
 "t": "ENI.MI",
 "nome": "ENI.MI",
-"conv": 52.0,
-"prezzo": 23.38,
-"dal_max": -15.4,
-"perf": -3.2,
-"salita": 52.0,
+"conv": 51.0,
+"prezzo": 23.455,
+"dal_max": -15.2,
+"perf": -2.9,
+"salita": 51.0,
 "perdita": 2.0,
 "affid": "🟢 Alta",
 "settore": "",
-"perche": "RSI 40 (zona bassa) · sceso 15% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.7 · ⚠️ trend di fondo debole (più rischioso)",
+"perche": "RSI 41 (zona bassa) · sceso 15% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · rapporto rischio/rendimento ~1.6 · ⚠️ trend di fondo debole (più rischioso)",
 "stato": "seguita"
 },
 {
 "t": "WOLF",
 "nome": "WOLF",
-"conv": 25.0,
+"conv": 26.0,
 "prezzo": 29.58,
 "dal_max": -59.8,
 "perf": 29.9,
@@ -214,6 +214,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "CDE",
+"nome": "Coeur Mining, Inc.",
+"conv": 54.0,
+"prezzo": 12.42,
+"dal_max": -54.3,
+"perf": -27.5,
+"salita": 58.0,
+"perdita": 32.0,
+"affid": "🔴 Bassa",
+"settore": "Metals & Mining",
+"perche": "qualità del business 79/100 · ✅ conti che tengono · ROIC 7% · in saldo: 54% sotto il massimo dell'anno · ricavi 3 anni +38%/anno",
+"stato": "in osservazione"
+},
+{
 "t": "HMY",
 "nome": "Harmony Gold Mining Company Lim",
 "conv": 54.0,
@@ -225,20 +239,6 @@
 "affid": "🔴 Bassa",
 "settore": "Basic Materials",
 "perche": "qualità del business 88/100 · ✅ conti che tengono · in saldo: 45% sotto il massimo dell'anno · ultimo anno -29%",
-"stato": "in osservazione"
-},
-{
-"t": "CDE",
-"nome": "Coeur Mining, Inc.",
-"conv": 53.0,
-"prezzo": 12.42,
-"dal_max": -54.3,
-"perf": -27.5,
-"salita": 58.0,
-"perdita": 32.0,
-"affid": "🔴 Bassa",
-"settore": "Metals & Mining",
-"perche": "qualità del business 79/100 · ✅ conti che tengono · ROIC 7% · in saldo: 54% sotto il massimo dell'anno · ricavi 3 anni +38%/anno",
 "stato": "in osservazione"
 },
 {
@@ -326,20 +326,6 @@
 "stato": "in osservazione"
 },
 {
-"t": "ENI.MI",
-"nome": "ENI",
-"conv": 47.0,
-"prezzo": 23.38,
-"dal_max": -15.4,
-"perf": 48.7,
-"salita": 77.0,
-"perdita": 9.0,
-"affid": "🟢 Alta",
-"settore": "Energy",
-"perche": "qualità del business 61/100 · ✅ conti che tengono · in saldo: 15% sotto il massimo dell'anno · ultimo anno +49%",
-"stato": "seguita"
-},
-{
 "t": "VG",
 "nome": "Venture Global, Inc.",
 "conv": 47.0,
@@ -352,6 +338,20 @@
 "settore": "Energy",
 "perche": "qualità del business 71/100 · ✅ conti che tengono · ROIC 12% · in saldo: 39% sotto il massimo dell'anno · ricavi 3 anni +29%/anno",
 "stato": ""
+},
+{
+"t": "ENI.MI",
+"nome": "ENI",
+"conv": 46.0,
+"prezzo": 23.455,
+"dal_max": -15.2,
+"perf": 49.2,
+"salita": 76.0,
+"perdita": 9.0,
+"affid": "🟢 Alta",
+"settore": "Energy",
+"perche": "qualità del business 61/100 · ✅ conti che tengono · in saldo: 15% sotto il massimo dell'anno · ultimo anno +49%",
+"stato": "seguita"
 },
 {
 "t": "UMC",
@@ -399,11 +399,11 @@
 "t": "LDO.MI",
 "nome": "LEONARDO",
 "conv": 33.0,
-"prezzo": 56.03,
-"dal_max": -12.8,
-"perf": 16.0,
-"salita": 66.0,
-"perdita": 20.0,
+"prezzo": 56.2,
+"dal_max": -12.5,
+"perf": 16.4,
+"salita": 67.0,
+"perdita": 19.0,
 "affid": "🟡 Media",
 "settore": "Industrials",
 "perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 13% sotto il massimo dell'anno · ultimo anno +16%",
@@ -427,14 +427,14 @@
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
 "conv": 31.0,
-"prezzo": 42.68,
-"dal_max": -38.5,
-"perf": 94.7,
-"salita": 52.0,
+"prezzo": 42.78,
+"dal_max": -38.3,
+"perf": 95.1,
+"salita": 54.0,
 "perdita": 34.0,
 "affid": "🔴 Bassa",
 "settore": "Technology",
-"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 38% sotto il massimo dell'anno · ultimo anno +95%",
+"perche": "qualità nella media 53/100 · ✅ conti che tengono · in saldo: 38% sotto il massimo dell'anno · ultimo anno +95%",
 "stato": "in osservazione"
 }
 ]
