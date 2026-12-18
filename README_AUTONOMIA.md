@@ -118,3 +118,17 @@ Ritirati (non scelgono più, le loro scelte restano in `archivio/ombra`, regole 
 `METODI_RITIRATI`): Sistema di prima, Sistema corretto, Regole nuove, Forza relativa, Trend template,
 Qualità dei conti, Rimbalzo sui grandi. Nuovi, nati da quello che il sistema ha imparato: Lezioni
 dell'archivio (breve), Lezioni dell'archivio (lungo), Convenienza appresa. Prova: `strumenti_verifica/test_metodi_nuovi.py`.
+
+### Dal 18/12/2026: l'app sul PC usa quello che il sistema ha già calcolato
+Aprendo l'app quattro sezioni rifacevano lavori che il lavoro automatico fa a ogni passata (misurato a
+cache fredda: scansione delle occasioni 48 s + 131 s, scatti del Monitoraggio 76 s, «Cosa c'è dentro»
+dell'archivio 50 s, notizie di mercato tradotte 11 s). Ora:
+- **Occasioni**: il lavoro salva `scansione_short.json` e `scansione_long.json` (la scansione intera,
+  tutte le colonne) e l'app la mostra se ha meno di 24 ore e se è stata fatta con le stesse scelte
+  (ticker extra, watchlist, Europa, ETF). Il pulsante «🔄 Scansiona adesso» la rifà dal vivo.
+- **Monitoraggio**: in modalità cloud l'app non rifà gli scatti all'apertura (li fa il sistema ogni 2
+  ore); «🔄 Aggiorna ora» li rifà subito.
+- **Archivio → Cosa c'è dentro**: il lavoro salva `copertura_archivio.json`; «🔄 Ricalcola adesso» la rifà.
+- **Attualità**: una scheda alla volta (prima si preparavano tutte), e le notizie di mercato vengono da
+  `telefono_attualita.json` se hanno meno di 6 ore.
+Nessun calcolo è cambiato e l'archivio non perde niente: sono file di stato che si riscrivono.

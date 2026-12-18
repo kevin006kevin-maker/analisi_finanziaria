@@ -192,6 +192,12 @@ def main():
             universe = fu.opportunity_universe(kind)
             df = fu.scan_opportunities(universe, kind)
             scansioni[kind] = df
+            # la stessa scansione la mostra l'app sul PC, invece di rifarla ad ogni apertura
+            try:
+                if not fu.salva_scansione(kind, df):
+                    log(f"{kind}: scansione per l'app NON salvata sul ramo dati")
+            except Exception as e:
+                log(f"{kind}: errore salvataggio scansione per l'app: {e!r}")
             n = 0 if df is None or df.empty else len(df)
             total += n
             fu.record_observations(df, kind)
@@ -397,6 +403,7 @@ def main():
     try:
         arc = fu.scarica_profili()
         cop = fu.copertura_archivio()
+        fu.salva_copertura(cop)          # «Cosa c'è dentro» dell'app sul PC la legge da qui
         _gg = cop["giorni_coperti"]
         log(f"Archivio dell'apprendimento: {arc['scritte']} profili "
             f"+ {arc['notizie_scritte']} titoli con notizie · in tutto {cop['righe_totali']} righe "

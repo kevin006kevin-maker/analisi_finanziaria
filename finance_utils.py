@@ -4893,6 +4893,81 @@ def opportunity_universe(kind: str) -> list:
     return list(dict.fromkeys(list(base) + list(cfg["extra"]) + sticky_watch_tickers(kind)))
 
 
+# QUELLO CHE IL LAVORO AUTOMATICO HA GIÀ CALCOLATO, PER L'APP SUL PC (18/12/2026). Aprendo l'app si
+# rifacevano lavori che il lavoro automatico fa a ogni passata (ogni 2 ore, dalle 8 alle 23), e le
+# sezioni ci mettevano minuti. Misurato a cache fredda: la scansione delle occasioni 48 s il breve e
+# 131 s il lungo, il conteggio «Cosa c'è dentro» dell'archivio 50 s. Ora il lavoro salva i risultati
+# così come sono e l'app li mostra, con l'ora; rifarli dal vivo resta a un pulsante. Sono file di
+# stato, non storia: si riscrivono a ogni passata e non tolgono niente all'archivio.
+_SCANSIONE_NAME = "scansione_{kind}.json"
+COPERTURA_NAME = "copertura_archivio.json"
+_SALVATI_VALIDI_ORE = 24          # oltre, l'app rifà il calcolo dal vivo come prima
+
+
+def ore_trascorse(quando) -> float:
+    """Ore passate da un istante scritto come _now_iso ('AAAA-MM-GG HH:MM', ora italiana)."""
+    try:
+        t = datetime.datetime.strptime(str(quando)[:16], "%Y-%m-%d %H:%M")
+        ora = datetime.datetime.strptime(_now_iso()[:16], "%Y-%m-%d %H:%M")
+        return max(0.0, (ora - t).total_seconds() / 3600)
+    except Exception:
+        return float("inf")
+
+
+def _config_occasioni(extra, include_eu, include_etf) -> dict:
+    return {"extra": sorted({str(t).strip().upper() for t in (extra or []) if str(t).strip()}),
+            "include_eu": bool(include_eu), "include_etf": bool(include_etf)}
+
+
+def salva_scansione(kind: str, df) -> bool:
+    """Salva la scansione di una passata del lavoro automatico, con tutte le colonne, per l'app."""
+    if df is None:
+        return False
+    cfg = load_opp_config()
+    tab = df.reset_index()
+    doc = {"aggiornato": _now_iso(), "kind": kind,
+           "config": _config_occasioni(cfg.get("extra"), cfg.get("include_eu"), cfg.get("include_etf")),
+           "colonne": [str(c) for c in tab.columns],
+           "righe": json.loads(tab.to_json(orient="values", date_format="iso"))}
+    nome = _SCANSIONE_NAME.format(kind=kind)
+    return bool(write_data_json(nome, doc)) and nome not in _SALVATAGGI_FALLITI
+
+
+def scansione_salvata(kind: str, extra, include_eu, include_etf):
+    """La scansione dell'ultima passata, se è stata fatta con le STESSE scelte che ha l'app adesso
+    (ticker extra, watchlist, Europa, ETF) e non ha più di 24 ore. Ritorna (DataFrame, quando)
+    oppure (None, motivo): con None l'app scansiona dal vivo, come prima."""
+    doc = read_data_json(_SCANSIONE_NAME.format(kind=kind), None)
+    if not isinstance(doc, dict) or not isinstance(doc.get("righe"), list) or not doc.get("colonne"):
+        return None, "il sistema non ha ancora salvato una scansione"
+    if ore_trascorse(doc.get("aggiornato")) > _SALVATI_VALIDI_ORE:
+        return None, "la scansione del sistema ha più di 24 ore"
+    if doc.get("config") != _config_occasioni(extra, include_eu, include_etf):
+        return None, "le scelte qui sopra sono diverse da quelle dell'ultima passata del sistema"
+    df = pd.DataFrame(doc["righe"], columns=doc["colonne"])
+    if len(df.columns):
+        df = df.set_index(df.columns[0])
+        if df.index.name == "index":
+            df.index.name = None
+    return df, doc.get("aggiornato")
+
+
+def salva_copertura(cop: dict) -> bool:
+    nome = COPERTURA_NAME
+    return (bool(write_data_json(nome, {"aggiornato": _now_iso(), "copertura": _jsonable(cop)}))
+            and nome not in _SALVATAGGI_FALLITI)
+
+
+def copertura_salvata():
+    """Il conteggio «Cosa c'è dentro» dell'ultima passata, se ha meno di 24 ore: (dict, quando)
+    oppure (None, None)."""
+    doc = read_data_json(COPERTURA_NAME, None)
+    if (isinstance(doc, dict) and isinstance(doc.get("copertura"), dict)
+            and ore_trascorse(doc.get("aggiornato")) <= _SALVATI_VALIDI_ORE):
+        return doc["copertura"], doc.get("aggiornato")
+    return None, None
+
+
 def record_observations(df, kind: str) -> None:
     """Registra la convenienza di ogni occasione scansionata più volte al giorno (al più ogni ~60 min,
     e solo se convenienza o prezzo sono cambiati). Separata per orizzonte (short/long). Tetto per titolo.

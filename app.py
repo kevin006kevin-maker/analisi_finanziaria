@@ -694,7 +694,7 @@ if section.startswith("Occasioni"):
                    ". Se i mercati sono aperti, qualcosa non sta funzionando: controlla la scheda "
                    "«Actions» del repository."))
             st.caption("🤖 **Sistema autonomo attivo sul server**: le occasioni vengono ricontrollate "
-                       "ogni **30 minuti** anche a PC spento, e quelle che superano i controlli "
+                       "**ogni 2 ore, dalle 8 alle 23**, anche a PC spento, e quelle che superano i controlli "
                        "finiscono da sole nel «Monitoraggio».")
             auto_promote_on = True
         else:
@@ -756,8 +756,41 @@ if section.startswith("Occasioni"):
                                           + fu.sticky_watch_tickers(kind)))
             return fu.scan_opportunities(universe, kind)
 
+        # LA SCANSIONE DEL SISTEMA (18/12/2026): rifarla dal vivo a ogni apertura costava circa tre
+        # minuti (misurato: 48 s il breve, 131 s il lungo), ed è la stessa che il lavoro automatico
+        # fa a ogni passata. Se l'ultima passata ha usato le stesse scelte qui sopra e ha meno di 24
+        # ore si mostra quella; il pulsante rifà la scansione dal vivo, come prima.
+        _dal_vivo = st.session_state.get("opp_dal_vivo", False)
+        _scelte = extra + (watchlist if inc_wl else [])
+        _salvate, _perche = {}, {}
+        if cloud and not _dal_vivo:
+            for _k in ("short", "long"):
+                _salvate[_k], _perche[_k] = fu.scansione_salvata(_k, _scelte, inc_eu, inc_etf)
         with st.spinner("Analizzo il mercato…"):
-            full_short, full_long = _scan("short"), _scan("long")
+            full_short = _salvate["short"] if _salvate.get("short") is not None else _scan("short")
+            full_long = _salvate["long"] if _salvate.get("long") is not None else _scan("long")
+        if cloud:
+            _sc1, _sc2 = st.columns([3, 1])
+            if _dal_vivo:
+                _sc1.caption(f"🔎 Scansione **dal vivo** fatta adesso ({_now_rome().strftime('%H:%M')}).")
+                if _sc2.button("Torna alla scansione del sistema", use_container_width=True, key="opp_torna_sistema"):
+                    st.session_state["opp_dal_vivo"] = False
+                    st.rerun()
+            else:
+                if _salvate.get("short") is not None and _salvate.get("long") is not None:
+                    _ore = fu.ore_trascorse(_perche["short"])
+                    _sc1.caption(f"🤖 Occasioni dalla scansione del sistema delle **{str(_perche['short'])[11:16]}**"
+                                 f" del {str(_perche['short'])[8:10]}/{str(_perche['short'])[5:7]}"
+                                 + (f" (circa {_ore:.0f} ore fa: di notte il sistema non scansiona)" if _ore >= 3 else "")
+                                 + ". Per i prezzi di questo momento usa il pulsante.")
+                else:
+                    _motivi = {m for k, m in _perche.items() if _salvate.get(k) is None and m}
+                    _sc1.caption("🔎 Scansione dal vivo: " + "; ".join(sorted(_motivi)) + ".")
+                if _sc2.button("🔄 Scansiona adesso", use_container_width=True, key="opp_scansiona_ora",
+                               help="Rifà la scansione di tutto il mercato con i prezzi di questo momento: "
+                                    "ci vogliono alcuni minuti."):
+                    st.session_state["opp_dal_vivo"] = True
+                    st.rerun()
 
         # --- 🤖 Sistema autonomo: registra l'evoluzione e promuove chi migliora da 3 giorni ---
         # In modalità cloud è il job su GitHub Actions a registrare/promuovere (anche a PC spento);
@@ -1221,7 +1254,7 @@ if section.startswith("In osservazione"):
                "segnale si rafforza) e **Mancano** (giorni alla valutazione): se una sta già salendo bene puoi "
                "seguirla a mano dalle «Occasioni» senza aspettare la promozione. Ordinate per giorni mancanti.")
     if fu.cloud_mode():
-        st.caption("🤖 Aggiornate dal sistema autonomo sul server (~ogni 15 min, anche a PC spento).")
+        st.caption("🤖 Aggiornate dal sistema autonomo sul server (ogni 2 ore dalle 8 alle 23, anche a PC spento).")
 
     _status = fu.observation_status()
     _tracked_now = fu.load_tracking()
@@ -1666,8 +1699,16 @@ if section.startswith("Monitoraggio"):
                 "**📌 Segui nel tempo**. Tornerà qui, e da domani vedrai come si evolve.")
         st.stop()
 
-    with st.spinner("Aggiorno gli scatti di oggi…"):
-        tracked = fu.auto_snapshot_tracked()
+    # Con il sistema sul server gli scatti li fa lui, ogni 2 ore dalle 8 alle 23 (turno.py). Rifarli a
+    # ogni apertura costava più di un minuto (misurato: 76 s per 53 titoli) e faceva scrivere al PC
+    # gli stessi dati che sta scrivendo il sistema. Il pulsante qui sotto li rifà subito, come prima.
+    _ultimo_scatto = None
+    if fu.cloud_mode():
+        _ultimo_scatto = max((str((e.get("snapshots") or [{}])[-1].get("date") or "")
+                              for e in tracked.values()), default="") or None
+    else:
+        with st.spinner("Aggiorno gli scatti di oggi…"):
+            tracked = fu.auto_snapshot_tracked()
 
     cc1, cc2 = st.columns([1, 3])
     if cc1.button("🔄 Aggiorna ora", use_container_width=True,
@@ -1679,8 +1720,13 @@ if section.startswith("Monitoraggio"):
             if snap:
                 fu.track_opportunity(tk, tracked[tk].get("kind", "short"), snapshot=snap)
         st.rerun()
-    cc2.caption(f"Ultimo accesso: **{_now_rome().strftime('%d/%m %H:%M')}** · "
-                f"i dati gratuiti si rinnovano ~ogni 15 minuti.")
+    if _ultimo_scatto:
+        cc2.caption(f"🤖 Ultimo scatto del sistema: **{_ultimo_scatto[8:10]}/{_ultimo_scatto[5:7]} "
+                    f"{_ultimo_scatto[11:16]}** · il sistema li rifà ogni 2 ore, dalle 8 alle 23. "
+                    "«Aggiorna ora» li rifà subito.")
+    else:
+        cc2.caption(f"Ultimo accesso: **{_now_rome().strftime('%d/%m %H:%M')}** · "
+                    f"i dati gratuiti si rinnovano ~ogni 15 minuti.")
 
     def render_tracked(tk, entry):
         snaps = entry.get("snapshots", [])
@@ -3925,8 +3971,22 @@ if section.startswith("Archivio"):
 
     # ---------------------------------------------------------------- copertura
     if _arc_tab == "copertura":
-        _cop = fu.copertura_archivio()
+        # Il conteggio lo fa già il lavoro automatico a ogni passata: rifarlo qui rileggeva 60
+        # giorni di profili da GitHub (misurato: 50 s). Il pulsante lo rifà dal vivo, come prima.
+        _cop, _cop_quando = (None, None) if st.session_state.get("arc_cop_vivo") else fu.copertura_salvata()
+        if _cop is None:
+            _cop = fu.copertura_archivio()
         _st = fu.stato_archivio()
+        _cq1, _cq2 = st.columns([3, 1])
+        if _cop_quando:
+            _cq1.caption(f"🤖 Conteggio del sistema delle {str(_cop_quando)[11:16]} del "
+                         f"{str(_cop_quando)[8:10]}/{str(_cop_quando)[5:7]}: lo rifà a ogni passata.")
+            if _cq2.button("🔄 Ricalcola adesso", use_container_width=True, key="arc_cop_ricalcola",
+                           help="Rilegge 60 giorni di profili: ci vuole circa un minuto."):
+                st.session_state["arc_cop_vivo"] = True
+                st.rerun()
+        else:
+            _cq1.caption("🔎 Conteggio fatto adesso.")
         if not _cop["righe_totali"]:
             st.info("⏳ L'archivio è vuoto: si riempie da solo, a partire dal primo giro del "
                     "lavoro automatico dopo la messa in funzione. Ogni giro registra le occasioni "
@@ -4499,9 +4559,15 @@ if section.startswith("Attualità"):
                 st.caption("Riassunto non disponibile — apri l'articolo per i dettagli.")
             st.markdown("<hr style='margin:4px 0;border:none;border-top:1px solid rgba(255,255,255,0.12)'>", unsafe_allow_html=True)
 
+    # UNA SCHEDA ALLA VOLTA (18/12/2026). Con le schede di prima Streamlit preparava TUTTE le schede
+    # a ogni apertura, anche quelle che non si guardano: per ogni titolo seguito il profilo, 8
+    # notizie e 16 traduzioni. Ora si scarica solo quello che si sceglie qui.
     labels = ["🌍 Mercato generale"] + focus
-    news_tabs = st.tabs(labels)
-    with news_tabs[0]:
+    if st.session_state.get("news_scelta") not in labels:
+        st.session_state.pop("news_scelta", None)
+    _news_scelta = st.segmented_control("Notizie di", labels, default=labels[0], key="news_scelta",
+                                        required=True) or labels[0]
+    if _news_scelta == labels[0]:
         st.markdown("#### Le aziende del momento")
         st.caption(
             "Classifiche aggiornate del mercato USA: chi sale, chi scende e chi viene più scambiato oggi. "
@@ -4537,12 +4603,31 @@ if section.startswith("Attualità"):
             show_screen("most_actives", 8)
 
         st.markdown("---")
-        render_news("^GSPC", "S&P 500 — notizie generali di mercato", 10, day=giorno)
-    for i, t in enumerate(focus, start=1):
-        with news_tabs[i]:
-            info_t = fu.get_info(t)
-            nm = info_t.get("shortName") or info_t.get("longName") or t
-            render_news(t, f"{nm} ({t})", 8, day=giorno)
+        # Le notizie generali, già tradotte e riassunte, le prepara il sistema ogni 3 ore per l'app
+        # del telefono: se sono recenti si leggono da lì (misurato: 11 s per rifarle qui).
+        _att = (fu.read_data_json("telefono_attualita.json", None)
+                if (fu.cloud_mode() and not giorno and translate_news) else None)
+        if (isinstance(_att, dict) and _att.get("notizie")
+                and fu.ore_trascorse(_att.get("aggiornato")) <= 6):
+            st.markdown("#### S&P 500 — notizie generali di mercato")
+            st.caption(f"🤖 Raccolte e tradotte dal sistema alle {str(_att['aggiornato'])[11:16]}.")
+            for it in _att["notizie"]:
+                meta = " · ".join([x for x in (it.get("fonte"), it.get("data")) if x])
+                st.markdown(f"**[{it['titolo']}]({it['url']})**" if it.get("url") else f"**{it.get('titolo')}**")
+                if meta:
+                    st.caption(meta)
+                if it.get("breve"):
+                    st.markdown(f"📝 **In breve:** {it['breve']}")
+                else:
+                    st.caption("Riassunto non disponibile — apri l'articolo per i dettagli.")
+                st.markdown("<hr style='margin:4px 0;border:none;border-top:1px solid rgba(255,255,255,0.12)'>", unsafe_allow_html=True)
+        else:
+            render_news("^GSPC", "S&P 500 — notizie generali di mercato", 10, day=giorno)
+    else:
+        t = _news_scelta
+        info_t = fu.get_info(t)
+        nm = info_t.get("shortName") or info_t.get("longName") or t
+        render_news(t, f"{nm} ({t})", 8, day=giorno)
     st.stop()
 
 # ---------------------------------------------------------------------------
