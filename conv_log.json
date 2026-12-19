@@ -1,195 +1,6 @@
 [
 {
 "date": "2026-12-10",
-"ticker": "MONC.MI",
-"kind": "short",
-"price": 38.35,
-"conv": 70,
-"factors": {
-"discount": 34.5116,
-"histcheap": 2.34,
-"riskadj": -2.03,
-"ddpen": -17.16,
-"momentum": 3.3031,
-"prob": 48,
-"oversold": -29.4148,
-"rebound": 11.1119,
-"trend": -1.0,
-"relstrength": -1.3684
-},
-"ret_5d": -8.11,
-"ret_21d": null
-},
-{
-"date": "2026-12-10",
-"ticker": "PST.MI",
-"kind": "short",
-"price": 23.8,
-"conv": 54,
-"factors": {
-"discount": 18.5768,
-"histcheap": 0.25,
-"riskadj": 0.67,
-"ddpen": -9.31,
-"momentum": 2.0173,
-"prob": 48,
-"oversold": -43.139,
-"rebound": 2.3319,
-"trend": -1.0,
-"relstrength": -0.0826
-},
-"ret_5d": -1.51,
-"ret_21d": null
-},
-{
-"date": "2026-12-10",
-"ticker": "SPY",
-"kind": "short",
-"price": 724.75,
-"conv": 55,
-"factors": {
-"discount": 6.9748,
-"histcheap": 0.02,
-"riskadj": 0.21,
-"ddpen": -2.9,
-"momentum": 1.9097,
-"prob": 49,
-"oversold": -43.9323,
-"rebound": 3.66,
-"trend": -1.0,
-"relstrength": 0.025
-},
-"ret_5d": -2.47,
-"ret_21d": null
-},
-{
-"date": "2026-12-10",
-"ticker": "QQQ",
-"kind": "short",
-"price": 653.69,
-"conv": 56,
-"factors": {
-"discount": 13.9497,
-"histcheap": 0.34,
-"riskadj": 0.06,
-"ddpen": -5.86,
-"momentum": 1.8867,
-"prob": 50,
-"oversold": -45.8697,
-"rebound": 5.9936,
-"trend": -1.0,
-"relstrength": 0.048
-},
-"ret_5d": -0.03,
-"ret_21d": null
-},
-{
-"date": "2026-12-10",
-"ticker": "VOO",
-"kind": "short",
-"price": 666.08,
-"conv": 55,
-"factors": {
-"discount": 6.998,
-"histcheap": 0.03,
-"riskadj": 0.21,
-"ddpen": -2.88,
-"momentum": 1.9273,
-"prob": 49,
-"oversold": -43.7272,
-"rebound": 3.6829,
-"trend": -1.0,
-"relstrength": 0.0073
-},
-"ret_5d": -2.45,
-"ret_21d": null
-},
-{
-"date": "2026-12-10",
-"ticker": "VTI",
-"kind": "short",
-"price": 357.97,
-"conv": 54,
-"factors": {
-"discount": 6.8514,
-"histcheap": -0.02,
-"riskadj": 0.23,
-"ddpen": -2.93,
-"momentum": 1.7942,
-"prob": 48,
-"oversold": -44.7931,
-"rebound": 3.2,
-"trend": -1.0,
-"relstrength": 0.1405
-},
-"ret_5d": -2.52,
-"ret_21d": null
-},
-{
-"date": "2026-12-10",
-"ticker": "IWM",
-"kind": "short",
-"price": 272.44,
-"conv": 52,
-"factors": {
-"discount": 10.7018,
-"histcheap": 0.2,
-"riskadj": 0.31,
-"ddpen": -5.52,
-"momentum": 1.6356,
-"prob": 50,
-"oversold": -48.1856,
-"rebound": 1.1439,
-"trend": -1.0,
-"relstrength": 0.2991
-},
-"ret_5d": -4.21,
-"ret_21d": null
-},
-{
-"date": "2026-12-10",
-"ticker": "DIA",
-"kind": "short",
-"price": 507.6,
-"conv": 51,
-"factors": {
-"discount": 6.4866,
-"histcheap": -0.15,
-"riskadj": 0.25,
-"ddpen": -3.74,
-"momentum": 0.9773,
-"prob": 50,
-"oversold": -48.1144,
-"rebound": 1.2409,
-"trend": -1.0,
-"relstrength": 0.9573
-},
-"ret_5d": -4.82,
-"ret_21d": null
-},
-{
-"date": "2026-12-10",
-"ticker": "VEA",
-"kind": "short",
-"price": 68.13,
-"conv": 51,
-"factors": {
-"discount": 7.6704,
-"histcheap": 0.18,
-"riskadj": 0.43,
-"ddpen": -4.44,
-"momentum": 0.088,
-"prob": 47,
-"oversold": -51.2251,
-"rebound": 1.0506,
-"trend": -1.0,
-"relstrength": 1.8467
-},
-"ret_5d": -4.57,
-"ret_21d": null
-},
-{
-"date": "2026-12-10",
 "ticker": "VWO",
 "kind": "short",
 "price": 54.16,
@@ -38610,6 +38421,132 @@
 "quality": null,
 "valcheap": null,
 "trappen": 0
+},
+"ret_5d": null,
+"ret_21d": null
+},
+{
+"date": "2026-12-19",
+"ticker": "NFLX",
+"kind": "short",
+"price": 61.53,
+"conv": 46,
+"factors": {
+"discount": 42.9168,
+"histcheap": 1.49,
+"riskadj": -1.88,
+"ddpen": -27.2,
+"momentum": 0.5817,
+"prob": 34,
+"oversold": -52.4047,
+"rebound": 2.2256,
+"trend": -1.0,
+"relstrength": -3.9097
+},
+"ret_5d": null,
+"ret_21d": null
+},
+{
+"date": "2026-12-19",
+"ticker": "RIG",
+"kind": "short",
+"price": 4.87,
+"conv": 51,
+"factors": {
+"discount": 35.752,
+"histcheap": 0.99,
+"riskadj": 0.49,
+"ddpen": -21.97,
+"momentum": -8.9485,
+"prob": 37,
+"oversold": -49.114,
+"rebound": 9.7536,
+"trend": -1.0,
+"relstrength": 5.6206
+},
+"ret_5d": null,
+"ret_21d": null
+},
+{
+"date": "2026-12-19",
+"ticker": "MDLN",
+"kind": "short",
+"price": 41.8,
+"conv": 38,
+"factors": {
+"discount": 16.3833,
+"histcheap": -0.45,
+"riskadj": -0.08,
+"ddpen": -21.7,
+"momentum": -3.9801,
+"prob": 37,
+"oversold": -61.3387,
+"rebound": -9.1617,
+"trend": 1.0,
+"relstrength": 0.6521
+},
+"ret_5d": null,
+"ret_21d": null
+},
+{
+"date": "2026-12-19",
+"ticker": "CSCO",
+"kind": "short",
+"price": 130.97,
+"conv": 26,
+"factors": {
+"discount": -0.0,
+"histcheap": -1.84,
+"riskadj": 1.58,
+"ddpen": -12.17,
+"momentum": -11.388,
+"prob": 37,
+"oversold": -76.0574,
+"rebound": -18.7732,
+"trend": 1.0,
+"relstrength": 8.06
+},
+"ret_5d": null,
+"ret_21d": null
+},
+{
+"date": "2026-12-19",
+"ticker": "YSS",
+"kind": "short",
+"price": 4.12,
+"conv": 40,
+"factors": {
+"discount": 90.5178,
+"histcheap": 1.31,
+"riskadj": -3.16,
+"ddpen": -61.16,
+"momentum": -11.0512,
+"prob": 15,
+"oversold": -48.7429,
+"rebound": 24.5049,
+"trend": -1.0,
+"relstrength": 7.7232
+},
+"ret_5d": null,
+"ret_21d": null
+},
+{
+"date": "2026-12-19",
+"ticker": "FLNC",
+"kind": "short",
+"price": 6.555,
+"conv": 28,
+"factors": {
+"discount": 79.6618,
+"histcheap": 1.16,
+"riskadj": -1.44,
+"ddpen": -58.3,
+"momentum": -31.1,
+"prob": 10,
+"oversold": -64.754,
+"rebound": -17.4127,
+"trend": -1.0,
+"relstrength": 27.772
 },
 "ret_5d": null,
 "ret_21d": null
