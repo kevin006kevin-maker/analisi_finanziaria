@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-19 11:51",
+"aggiornato": "2026-12-19 13:52",
 "metodi": {
 "short": {
 "vendite": [
@@ -25,7 +25,7 @@
 "n": 88,
 "med": 0.19,
 "hit": 53.0,
-"eccesso": 0.69
+"eccesso": 0.68
 },
 "30g": {
 "n": 71,
@@ -68,8 +68,8 @@
 "scelte": 161,
 "vendite": {
 "soglia": {
-"n": 87,
-"med": -6.35,
+"n": 93,
+"med": -3.31,
 "hit": 26.0,
 "eccesso": null
 },
@@ -80,10 +80,10 @@
 "eccesso": -0.08
 },
 "30g": {
-"n": 87,
-"med": -6.35,
+"n": 93,
+"med": -3.31,
 "hit": 25.0,
-"eccesso": -2.99
+"eccesso": -2.12
 }
 }
 },
@@ -94,9 +94,9 @@
 "scelte": 103,
 "vendite": {
 "soglia": {
-"n": 63,
-"med": -2.17,
-"hit": 32.0,
+"n": 75,
+"med": -2.02,
+"hit": 28.0,
 "eccesso": null
 },
 "7g": {
@@ -106,10 +106,10 @@
 "eccesso": 0.42
 },
 "30g": {
-"n": 63,
-"med": -2.43,
-"hit": 29.0,
-"eccesso": 0.88
+"n": 75,
+"med": -2.08,
+"hit": 25.0,
+"eccesso": -0.13
 }
 }
 },
@@ -152,10 +152,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 3,
-"med": -2.3,
-"hit": 0.0,
-"eccesso": 2.28
+"n": 4,
+"med": -1.79,
+"hit": 25.0,
+"eccesso": 2.79
 },
 "30g": {
 "n": 0,
@@ -207,7 +207,7 @@
 "n": 48,
 "med": -0.09,
 "hit": 46.0,
-"eccesso": 0.98
+"eccesso": 0.83
 },
 "30g": {
 "n": 0,
@@ -235,7 +235,7 @@
 "n": 270,
 "med": -0.33,
 "hit": 47.0,
-"eccesso": 0.43
+"eccesso": 0.39
 },
 "30g": {
 "n": 253,
@@ -278,9 +278,9 @@
 "scelte": 329,
 "vendite": {
 "soglia": {
-"n": 250,
-"med": -2.21,
-"hit": 36.0,
+"n": 256,
+"med": -2.2,
+"hit": 35.0,
 "eccesso": null
 },
 "7g": {
@@ -290,10 +290,10 @@
 "eccesso": -0.07
 },
 "30g": {
-"n": 250,
-"med": -2.27,
-"hit": 35.0,
-"eccesso": 0.55
+"n": 256,
+"med": -2.21,
+"hit": 34.0,
+"eccesso": 0.32
 }
 }
 },
@@ -304,9 +304,9 @@
 "scelte": 222,
 "vendite": {
 "soglia": {
-"n": 177,
-"med": -2.17,
-"hit": 31.0,
+"n": 189,
+"med": -2.07,
+"hit": 30.0,
 "eccesso": null
 },
 "7g": {
@@ -316,10 +316,10 @@
 "eccesso": 0.19
 },
 "30g": {
-"n": 177,
-"med": -2.2,
-"hit": 29.0,
-"eccesso": 1.12
+"n": 189,
+"med": -2.08,
+"hit": 28.0,
+"eccesso": 0.57
 }
 }
 },
@@ -356,22 +356,22 @@
 "scelte": 268,
 "vendite": {
 "soglia": {
-"n": 201,
-"med": -1.23,
-"hit": 42.0,
+"n": 214,
+"med": -1.27,
+"hit": 41.0,
 "eccesso": null
 },
 "7g": {
-"n": 238,
-"med": -0.09,
+"n": 239,
+"med": -0.08,
 "hit": 50.0,
 "eccesso": 0.35
 },
 "30g": {
-"n": 201,
+"n": 214,
 "med": -1.27,
-"hit": 41.0,
-"eccesso": 1.9
+"hit": 40.0,
+"eccesso": 1.41
 }
 }
 },
@@ -408,8 +408,8 @@
 "scelte": 624,
 "vendite": {
 "soglia": {
-"n": 503,
-"med": -1.94,
+"n": 507,
+"med": -2.0,
 "hit": 43.0,
 "eccesso": null
 },
@@ -417,13 +417,13 @@
 "n": 595,
 "med": -0.46,
 "hit": 48.0,
-"eccesso": 0.22
+"eccesso": 0.21
 },
 "30g": {
-"n": 503,
-"med": -2.0,
+"n": 507,
+"med": -2.08,
 "hit": 43.0,
-"eccesso": 1.52
+"eccesso": 1.39
 }
 }
 }
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-19 10:50",
+"aggiornato": "2026-12-19 12:51",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -539,10 +539,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 40,
-"med": -6.66,
-"hit": 18.0,
-"eccesso": -1.21
+"n": 46,
+"med": -5.83,
+"hit": 17.0,
+"eccesso": -0.93
 },
 "365g": {
 "n": 0,
@@ -565,10 +565,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 28,
-"med": -2.48,
-"hit": 32.0,
-"eccesso": 2.44
+"n": 36,
+"med": -2.25,
+"hit": 28.0,
+"eccesso": 1.43
 },
 "365g": {
 "n": 0,
@@ -594,7 +594,7 @@
 "n": 65,
 "med": -9.52,
 "hit": 22.0,
-"eccesso": -6.53
+"eccesso": -6.45
 },
 "365g": {
 "n": 0,
@@ -749,10 +749,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 113,
-"med": -2.59,
-"hit": 31.0,
-"eccesso": -0.79
+"n": 119,
+"med": -2.54,
+"hit": 30.0,
+"eccesso": -0.51
 },
 "365g": {
 "n": 0,
@@ -775,10 +775,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 66,
+"n": 74,
 "med": -1.89,
-"hit": 33.0,
-"eccesso": 0.74
+"hit": 31.0,
+"eccesso": 0.63
 },
 "365g": {
 "n": 0,
@@ -853,10 +853,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 273,
-"med": -3.75,
+"n": 274,
+"med": -3.65,
 "hit": 36.0,
-"eccesso": -0.51
+"eccesso": -0.55
 },
 "365g": {
 "n": 0,
@@ -879,10 +879,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 196,
-"med": -2.42,
+"n": 197,
+"med": -2.4,
 "hit": 37.0,
-"eccesso": 0.11
+"eccesso": 0.2
 },
 "365g": {
 "n": 0,
@@ -901,11 +901,11 @@
 },
 "vicino_massimi": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 40 occasioni misurate a 30 giorni (ne servono almeno 30) e 8 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 46 occasioni misurate a 30 giorni (ne servono almeno 30) e 8 giornate con entrambi (ne servono 15)."
 },
 "bassa_volatilita": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 28 occasioni misurate a 30 giorni (ne servono almeno 30) e 5 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 36 occasioni misurate a 30 giorni (ne servono almeno 30) e 5 giornate con entrambi (ne servono 15)."
 },
 "qualita_forza": {
 "stato": "no",
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-19 10:50",
+"aggiornato": "2026-12-19 12:51",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -1391,7 +1391,7 @@
 "archivio/settori": 1353,
 "archivio/profili": 29007,
 "archivio/notizie": 4695,
-"archivio/esiti": 62912,
+"archivio/esiti": 63048,
 "archivio/osservazioni": 26522,
 "archivio/regole": 90,
 "archivio/ombra": 7098,
