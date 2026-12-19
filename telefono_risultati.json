@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-19 21:24",
+"aggiornato": "2026-12-19 22:58",
 "metodi": {
 "short": {
 "vendite": [
@@ -65,7 +65,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 161,
+"scelte": 162,
 "vendite": {
 "soglia": {
 "n": 93,
@@ -143,7 +143,7 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 31,
+"scelte": 32,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -275,7 +275,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 329,
+"scelte": 330,
 "vendite": {
 "soglia": {
 "n": 256,
@@ -353,7 +353,7 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 268,
+"scelte": 269,
 "vendite": {
 "soglia": {
 "n": 214,
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-19 12:51",
+"aggiornato": "2026-12-19 21:57",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -1209,8 +1209,8 @@
 "archivio": {
 "short": {
 "chiuse": {
-"quante": 12140,
-"mediana": -4.48,
+"quante": 12205,
+"mediana": -4.44,
 "in_guadagno_pct": 34
 },
 "aperte": {
@@ -1223,9 +1223,9 @@
 {
 "nome": "Prezzo",
 "gruppo": "titolo",
-"guadagna": 27.38,
-"perde": 19.58,
-"concordi": 78.0,
+"guadagna": 27.36,
+"perde": 19.74,
+"concordi": 77.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
@@ -1233,7 +1233,7 @@
 "nome": "Movimento tipico in valuta",
 "gruppo": "titolo",
 "guadagna": 1.173,
-"perde": 0.875,
+"perde": 0.877,
 "concordi": 68.0,
 "conferma": "si rovescia",
 "solidita": "solida"
@@ -1251,7 +1251,7 @@
 "nome": "Quanto è affidabile il dato",
 "gruppo": "punteggi",
 "guadagna": 0.842,
-"perde": 0.797,
+"perde": 0.798,
 "concordi": 66.0,
 "conferma": "confermata",
 "solidita": "solida"
@@ -1261,7 +1261,7 @@
 "gruppo": "titolo",
 "guadagna": 0.465,
 "perde": 0.35,
-"concordi": 69.0,
+"concordi": 68.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
@@ -1269,7 +1269,7 @@
 "nome": "Quanto viene scambiata al giorno",
 "gruppo": "titolo",
 "guadagna": 118322203.174,
-"perde": 94999808.793,
+"perde": 95175133.345,
 "concordi": 62.0,
 "conferma": "si rovescia",
 "solidita": "solida"
@@ -1277,8 +1277,8 @@
 {
 "nome": "Rimbalzo possibile",
 "gruppo": "titolo",
-"guadagna": 6.421,
-"perde": 4.396,
+"guadagna": 6.459,
+"perde": 4.41,
 "concordi": 61.0,
 "conferma": "confermata",
 "solidita": "solida"
@@ -1287,19 +1287,19 @@
 "nome": "Rischio contro rendimento",
 "gruppo": "titolo",
 "guadagna": 1.42,
-"perde": 1.27,
+"perde": 1.28,
 "concordi": 67.0,
 "conferma": "confermata",
 "solidita": "solida"
 }
 ],
 "avvertenza": "I conteggi sono di OCCASIONI distinte, non di righe: la stessa occasione compare in più scenari e contarla più volte gonfia la fiducia. Sotto le 30 occasioni per lato nessuna differenza è distinguibile dal caso. Guarda anche «in quante giornate» — sessanta casi di un giorno valgono meno di sessanta casi di venti giorni — e la colonna «conferma», che dice se la differenza tiene anche sulla metà pi…",
-"calcolata_il": "2026-12-19 09:09"
+"calcolata_il": "2026-12-19 21:56"
 },
 "long": {
 "chiuse": {
-"quante": 6506,
-"mediana": -3.675,
+"quante": 6546,
+"mediana": -3.645,
 "in_guadagno_pct": 33
 },
 "aperte": {
@@ -1321,7 +1321,7 @@
 {
 "nome": "Quanto viene scambiata al giorno",
 "gruppo": "titolo",
-"guadagna": 204870252.572,
+"guadagna": 205141203.585,
 "perde": 277153284.615,
 "concordi": 72.0,
 "conferma": "confermata",
@@ -1366,8 +1366,8 @@
 {
 "nome": "Prezzo",
 "gruppo": "titolo",
-"guadagna": 36.71,
-"perde": 30.57,
+"guadagna": 36.23,
+"perde": 30.63,
 "concordi": 57.0,
 "conferma": "si rovescia",
 "solidita": "solida"
@@ -1376,25 +1376,25 @@
 "nome": "Movimento tipico in valuta",
 "gruppo": "titolo",
 "guadagna": 1.164,
-"perde": 1.01,
+"perde": 1.009,
 "concordi": 65.0,
 "conferma": "confermata",
 "solidita": "solida"
 }
 ],
 "avvertenza": "I conteggi sono di OCCASIONI distinte, non di righe: la stessa occasione compare in più scenari e contarla più volte gonfia la fiducia. Sotto le 30 occasioni per lato nessuna differenza è distinguibile dal caso. Guarda anche «in quante giornate» — sessanta casi di un giorno valgono meno di sessanta casi di venti giorni — e la colonna «conferma», che dice se la differenza tiene anche sulla metà pi…",
-"calcolata_il": "2026-12-19 09:09"
+"calcolata_il": "2026-12-19 21:56"
 },
 "righe": {
 "archivio/scatti": 26942,
 "archivio/mondo": 123,
 "archivio/settori": 1353,
-"archivio/profili": 29046,
-"archivio/notizie": 4700,
+"archivio/profili": 29053,
+"archivio/notizie": 4702,
 "archivio/esiti": 63048,
 "archivio/osservazioni": 26522,
 "archivio/regole": 90,
-"archivio/ombra": 7100,
+"archivio/ombra": 7102,
 "archivio/metodi_avvii": 15
 }
 },
