@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-18 21:22",
+"aggiornato": "2026-12-19 08:11",
 "metodi": {
 "short": {
 "vendite": [
@@ -65,12 +65,12 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 153,
+"scelte": 161,
 "vendite": {
 "soglia": {
-"n": 82,
+"n": 86,
 "med": -6.45,
-"hit": 27.0,
+"hit": 26.0,
 "eccesso": null
 },
 "7g": {
@@ -80,10 +80,10 @@
 "eccesso": -0.14
 },
 "30g": {
-"n": 82,
+"n": 86,
 "med": -6.45,
-"hit": 26.0,
-"eccesso": -2.54
+"hit": 24.0,
+"eccesso": -3.0
 }
 }
 },
@@ -91,12 +91,12 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 101,
+"scelte": 103,
 "vendite": {
 "soglia": {
-"n": 54,
-"med": -2.3,
-"hit": 33.0,
+"n": 59,
+"med": -2.43,
+"hit": 31.0,
 "eccesso": null
 },
 "7g": {
@@ -106,10 +106,10 @@
 "eccesso": 0.42
 },
 "30g": {
-"n": 54,
-"med": -2.46,
-"hit": 30.0,
-"eccesso": 2.06
+"n": 59,
+"med": -2.5,
+"hit": 27.0,
+"eccesso": 1.59
 }
 }
 },
@@ -117,7 +117,7 @@
 "chiave": "qualita_forza",
 "nome": "Qualità e forza relativa",
 "riferimento": false,
-"scelte": 39,
+"scelte": 40,
 "vendite": {
 "soglia": {
 "n": 35,
@@ -143,7 +143,7 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 13,
+"scelte": 30,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -195,7 +195,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 68,
+"scelte": 73,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -275,12 +275,12 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 321,
+"scelte": 329,
 "vendite": {
 "soglia": {
-"n": 245,
-"med": -2.2,
-"hit": 36.0,
+"n": 249,
+"med": -2.22,
+"hit": 35.0,
 "eccesso": null
 },
 "7g": {
@@ -290,10 +290,10 @@
 "eccesso": -0.09
 },
 "30g": {
-"n": 245,
-"med": -2.22,
+"n": 249,
+"med": -2.32,
 "hit": 35.0,
-"eccesso": 0.77
+"eccesso": 0.58
 }
 }
 },
@@ -301,12 +301,12 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 220,
+"scelte": 222,
 "vendite": {
 "soglia": {
-"n": 168,
-"med": -2.19,
-"hit": 32.0,
+"n": 173,
+"med": -2.2,
+"hit": 31.0,
 "eccesso": null
 },
 "7g": {
@@ -316,10 +316,10 @@
 "eccesso": 0.19
 },
 "30g": {
-"n": 168,
+"n": 173,
 "med": -2.2,
-"hit": 30.0,
-"eccesso": 1.5
+"hit": 29.0,
+"eccesso": 1.29
 }
 }
 },
@@ -327,7 +327,7 @@
 "chiave": "qualita_forza",
 "nome": "Qualità e forza relativa",
 "riferimento": false,
-"scelte": 91,
+"scelte": 92,
 "vendite": {
 "soglia": {
 "n": 87,
@@ -353,12 +353,12 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 250,
+"scelte": 267,
 "vendite": {
 "soglia": {
-"n": 194,
-"med": -1.08,
-"hit": 43.0,
+"n": 198,
+"med": -1.27,
+"hit": 42.0,
 "eccesso": null
 },
 "7g": {
@@ -368,10 +368,10 @@
 "eccesso": 0.35
 },
 "30g": {
-"n": 194,
-"med": -1.18,
-"hit": 42.0,
-"eccesso": 2.06
+"n": 198,
+"med": -1.3,
+"hit": 41.0,
+"eccesso": 1.96
 }
 }
 },
@@ -405,11 +405,11 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 619,
+"scelte": 624,
 "vendite": {
 "soglia": {
-"n": 497,
-"med": -1.91,
+"n": 501,
+"med": -1.94,
 "hit": 43.0,
 "eccesso": null
 },
@@ -420,10 +420,10 @@
 "eccesso": 0.2
 },
 "30g": {
-"n": 497,
-"med": -1.94,
+"n": 501,
+"med": -2.0,
 "hit": 43.0,
-"eccesso": 1.59
+"eccesso": 1.52
 }
 }
 }
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-18 18:20",
+"aggiornato": "2026-12-19 07:11",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -530,7 +530,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 66,
+"scelte": 74,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -539,10 +539,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 36,
-"med": -6.95,
-"hit": 17.0,
-"eccesso": -1.45
+"n": 39,
+"med": -6.71,
+"hit": 15.0,
+"eccesso": -1.07
 },
 "365g": {
 "n": 0,
@@ -556,7 +556,7 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 60,
+"scelte": 61,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -565,10 +565,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 23,
-"med": -3.1,
-"hit": 30.0,
-"eccesso": 4.29
+"n": 25,
+"med": -2.59,
+"hit": 28.0,
+"eccesso": 2.81
 },
 "365g": {
 "n": 0,
@@ -582,7 +582,7 @@
 "chiave": "qualita_forza",
 "nome": "Qualità e forza relativa",
 "riferimento": false,
-"scelte": 93,
+"scelte": 94,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -591,9 +591,9 @@
 "eccesso": null
 },
 "30g": {
-"n": 60,
-"med": -11.66,
-"hit": 22.0,
+"n": 62,
+"med": -11.44,
+"hit": 23.0,
 "eccesso": -6.49
 },
 "365g": {
@@ -634,7 +634,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 50,
+"scelte": 53,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -660,7 +660,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 22,
+"scelte": 25,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -740,7 +740,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 140,
+"scelte": 148,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -749,10 +749,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 109,
-"med": -2.78,
-"hit": 31.0,
-"eccesso": -0.79
+"n": 112,
+"med": -2.69,
+"hit": 30.0,
+"eccesso": -0.65
 },
 "365g": {
 "n": 0,
@@ -766,7 +766,7 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 99,
+"scelte": 100,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -775,9 +775,9 @@
 "eccesso": null
 },
 "30g": {
-"n": 61,
+"n": 63,
 "med": -2.0,
-"hit": 33.0,
+"hit": 32.0,
 "eccesso": 0.81
 },
 "365g": {
@@ -792,7 +792,7 @@
 "chiave": "qualita_forza",
 "nome": "Qualità e forza relativa",
 "riferimento": false,
-"scelte": 183,
+"scelte": 184,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -801,7 +801,7 @@
 "eccesso": null
 },
 "30g": {
-"n": 147,
+"n": 149,
 "med": -4.93,
 "hit": 34.0,
 "eccesso": -2.44
@@ -844,7 +844,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 369,
+"scelte": 372,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -870,7 +870,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 234,
+"scelte": 237,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -879,10 +879,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 193,
-"med": -2.64,
+"n": 195,
+"med": -2.44,
 "hit": 37.0,
-"eccesso": 0.39
+"eccesso": 0.44
 },
 "365g": {
 "n": 0,
@@ -901,11 +901,11 @@
 },
 "vicino_massimi": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 36 occasioni misurate a 30 giorni (ne servono almeno 30) e 8 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 39 occasioni misurate a 30 giorni (ne servono almeno 30) e 8 giornate con entrambi (ne servono 15)."
 },
 "bassa_volatilita": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 23 occasioni misurate a 30 giorni (ne servono almeno 30) e 5 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 25 occasioni misurate a 30 giorni (ne servono almeno 30) e 5 giornate con entrambi (ne servono 15)."
 },
 "qualita_forza": {
 "stato": "no",
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-18 16:49",
+"aggiornato": "2026-12-19 07:11",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -1386,15 +1386,15 @@
 "calcolata_il": "2026-12-18 20:21"
 },
 "righe": {
-"archivio/scatti": 26806,
-"archivio/mondo": 122,
-"archivio/settori": 1342,
-"archivio/profili": 28836,
-"archivio/notizie": 4674,
-"archivio/esiti": 62477,
-"archivio/osservazioni": 26425,
-"archivio/regole": 89,
-"archivio/ombra": 7048,
+"archivio/scatti": 26942,
+"archivio/mondo": 123,
+"archivio/settori": 1353,
+"archivio/profili": 28988,
+"archivio/notizie": 4692,
+"archivio/esiti": 62631,
+"archivio/osservazioni": 26522,
+"archivio/regole": 90,
+"archivio/ombra": 7097,
 "archivio/metodi_avvii": 15
 }
 },
