@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-20 08:10",
+"aggiornato": "2026-12-20 10:02",
 "osservazione": [
 {
 "t": "SMCI",
@@ -7,9 +7,9 @@
 "tipo": "long",
 "giorni": 3,
 "rend": 22.7,
-"conv": 46.0,
-"dconv": -6.0,
-"run": 4,
+"conv": 45.0,
+"dconv": -7.0,
+"run": 5,
 "mancano": 4,
 "affid": "🔴 Bassa"
 },
@@ -120,6 +120,30 @@
 "run": 5,
 "mancano": 4,
 "affid": "🔴 Bassa"
+},
+{
+"t": "XLK",
+"nome": "XLK",
+"tipo": "short",
+"giorni": 3,
+"rend": 9.4,
+"conv": 47.0,
+"dconv": 0.0,
+"run": 1,
+"mancano": 0,
+"affid": "🟢 Alta"
+},
+{
+"t": "HP",
+"nome": "HP",
+"tipo": "short",
+"giorni": 3,
+"rend": 9.2,
+"conv": 49.0,
+"dconv": 0.0,
+"run": 1,
+"mancano": 0,
+"affid": "🟡 Media"
 },
 {
 "t": "MIAX",
@@ -314,18 +338,6 @@
 "affid": "🟡 Media"
 },
 {
-"t": "HP",
-"nome": "HP",
-"tipo": "short",
-"giorni": 2,
-"rend": 6.3,
-"conv": 49.0,
-"dconv": 0.0,
-"run": 1,
-"mancano": 1,
-"affid": "🟡 Media"
-},
-{
 "t": "PBR",
 "nome": "Petroleo Brasileiro SA Petrobras",
 "tipo": "long",
@@ -386,6 +398,30 @@
 "affid": "🟡 Media"
 },
 {
+"t": "VOO",
+"nome": "VOO",
+"tipo": "short",
+"giorni": 3,
+"rend": 5.5,
+"conv": 54.0,
+"dconv": 4.0,
+"run": 2,
+"mancano": 0,
+"affid": "🟢 Alta"
+},
+{
+"t": "VTI",
+"nome": "VTI",
+"tipo": "short",
+"giorni": 3,
+"rend": 5.3,
+"conv": 54.0,
+"dconv": 4.0,
+"run": 2,
+"mancano": 0,
+"affid": "🟢 Alta"
+},
+{
 "t": "BAC",
 "nome": "BAC",
 "tipo": "short",
@@ -398,14 +434,26 @@
 "affid": "🟢 Alta"
 },
 {
+"t": "SPY",
+"nome": "SPY",
+"tipo": "short",
+"giorni": 3,
+"rend": 5.2,
+"conv": 54.0,
+"dconv": 2.0,
+"run": 2,
+"mancano": 0,
+"affid": "🟢 Alta"
+},
+{
 "t": "MU",
 "nome": "Micron Technology, Inc.",
 "tipo": "long",
 "giorni": 3,
 "rend": 5.0,
-"conv": 37.0,
-"dconv": 2.0,
-"run": 5,
+"conv": 36.0,
+"dconv": 1.0,
+"run": 6,
 "mancano": 4,
 "affid": "🔴 Bassa"
 },
@@ -787,8 +835,8 @@
 "tipo": "long",
 "giorni": 3,
 "rend": 2.5,
-"conv": 70.0,
-"dconv": -3.0,
+"conv": 71.0,
+"dconv": -2.0,
 "run": 6,
 "mancano": 4,
 "affid": "🟢 Alta"
@@ -852,18 +900,6 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
-},
-{
-"t": "XLK",
-"nome": "XLK",
-"tipo": "short",
-"giorni": 1,
-"rend": 2.2,
-"conv": 47.0,
-"dconv": 0.0,
-"run": 1,
-"mancano": 2,
-"affid": "🟢 Alta"
 },
 {
 "t": "EIX",
@@ -1044,6 +1080,18 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
+},
+{
+"t": "MTDR",
+"nome": "MTDR",
+"tipo": "short",
+"giorni": 3,
+"rend": 1.5,
+"conv": 67.0,
+"dconv": 1.0,
+"run": 3,
+"mancano": 0,
+"affid": "🟡 Media"
 },
 {
 "t": "AXTI",
@@ -1238,28 +1286,16 @@
 "affid": ""
 },
 {
-"t": "SPY",
-"nome": "SPY",
+"t": "VALE",
+"nome": "VALE",
 "tipo": "short",
-"giorni": 2,
+"giorni": 3,
 "rend": 0.7,
-"conv": 54.0,
-"dconv": 2.0,
-"run": 2,
-"mancano": 1,
-"affid": "🟢 Alta"
-},
-{
-"t": "VOO",
-"nome": "VOO",
-"tipo": "short",
-"giorni": 2,
-"rend": 0.7,
-"conv": 54.0,
-"dconv": 4.0,
-"run": 2,
-"mancano": 1,
-"affid": "🟢 Alta"
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 0,
+"affid": ""
 },
 {
 "t": "XLI",
@@ -1284,18 +1320,6 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
-},
-{
-"t": "VTI",
-"nome": "VTI",
-"tipo": "short",
-"giorni": 2,
-"rend": 0.6,
-"conv": 54.0,
-"dconv": 4.0,
-"run": 2,
-"mancano": 1,
-"affid": "🟢 Alta"
 },
 {
 "t": "ESNT",
@@ -1646,6 +1670,18 @@
 "affid": "🟡 Media"
 },
 {
+"t": "NOG",
+"nome": "NOG",
+"tipo": "short",
+"giorni": 3,
+"rend": -0.1,
+"conv": 65.0,
+"dconv": 4.0,
+"run": 3,
+"mancano": 0,
+"affid": "🟡 Media"
+},
+{
 "t": "AGNC",
 "nome": "AGNC Investment Corp",
 "tipo": "long",
@@ -1704,18 +1740,6 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
-},
-{
-"t": "MUR",
-"nome": "MUR",
-"tipo": "short",
-"giorni": 1,
-"rend": -0.3,
-"conv": 69.0,
-"dconv": 0.0,
-"run": 1,
-"mancano": 2,
-"affid": "🟡 Media"
 },
 {
 "t": "IAG",
@@ -2150,18 +2174,6 @@
 "affid": ""
 },
 {
-"t": "MTDR",
-"nome": "MTDR",
-"tipo": "short",
-"giorni": 1,
-"rend": -1.3,
-"conv": 61.0,
-"dconv": -2.0,
-"run": 2,
-"mancano": 2,
-"affid": "🟡 Media"
-},
-{
 "t": "GPCR",
 "nome": "GPCR",
 "tipo": "short",
@@ -2258,18 +2270,6 @@
 "affid": "🔴 Bassa"
 },
 {
-"t": "VALE",
-"nome": "VALE",
-"tipo": "short",
-"giorni": 1,
-"rend": -1.8,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 2,
-"affid": ""
-},
-{
 "t": "MONC.MI",
 "nome": "MONC.MI",
 "tipo": "short",
@@ -2292,18 +2292,6 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
-},
-{
-"t": "NOG",
-"nome": "NOG",
-"tipo": "short",
-"giorni": 1,
-"rend": -2.1,
-"conv": 56.0,
-"dconv": 0.0,
-"run": 2,
-"mancano": 2,
-"affid": "🟡 Media"
 },
 {
 "t": "RVLV",
@@ -4268,6 +4256,29 @@
 "nota": "🤖 Promossa il 2026-12-18: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.1% e la convenienza (66) regge.",
 "mia_soglia": null,
 "soglia_suggerita": 112.9689
+},
+{
+"t": "MUR",
+"nome": "MUR",
+"tipo": "short",
+"auto": true,
+"aggiunta": "2026-12-20",
+"conv": 82.0,
+"affid": "🟡 Media",
+"salita": 53.0,
+"perdita": 11.0,
+"prezzo": 27.8,
+"ingresso": 27.8,
+"rend": 0.0,
+"dconv": 0.0,
+"bersaglio": 35.7148,
+"stop": 25.3547,
+"uscita": "",
+"incasso": "",
+"avviso": "—",
+"nota": "🤖 Promossa il 2026-12-20: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +3.2% e la convenienza (73) regge.",
+"mia_soglia": null,
+"soglia_suggerita": 32.1578
 }
 ],
 "motivi": {
@@ -4329,15 +4340,27 @@
 "affid": "🔴 Bassa"
 },
 {
-"t": "MUR",
-"nome": "MUR",
+"t": "MTDR",
+"nome": "MTDR",
 "tipo": "short",
-"conv": 69.0,
-"dconv": 0.0,
-"giorni": 1,
-"rend": -0.3,
+"conv": 67.0,
+"dconv": 1.0,
+"giorni": 3,
+"rend": 1.5,
 "salita": 52.0,
 "perdita": 11.0,
+"affid": "🟡 Media"
+},
+{
+"t": "NOG",
+"nome": "NOG",
+"tipo": "short",
+"conv": 65.0,
+"dconv": 4.0,
+"giorni": 3,
+"rend": -0.1,
+"salita": 50.0,
+"perdita": 13.0,
 "affid": "🟡 Media"
 },
 {
@@ -4367,5 +4390,5 @@
 ],
 "portafoglio": [],
 "richieste": [],
-"giro": "2026-12-20 08:10"
+"giro": "2026-12-20 10:02"
 }
