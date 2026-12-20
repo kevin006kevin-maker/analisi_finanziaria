@@ -39893,5 +39893,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:NOG:2026-12-12",
+"ticker": "NOG",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-12-20 09:56",
+"data": "2026-12-20 09:54",
+"prezzo": 19.51,
+"conv": 65,
+"prob_gain": 50,
+"prob_loss": 13,
+"reliab": "🟡 Media",
+"mkt": 1.7489,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 24.0456,
+"media20": 21.707,
+"quattro_atr": 23.0102,
+"meta_caduta": 23.995,
+"bollinger": 24.9042,
+"consigliata": 23.0102
+},
+"stop": 17.7599,
+"atr": 0.8751
 }
 ]
