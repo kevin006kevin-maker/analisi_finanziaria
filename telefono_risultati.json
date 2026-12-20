@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-20 08:10",
+"aggiornato": "2026-12-20 10:02",
 "metodi": {
 "short": {
 "vendite": [
@@ -408,8 +408,8 @@
 "scelte": 627,
 "vendite": {
 "soglia": {
-"n": 511,
-"med": -1.94,
+"n": 512,
+"med": -1.93,
 "hit": 43.0,
 "eccesso": null
 },
@@ -420,7 +420,7 @@
 "eccesso": 0.21
 },
 "30g": {
-"n": 511,
+"n": 512,
 "med": -1.94,
 "hit": 43.0,
 "eccesso": 1.39
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-20 07:09",
+"aggiornato": "2026-12-20 09:01",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -594,7 +594,7 @@
 "n": 66,
 "med": -9.46,
 "hit": 21.0,
-"eccesso": -6.45
+"eccesso": -6.49
 },
 "365g": {
 "n": 0,
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-20 07:09",
+"aggiornato": "2026-12-20 09:01",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -973,7 +973,7 @@
 {
 "chiave": "s2_anticipo",
 "nome": "Appena entra in «In anticipo»",
-"quante": 190,
+"quante": 191,
 "celle": {
 "soglia": {
 "n": 181,
@@ -1023,7 +1023,7 @@
 {
 "chiave": "s4_monitoraggio",
 "nome": "Appena entra in monitoraggio",
-"quante": 185,
+"quante": 186,
 "celle": {
 "soglia": {
 "n": 165,
@@ -1079,7 +1079,7 @@
 },
 {
 "nome": "Appena entra in «In anticipo»",
-"quante": 195,
+"quante": 196,
 "passa": 74.0
 },
 {
@@ -1089,7 +1089,7 @@
 },
 {
 "nome": "Appena entra in monitoraggio",
-"quante": 185,
+"quante": 186,
 "passa": 70.0
 },
 {
@@ -1389,9 +1389,9 @@
 "archivio/scatti": 27091,
 "archivio/mondo": 124,
 "archivio/settori": 1364,
-"archivio/profili": 29201,
-"archivio/notizie": 4722,
-"archivio/esiti": 63209,
+"archivio/profili": 29205,
+"archivio/notizie": 4725,
+"archivio/esiti": 63364,
 "archivio/osservazioni": 26595,
 "archivio/regole": 91,
 "archivio/ombra": 7144,
@@ -1400,21 +1400,37 @@
 },
 "diario": {
 "riepilogo": {
-"righe": 1825,
+"righe": 1827,
 "episodi": 466,
 "per_evento": {
 "ingresso_osservazione": 347,
-"ingresso_anticipo": 256,
+"ingresso_anticipo": 257,
 "fine_osservazione": 341,
 "salita_2pct": 276,
-"promozione": 196,
+"promozione": 197,
 "fine_verifica": 189,
 "uscita": 220
 },
 "dal": "2026-08-21",
-"al": "2026-12-18"
+"al": "2026-12-20"
 },
 "ultimi": [
+{
+"t": "MUR",
+"tipo": "short",
+"evento": "promozione",
+"data": "2026-12-20 09:56",
+"prezzo": 27.8,
+"conv": 82.0
+},
+{
+"t": "NOG",
+"tipo": "short",
+"evento": "ingresso_anticipo",
+"data": "2026-12-20 09:54",
+"prezzo": 19.51,
+"conv": 65.0
+},
 {
 "t": "MRP",
 "tipo": "short",
@@ -1718,22 +1734,6 @@
 "data": "2026-12-16 09:01",
 "prezzo": 27.17,
 "conv": null
-},
-{
-"t": "HBAN",
-"tipo": "short",
-"evento": "fine_osservazione",
-"data": "2026-12-16 09:01",
-"prezzo": 12.83,
-"conv": 81.0
-},
-{
-"t": "DEMAX",
-"tipo": "short",
-"evento": "ingresso_anticipo",
-"data": "2026-12-16 09:01",
-"prezzo": 28.15,
-"conv": 68.0
 }
 ]
 }
