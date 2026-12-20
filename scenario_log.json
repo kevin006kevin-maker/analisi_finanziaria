@@ -26824,5 +26824,62 @@
 "mkt": null
 }
 }
+},
+{
+"ticker": "MUR",
+"kind": "short",
+"date": "2026-12-20",
+"promo_price": 27.8,
+"obs_price": 27.44,
+"obs_date": "2026-12-12",
+"pre_price": 27.44,
+"pre_date": "2026-12-14",
+"conf_price": null,
+"conf_date": null,
+"target": 35.7148,
+"stop": 25.3547,
+"reliab": "🟡 Media",
+"prob_gain": 53,
+"prob_loss": 11,
+"conv": 82,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-12 10:28",
+"prezzo": 27.44,
+"conv": 74,
+"prob_gain": 59,
+"prob_loss": 6,
+"reliab": "🟡 Media",
+"mkt": -6.931
+},
+"anticipo": {
+"data": "2026-12-14",
+"prezzo": 27.44,
+"conv": 75,
+"prob_gain": 59,
+"prob_loss": 6,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-20 09:56",
+"prezzo": 27.8,
+"conv": 82,
+"prob_gain": 53,
+"prob_loss": 11,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
