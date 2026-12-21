@@ -11161,5 +11161,89 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:PIPR:2026-09-30",
+"ticker": "PIPR",
+"kind": "short",
+"evento": "salita_2pct",
+"scritto_il": "2026-09-30 19:16",
+"data": "2026-09-30 19:02",
+"prezzo": 66.18,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null,
+"fonte": "osservazione",
+"note": "prezzo salito di almeno il 2% da 64.72",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
+},
+{
+"episodio": "short:LQDA:2026-09-30",
+"ticker": "LQDA",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-09-30 23:25",
+"data": "2026-09-30 23:25",
+"prezzo": 30.26,
+"conv": 77,
+"prob_gain": 62,
+"prob_loss": 12,
+"reliab": "🔴 Bassa",
+"mkt": 0.2895,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 74.3638,
+"media20": 66.4835,
+"quattro_atr": 55.7886,
+"meta_caduta": 60.645,
+"bollinger": 83.9576,
+"consigliata": 55.7886
+},
+"stop": 17.4957,
+"atr": 6.3821,
+"res": {
+"7g": -16.62,
+"30g": 50.69,
+"soglia": 50.69
+},
+"res_soglia": {
+"media50": {
+"ret": 50.69,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 50.69,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 50.69,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 50.69,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 50.69,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 50.69,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
