@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:NXH:2026-09-18",
-"ticker": "NXH",
-"kind": "short",
-"evento": "ingresso_anticipo",
-"scritto_il": "2026-09-30 19:12",
-"data": "2026-09-30 19:01",
-"prezzo": 3.0,
-"conv": 65,
-"prob_gain": 47,
-"prob_loss": 21,
-"reliab": "🔴 Bassa",
-"mkt": 1.0504,
-"fonte": "osservazione",
-"note": "pre-segnale diventato solido",
-"dovuto_il": null,
-"soglie": {
-"media50": 4.1074,
-"media20": 3.484,
-"quattro_atr": 3.8579,
-"meta_caduta": 4.28,
-"bollinger": 4.0554,
-"consigliata": 3.8579
-},
-"stop": 2.571,
-"atr": 0.2145,
-"res": {
-"7g": -41.17,
-"30g": -49.33,
-"soglia": -49.33
-},
-"res_soglia": {
-"media50": {
-"ret": -49.33,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -49.33,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -49.33,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -49.33,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -49.33,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -49.33,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:QURE:2026-09-29",
 "ticker": "QURE",
 "kind": "short",
@@ -39859,5 +39795,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:BAC:2026-12-16",
+"ticker": "BAC",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-12-21 08:05",
+"data": "2026-12-19 08:02",
+"prezzo": 46.56,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-12-21",
+"soglie": {
+"media50": 49.2374,
+"media20": 46.8785,
+"quattro_atr": 51.1213,
+"meta_caduta": 51.63,
+"bollinger": 49.9823,
+"consigliata": 49.2374
+},
+"stop": 44.2793,
+"atr": 1.1403
 }
 ]
