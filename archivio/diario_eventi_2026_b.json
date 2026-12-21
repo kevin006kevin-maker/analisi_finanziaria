@@ -10929,5 +10929,69 @@
 "giorni": 23
 }
 }
+},
+{
+"episodio": "short:MTG:2026-09-30",
+"ticker": "MTG",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-09-30 19:01",
+"data": "2026-09-30 19:01",
+"prezzo": 26.74,
+"conv": 75,
+"prob_gain": 60,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": 1.0504,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 30.2408,
+"media20": 29.743,
+"quattro_atr": 29.5451,
+"meta_caduta": 29.105,
+"bollinger": 32.1813,
+"consigliata": 29.5451
+},
+"stop": 25.3374,
+"atr": 0.7013,
+"res": {
+"7g": 1.21,
+"30g": 6.84,
+"soglia": 6.84
+},
+"res_soglia": {
+"media50": {
+"ret": 6.84,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 6.84,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 6.84,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 6.84,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 6.84,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 6.84,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
