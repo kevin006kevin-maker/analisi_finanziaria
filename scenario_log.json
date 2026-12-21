@@ -26881,5 +26881,62 @@
 }
 },
 "res": {}
+},
+{
+"ticker": "BAC",
+"kind": "short",
+"date": "2026-12-21",
+"promo_price": 46.7099,
+"obs_price": 44.26,
+"obs_date": "2026-12-16",
+"pre_price": null,
+"pre_date": null,
+"conf_price": null,
+"conf_date": null,
+"target": 49.0852,
+"stop": 44.5579,
+"reliab": "🟢 Alta",
+"prob_gain": 50,
+"prob_loss": 1,
+"conv": 71,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-16 09:01",
+"prezzo": 44.26,
+"conv": 71,
+"prob_gain": 52,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": -7.6318
+},
+"anticipo": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-21 15:36",
+"prezzo": 46.7099,
+"conv": 71,
+"prob_gain": 50,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
