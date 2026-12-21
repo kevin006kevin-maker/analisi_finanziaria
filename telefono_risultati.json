@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-21 15:44",
+"aggiornato": "2026-12-21 17:43",
 "metodi": {
 "short": {
 "vendite": [
@@ -1389,8 +1389,8 @@
 "archivio/scatti": 27326,
 "archivio/mondo": 125,
 "archivio/settori": 1375,
-"archivio/profili": 29487,
-"archivio/notizie": 4758,
+"archivio/profili": 29515,
+"archivio/notizie": 4759,
 "archivio/esiti": 64093,
 "archivio/osservazioni": 26818,
 "archivio/regole": 92,
@@ -1400,13 +1400,13 @@
 },
 "diario": {
 "riepilogo": {
-"righe": 1833,
+"righe": 1834,
 "episodi": 466,
 "per_evento": {
 "ingresso_osservazione": 347,
 "ingresso_anticipo": 257,
 "fine_osservazione": 343,
-"salita_2pct": 276,
+"salita_2pct": 277,
 "promozione": 199,
 "fine_verifica": 189,
 "uscita": 222
@@ -1415,6 +1415,14 @@
 "al": "2026-12-21"
 },
 "ultimi": [
+{
+"t": "MTDR",
+"tipo": "short",
+"evento": "salita_2pct",
+"data": "2026-12-21 17:38",
+"prezzo": 43.8,
+"conv": 79.0
+},
 {
 "t": "MTDR",
 "tipo": "short",
@@ -1726,14 +1734,6 @@
 "data": "2026-12-17 08:11",
 "prezzo": 55.85,
 "conv": 61.0
-},
-{
-"t": "GHC",
-"tipo": "short",
-"evento": "ingresso_osservazione",
-"data": "2026-12-17 08:11",
-"prezzo": 1072.11,
-"conv": 72.0
 }
 ]
 }
