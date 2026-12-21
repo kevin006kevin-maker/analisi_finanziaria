@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-21 19:10",
+"aggiornato": "2026-12-21 21:12",
 "metodi": {
 "short": {
 "vendite": [
@@ -1209,8 +1209,8 @@
 "archivio": {
 "short": {
 "chiuse": {
-"quante": 12349,
-"mediana": -4.32,
+"quante": 12395,
+"mediana": -4.27,
 "in_guadagno_pct": 35
 },
 "aperte": {
@@ -1223,8 +1223,8 @@
 {
 "nome": "Movimento tipico in valuta",
 "gruppo": "titolo",
-"guadagna": 1.181,
-"perde": 0.874,
+"guadagna": 1.184,
+"perde": 0.873,
 "concordi": 68.0,
 "conferma": "confermata",
 "solidita": "solida"
@@ -1232,8 +1232,8 @@
 {
 "nome": "Prezzo",
 "gruppo": "titolo",
-"guadagna": 27.43,
-"perde": 19.584,
+"guadagna": 27.51,
+"perde": 19.647,
 "concordi": 78.0,
 "conferma": "confermata",
 "solidita": "solida"
@@ -1268,7 +1268,7 @@
 {
 "nome": "Quanto viene scambiata al giorno",
 "gruppo": "titolo",
-"guadagna": 119490999.323,
+"guadagna": 119856322.07,
 "perde": 94816699.438,
 "concordi": 63.0,
 "conferma": "si rovescia",
@@ -1277,8 +1277,8 @@
 {
 "nome": "Rimbalzo possibile",
 "gruppo": "titolo",
-"guadagna": 6.608,
-"perde": 4.425,
+"guadagna": 6.634,
+"perde": 4.435,
 "concordi": 62.0,
 "conferma": "confermata",
 "solidita": "solida"
@@ -1286,7 +1286,7 @@
 {
 "nome": "Rischio contro rendimento",
 "gruppo": "titolo",
-"guadagna": 1.43,
+"guadagna": 1.44,
 "perde": 1.28,
 "concordi": 67.0,
 "conferma": "confermata",
@@ -1294,12 +1294,12 @@
 }
 ],
 "avvertenza": "I conteggi sono di OCCASIONI distinte, non di righe: la stessa occasione compare in più scenari e contarla più volte gonfia la fiducia. Sotto le 30 occasioni per lato nessuna differenza è distinguibile dal caso. Guarda anche «in quante giornate» — sessanta casi di un giorno valgono meno di sessanta casi di venti giorni — e la colonna «conferma», che dice se la differenza tiene anche sulla metà pi…",
-"calcolata_il": "2026-12-21 07:07"
+"calcolata_il": "2026-12-21 20:10"
 },
 "long": {
 "chiuse": {
-"quante": 6660,
-"mediana": -3.505,
+"quante": 6701,
+"mediana": -3.46,
 "in_guadagno_pct": 33
 },
 "aperte": {
@@ -1321,9 +1321,18 @@
 {
 "nome": "Quanto viene scambiata al giorno",
 "gruppo": "titolo",
-"guadagna": 205085145.571,
-"perde": 274877761.885,
-"concordi": 71.0,
+"guadagna": 205979697.681,
+"perde": 274849389.288,
+"concordi": 70.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Rispetto alla sua media storica",
+"gruppo": "titolo",
+"guadagna": 0.22,
+"perde": 0.56,
+"concordi": 82.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
@@ -1331,19 +1340,10 @@
 "nome": "Copertura del dividendo",
 "gruppo": "titolo",
 "guadagna": 2.795,
-"perde": 3.75,
+"perde": 3.755,
 "concordi": 65.0,
 "conferma": "confermata",
 "solidita": "indicativa"
-},
-{
-"nome": "Rispetto alla sua media storica",
-"gruppo": "titolo",
-"guadagna": 0.27,
-"perde": 0.56,
-"concordi": 82.0,
-"conferma": "confermata",
-"solidita": "solida"
 },
 {
 "nome": "Rendimento contro rischio",
@@ -1357,40 +1357,40 @@
 {
 "nome": "Qualità della salita",
 "gruppo": "titolo",
-"guadagna": 0.455,
+"guadagna": 0.445,
 "perde": 0.69,
 "concordi": 67.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
 {
-"nome": "Movimento tipico in valuta",
+"nome": "Quanto è scesa dai massimi",
 "gruppo": "titolo",
-"guadagna": 1.172,
-"perde": 1.008,
-"concordi": 66.0,
+"guadagna": -18.907,
+"perde": -15.63,
+"concordi": 69.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
 {
-"nome": "Prezzo",
+"nome": "Movimento tipico in valuta",
 "gruppo": "titolo",
-"guadagna": 36.065,
-"perde": 30.39,
-"concordi": 56.0,
-"conferma": "si rovescia",
+"guadagna": 1.173,
+"perde": 1.008,
+"concordi": 66.0,
+"conferma": "confermata",
 "solidita": "solida"
 }
 ],
 "avvertenza": "I conteggi sono di OCCASIONI distinte, non di righe: la stessa occasione compare in più scenari e contarla più volte gonfia la fiducia. Sotto le 30 occasioni per lato nessuna differenza è distinguibile dal caso. Guarda anche «in quante giornate» — sessanta casi di un giorno valgono meno di sessanta casi di venti giorni — e la colonna «conferma», che dice se la differenza tiene anche sulla metà pi…",
-"calcolata_il": "2026-12-21 07:07"
+"calcolata_il": "2026-12-21 20:10"
 },
 "righe": {
 "archivio/scatti": 27326,
 "archivio/mondo": 125,
 "archivio/settori": 1375,
-"archivio/profili": 29527,
-"archivio/notizie": 4760,
+"archivio/profili": 29573,
+"archivio/notizie": 4762,
 "archivio/esiti": 64093,
 "archivio/osservazioni": 26818,
 "archivio/regole": 92,
