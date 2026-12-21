@@ -11501,5 +11501,712 @@
 "giorni": null
 }
 }
+},
+{
+"episodio": "short:NESR:2026-09-29",
+"ticker": "NESR",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-10-01 02:52",
+"data": "2026-10-01 02:49",
+"prezzo": 26.49,
+"conv": 81,
+"prob_gain": 58,
+"prob_loss": 9,
+"reliab": "🟡 Media",
+"mkt": 0.263,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 31.9171,
+"media20": 32.792,
+"quattro_atr": 33.027,
+"meta_caduta": 31.4,
+"bollinger": 36.7139,
+"consigliata": 31.9171
+},
+"stop": 23.2215,
+"atr": 1.6343,
+"res": {
+"7g": -10.44,
+"30g": -20.2,
+"soglia": -20.2
+},
+"res_soglia": {
+"media50": {
+"ret": -20.2,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -20.2,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -20.2,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -20.2,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -20.2,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -20.2,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:AIR:2026-09-29",
+"ticker": "AIR",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-10-01 02:52",
+"data": "2026-10-01 02:49",
+"prezzo": 106.75,
+"conv": 78,
+"prob_gain": 54,
+"prob_loss": 7,
+"reliab": "🟡 Media",
+"mkt": 0.263,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 131.7176,
+"media20": 119.7965,
+"quattro_atr": 130.2149,
+"meta_caduta": 130.23,
+"bollinger": 131.6596,
+"consigliata": 130.2149
+},
+"stop": 95.0176,
+"atr": 5.8662,
+"res": {
+"7g": -5.92,
+"30g": -0.62,
+"soglia": -0.62
+},
+"res_soglia": {
+"media50": {
+"ret": -0.62,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -0.62,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -0.62,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -0.62,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -0.62,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -0.62,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:LQDA:2026-09-30",
+"ticker": "LQDA",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-10-01 02:52",
+"data": "2026-09-30 23:25",
+"prezzo": 30.26,
+"conv": 77,
+"prob_gain": 62,
+"prob_loss": 12,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 75.3764,
+"media20": 68.316,
+"quattro_atr": 44.8077,
+"meta_caduta": 60.645,
+"bollinger": 72.1893,
+"consigliata": 44.8077
+},
+"stop": 22.9861,
+"atr": 3.6369,
+"res": {
+"7g": -16.62,
+"30g": 50.69,
+"soglia": 48.08
+},
+"soglie_contaminate": {
+"media50": 75.3764,
+"media20": 68.316,
+"quattro_atr": 44.8077,
+"meta_caduta": 60.645,
+"bollinger": 72.1893,
+"consigliata": 44.8077
+},
+"soglie_ricalcolate_il": "2026-10-01 02:57",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 1,
+"res_soglia": {
+"media50": {
+"ret": 50.69,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 50.69,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 48.08,
+"toccato": true,
+"giorni": 27
+},
+"meta_caduta": {
+"ret": 50.69,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 50.69,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 48.08,
+"toccato": true,
+"giorni": 27
+}
+}
+},
+{
+"episodio": "short:PIPR:2026-09-30",
+"ticker": "PIPR",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-10-01 02:52",
+"data": "2026-10-01 02:49",
+"prezzo": 64.72,
+"conv": 77,
+"prob_gain": 55,
+"prob_loss": 3,
+"reliab": "🟡 Media",
+"mkt": 0.263,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 74.7824,
+"media20": 73.6805,
+"quattro_atr": 74.9424,
+"meta_caduta": 71.57,
+"bollinger": 79.7462,
+"consigliata": 74.7824
+},
+"stop": 59.6088,
+"atr": 2.5556,
+"res": {
+"7g": -1.41,
+"30g": 4.49,
+"soglia": 4.49
+},
+"res_soglia": {
+"media50": {
+"ret": 4.49,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 4.49,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 4.49,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 4.49,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 4.49,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 4.49,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:DKNG:2026-09-30",
+"ticker": "DKNG",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-10-01 02:52",
+"data": "2026-10-01 02:49",
+"prezzo": 19.59,
+"conv": 71,
+"prob_gain": 52,
+"prob_loss": 10,
+"reliab": "🟡 Media",
+"mkt": 0.263,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 23.7964,
+"media20": 22.9465,
+"quattro_atr": 24.4278,
+"meta_caduta": 23.38,
+"bollinger": 25.9558,
+"consigliata": 23.7964
+},
+"stop": 17.1711,
+"atr": 1.2095,
+"res": {
+"7g": 0.48,
+"30g": 11.97,
+"soglia": 11.97
+},
+"res_soglia": {
+"media50": {
+"ret": 11.97,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 11.97,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 11.97,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 11.97,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 11.97,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 11.97,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:IWM:2026-09-28",
+"ticker": "IWM",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-10-01 02:53",
+"data": "2026-10-01 02:49",
+"prezzo": 279.01,
+"conv": 67,
+"prob_gain": 50,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": 0.263,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 293.4564,
+"media20": 287.0775,
+"quattro_atr": 293.0051,
+"meta_caduta": 292.05,
+"bollinger": 297.389,
+"consigliata": 293.0051
+},
+"stop": 272.0124,
+"atr": 3.4988,
+"res": {
+"7g": -1.05,
+"30g": 0.29,
+"soglia": 0.29
+},
+"res_soglia": {
+"media50": {
+"ret": 0.29,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 0.29,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 0.29,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 0.29,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 0.29,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 0.29,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:STLAM.MI:2026-09-18",
+"ticker": "STLAM.MI",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-10-01 02:53",
+"data": "2026-10-01 02:49",
+"prezzo": 3.9065,
+"conv": 65,
+"prob_gain": 46,
+"prob_loss": 13,
+"reliab": "🟡 Media",
+"mkt": 0.263,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 4.6175,
+"media20": 4.39,
+"quattro_atr": 4.5849,
+"meta_caduta": 4.5978,
+"bollinger": 4.9532,
+"consigliata": 4.5849
+},
+"stop": 3.5673,
+"atr": 0.1696,
+"res": {
+"7g": 2.24,
+"30g": 5.4,
+"soglia": 5.4
+},
+"res_soglia": {
+"media50": {
+"ret": 5.4,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 5.4,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 5.4,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 5.4,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 5.4,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 5.4,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:ITG:2026-09-28",
+"ticker": "ITG",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-10-01 02:53",
+"data": "2026-10-01 02:53",
+"prezzo": 8.16,
+"conv": 70,
+"prob_gain": 84,
+"prob_loss": 7,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 12.4102,
+"media20": 11.841,
+"quattro_atr": 12.7875,
+"meta_caduta": 11.26,
+"bollinger": 15.4408,
+"consigliata": 12.4102
+},
+"stop": 5.8462,
+"atr": 1.1569,
+"res": {
+"7g": -8.15,
+"30g": -25.0,
+"soglia": -25.0
+},
+"res_soglia": {
+"media50": {
+"ret": -25.0,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -25.0,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -25.0,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -25.0,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -25.0,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -25.0,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:ACET:2026-09-28",
+"ticker": "ACET",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-10-01 02:53",
+"data": "2026-10-01 02:53",
+"prezzo": 6.83,
+"conv": 67,
+"prob_gain": 55,
+"prob_loss": 16,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 8.7652,
+"media20": 8.917,
+"quattro_atr": 9.9441,
+"meta_caduta": 8.28,
+"bollinger": 10.7074,
+"consigliata": 8.7652
+},
+"stop": 5.2729,
+"atr": 0.7785,
+"res": {
+"7g": -13.03,
+"30g": -52.04,
+"soglia": -52.04
+},
+"res_soglia": {
+"media50": {
+"ret": -52.04,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -52.04,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -52.04,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -52.04,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -52.04,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -52.04,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:SOC:2026-10-01",
+"ticker": "SOC",
+"kind": "short",
+"evento": "uscita",
+"scritto_il": "2026-10-01 02:54",
+"data": "2026-10-01 02:54",
+"prezzo": 3.4,
+"conv": 67,
+"prob_gain": 55,
+"prob_loss": 32,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "in perdita da 62 giorni di Borsa: valuta l'uscita",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
+},
+{
+"episodio": "short:ACI:2026-10-01",
+"ticker": "ACI",
+"kind": "short",
+"evento": "uscita",
+"scritto_il": "2026-10-01 02:55",
+"data": "2026-10-01 02:55",
+"prezzo": 11.64,
+"conv": 77,
+"prob_gain": 57,
+"prob_loss": 7,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "in perdita da 46 giorni di Borsa: valuta l'uscita",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
+},
+{
+"episodio": "short:LKQ:2026-10-01",
+"ticker": "LKQ",
+"kind": "short",
+"evento": "uscita",
+"scritto_il": "2026-10-01 02:55",
+"data": "2026-10-01 02:55",
+"prezzo": 23.11,
+"conv": 75,
+"prob_gain": 56,
+"prob_loss": 3,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "in perdita da 41 giorni di Borsa: valuta l'uscita",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
+},
+{
+"episodio": "short:VISN:2026-08-29",
+"ticker": "VISN",
+"kind": "short",
+"evento": "uscita",
+"scritto_il": "2026-10-01 02:55",
+"data": "2026-10-01 02:55",
+"prezzo": 5.94,
+"conv": 74,
+"prob_gain": 75,
+"prob_loss": 16,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "in perdita da 20 giorni di Borsa: valuta l'uscita",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
+},
+{
+"episodio": "short:TBBK:2026-09-09",
+"ticker": "TBBK",
+"kind": "short",
+"evento": "uscita",
+"scritto_il": "2026-10-01 02:55",
+"data": "2026-10-01 02:55",
+"prezzo": 48.56,
+"conv": 79,
+"prob_gain": 51,
+"prob_loss": 16,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "in perdita da 13 giorni di Borsa: valuta l'uscita",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
+},
+{
+"episodio": "short:LDO.MI:2026-09-09",
+"ticker": "LDO.MI",
+"kind": "short",
+"evento": "uscita",
+"scritto_il": "2026-10-01 02:55",
+"data": "2026-10-01 02:55",
+"prezzo": 49.185,
+"conv": 71,
+"prob_gain": 48,
+"prob_loss": 5,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "in perdita da 11 giorni di Borsa: valuta l'uscita",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
 }
 ]
