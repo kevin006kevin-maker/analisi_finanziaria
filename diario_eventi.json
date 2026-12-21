@@ -1,197 +1,5 @@
 [
 {
-"episodio": "short:BBOT:2026-09-09",
-"ticker": "BBOT",
-"kind": "short",
-"evento": "promozione",
-"scritto_il": "2026-09-30 23:27",
-"data": "2026-09-30 23:27",
-"prezzo": 4.1,
-"conv": 74,
-"prob_gain": 61,
-"prob_loss": 15,
-"reliab": "🔴 Bassa",
-"mkt": null,
-"fonte": "promozione",
-"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
-"dovuto_il": null,
-"soglie": {
-"media50": 7.57,
-"media20": 5.5227,
-"quattro_atr": 5.7927,
-"meta_caduta": 6.85,
-"bollinger": 9.2379,
-"consigliata": 5.7927
-},
-"stop": 3.2537,
-"atr": 0.4232,
-"res": {
-"7g": -14.15,
-"30g": -34.88,
-"soglia": -34.88
-},
-"res_soglia": {
-"media50": {
-"ret": -34.88,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -34.88,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -34.88,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -34.88,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -34.88,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -34.88,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
-"episodio": "short:RSI:2026-09-19",
-"ticker": "RSI",
-"kind": "short",
-"evento": "promozione",
-"scritto_il": "2026-09-30 23:28",
-"data": "2026-09-30 23:28",
-"prezzo": 20.33,
-"conv": 77,
-"prob_gain": 57,
-"prob_loss": 13,
-"reliab": "🟡 Media",
-"mkt": null,
-"fonte": "promozione",
-"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
-"dovuto_il": null,
-"soglie": {
-"media50": 25.6552,
-"media20": 23.759,
-"quattro_atr": 25.1113,
-"meta_caduta": 27.425,
-"bollinger": 29.8419,
-"consigliata": 25.1113
-},
-"stop": 17.9393,
-"atr": 1.1953,
-"res": {
-"7g": -0.49,
-"30g": -37.31,
-"soglia": -37.31
-},
-"res_soglia": {
-"media50": {
-"ret": -37.31,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -37.31,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -37.31,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -37.31,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -37.31,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -37.31,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
-"episodio": "short:ESNT:2026-10-01",
-"ticker": "ESNT",
-"kind": "short",
-"evento": "ingresso_osservazione",
-"scritto_il": "2026-10-01 02:49",
-"data": "2026-10-01 02:49",
-"prezzo": 63.24,
-"conv": 70,
-"prob_gain": 57,
-"prob_loss": 1,
-"reliab": "🟢 Alta",
-"mkt": 0.263,
-"fonte": "osservazione",
-"note": null,
-"dovuto_il": null,
-"soglie": {
-"media50": 67.403,
-"media20": 67.0605,
-"quattro_atr": 68.3752,
-"meta_caduta": 66.435,
-"bollinger": 71.15,
-"consigliata": 67.403
-},
-"stop": 60.6724,
-"atr": 1.2838,
-"res": {
-"7g": -1.49,
-"30g": 7.6,
-"soglia": 6.58
-},
-"res_soglia": {
-"media50": {
-"ret": 6.58,
-"toccato": true,
-"giorni": 28
-},
-"media20": {
-"ret": 6.04,
-"toccato": true,
-"giorni": 28
-},
-"quattro_atr": {
-"ret": 7.6,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 5.05,
-"toccato": true,
-"giorni": 22
-},
-"bollinger": {
-"ret": 7.6,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": 6.58,
-"toccato": true,
-"giorni": 28
-}
-}
-},
-{
 "episodio": "short:COUR:2026-10-01",
 "ticker": "COUR",
 "kind": "short",
@@ -39788,5 +39596,32 @@
 "taglio_corretto": true,
 "soglie_ritardo_giorni": 2,
 "res": {}
+},
+{
+"episodio": "short:BAC:2026-12-16",
+"ticker": "BAC",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-12-21 15:36",
+"data": "2026-12-21 15:36",
+"prezzo": 46.7099,
+"conv": 71,
+"prob_gain": 50,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 49.0852,
+"media20": 46.862,
+"quattro_atr": 51.014,
+"meta_caduta": 51.09,
+"bollinger": 49.9657,
+"consigliata": 49.0852
+},
+"stop": 44.5579,
+"atr": 1.076
 }
 ]
