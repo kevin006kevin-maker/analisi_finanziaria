@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-21 17:43",
+"aggiornato": "2026-12-21 19:10",
 "metodi": {
 "short": {
 "vendite": [
@@ -1389,8 +1389,8 @@
 "archivio/scatti": 27326,
 "archivio/mondo": 125,
 "archivio/settori": 1375,
-"archivio/profili": 29515,
-"archivio/notizie": 4759,
+"archivio/profili": 29527,
+"archivio/notizie": 4760,
 "archivio/esiti": 64093,
 "archivio/osservazioni": 26818,
 "archivio/regole": 92,
@@ -1400,13 +1400,13 @@
 },
 "diario": {
 "riepilogo": {
-"righe": 1834,
+"righe": 1836,
 "episodi": 466,
 "per_evento": {
 "ingresso_osservazione": 347,
 "ingresso_anticipo": 257,
 "fine_osservazione": 343,
-"salita_2pct": 277,
+"salita_2pct": 279,
 "promozione": 199,
 "fine_verifica": 189,
 "uscita": 222
@@ -1415,6 +1415,22 @@
 "al": "2026-12-21"
 },
 "ultimi": [
+{
+"t": "NOG",
+"tipo": "short",
+"evento": "salita_2pct",
+"data": "2026-12-21 19:03",
+"prezzo": 20.03,
+"conv": 61.0
+},
+{
+"t": "MUR",
+"tipo": "short",
+"evento": "salita_2pct",
+"data": "2026-12-21 19:05",
+"prezzo": 28.21,
+"conv": 81.0
+},
 {
 "t": "MTDR",
 "tipo": "short",
@@ -1718,22 +1734,6 @@
 "data": "2026-12-17 08:17",
 "prezzo": 210.9,
 "conv": 79.0
-},
-{
-"t": "BAMI.MI",
-"tipo": "short",
-"evento": "uscita",
-"data": "2026-12-17 08:17",
-"prezzo": 13.45,
-"conv": 70.0
-},
-{
-"t": "EEM",
-"tipo": "short",
-"evento": "ingresso_osservazione",
-"data": "2026-12-17 08:11",
-"prezzo": 55.85,
-"conv": 61.0
 }
 ]
 }
