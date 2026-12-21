@@ -11057,5 +11057,69 @@
 "giorni": null
 }
 }
+},
+{
+"episodio": "short:NXH:2026-09-18",
+"ticker": "NXH",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-09-30 19:12",
+"data": "2026-09-30 19:01",
+"prezzo": 3.0,
+"conv": 65,
+"prob_gain": 47,
+"prob_loss": 21,
+"reliab": "🔴 Bassa",
+"mkt": 1.0504,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 4.1074,
+"media20": 3.484,
+"quattro_atr": 3.8579,
+"meta_caduta": 4.28,
+"bollinger": 4.0554,
+"consigliata": 3.8579
+},
+"stop": 2.571,
+"atr": 0.2145,
+"res": {
+"7g": -41.17,
+"30g": -49.33,
+"soglia": -49.33
+},
+"res_soglia": {
+"media50": {
+"ret": -49.33,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -49.33,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -49.33,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -49.33,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -49.33,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -49.33,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
