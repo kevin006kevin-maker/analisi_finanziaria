@@ -1,10 +1,10 @@
 {
-"aggiornato": "2026-12-21 08:09",
+"aggiornato": "2026-12-21 10:06",
 "short": [
 {
 "t": "MRP",
 "nome": "MRP",
-"conv": 76.0,
+"conv": 72.0,
 "prezzo": 22.26,
 "dal_max": -30.5,
 "perf": -10.4,
@@ -16,9 +16,37 @@
 "stato": "seguita"
 },
 {
+"t": "MUR",
+"nome": "MUR",
+"conv": 71.0,
+"prezzo": 27.8,
+"dal_max": -37.3,
+"perf": -13.6,
+"salita": 53.0,
+"perdita": 11.0,
+"affid": "🟡 Media",
+"settore": "",
+"perche": "molto ipervenduto (RSI 29): dopo cali forti spesso arriva un rimbalzo · sceso 37% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 1.8× la media (ripartenz…",
+"stato": "seguita"
+},
+{
+"t": "HBAN",
+"nome": "HBAN",
+"conv": 70.0,
+"prezzo": 13.23,
+"dal_max": -31.3,
+"perf": -10.1,
+"salita": 51.0,
+"perdita": 3.0,
+"affid": "🟢 Alta",
+"settore": "",
+"perche": "ipervenduto (RSI 35) · sceso 31% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 1.5× la media (ripartenza con scambi sopra la norma) · rapporto rischio/r…",
+"stato": "seguita"
+},
+{
 "t": "EFA",
 "nome": "EFA",
-"conv": 68.0,
+"conv": 66.0,
 "prezzo": 97.66,
 "dal_max": -10.2,
 "perf": -1.1,
@@ -30,9 +58,23 @@
 "stato": "seguita"
 },
 {
+"t": "MTDR",
+"nome": "MTDR",
+"conv": 65.0,
+"prezzo": 43.35,
+"dal_max": -33.8,
+"perf": -12.2,
+"salita": 52.0,
+"perdita": 11.0,
+"affid": "🟡 Media",
+"settore": "",
+"perche": "ipervenduto (RSI 33) · sceso 34% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 2.4× la media (ripartenza con scambi sopra la norma) · rapporto rischio/r…",
+"stato": "in osservazione"
+},
+{
 "t": "NVDA",
 "nome": "NVDA",
-"conv": 65.0,
+"conv": 62.0,
 "prezzo": 141.22,
 "dal_max": -41.0,
 "perf": -3.3,
@@ -44,18 +86,18 @@
 "stato": "seguita"
 },
 {
-"t": "UCG.MI",
-"nome": "UCG.MI",
-"conv": 51.0,
-"prezzo": 79.22,
-"dal_max": -8.0,
-"perf": 1.2,
-"salita": 53.0,
-"perdita": 3.0,
-"affid": "🟢 Alta",
+"t": "NOG",
+"nome": "NOG",
+"conv": 62.0,
+"prezzo": 19.51,
+"dal_max": -36.7,
+"perf": -16.2,
+"salita": 50.0,
+"perdita": 13.0,
+"affid": "🟡 Media",
 "settore": "",
-"perche": "RSI 53 (zona bassa) · sceso 8% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 1.6× la media (ripartenza con scambi sopra la norma) · trend di fondo ancor…",
-"stato": "seguita"
+"perche": "ipervenduto (RSI 31) · sceso 37% dai massimi dell'anno · ⏳ ancora in calo: nessuna conferma di rimbalzo · rapporto rischio/rendimento ~2.6 · ⚠️ trend di fondo debole (più rischioso)",
+"stato": "in osservazione"
 },
 {
 "t": "MOS",
@@ -72,18 +114,18 @@
 "stato": ""
 },
 {
-"t": "LDO.MI",
-"nome": "LDO.MI",
-"conv": 36.0,
-"prezzo": 56.94,
-"dal_max": -11.4,
-"perf": 19.0,
-"salita": 46.0,
-"perdita": 7.0,
+"t": "AVGO",
+"nome": "AVGO",
+"conv": 33.0,
+"prezzo": 391.05,
+"dal_max": -18.8,
+"perf": 12.8,
+"salita": 40.0,
+"perdita": 8.0,
 "affid": "🟡 Media",
 "settore": "",
-"perche": "RSI 65 (zona bassa) · sceso 11% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 2.2× la media (ripartenza con scambi sopra la norma) · trend di fondo anco…",
-"stato": "in osservazione"
+"perche": "RSI 67 (zona bassa) · sceso 19% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 2.6× la media (ripartenza con scambi sopra la norma) · trend di fondo anco…",
+"stato": ""
 },
 {
 "t": "SPCX",
@@ -97,20 +139,6 @@
 "affid": "🔴 Bassa",
 "settore": "",
 "perche": "RSI 63 (zona bassa) · sceso 27% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 3.3× la media (ripartenza con scambi sopra la norma) · ⚠️ trend di fondo d…",
-"stato": ""
-},
-{
-"t": "AVGO",
-"nome": "AVGO",
-"conv": 31.0,
-"prezzo": 391.05,
-"dal_max": -18.8,
-"perf": 12.8,
-"salita": 40.0,
-"perdita": 8.0,
-"affid": "🟡 Media",
-"settore": "",
-"perche": "RSI 67 (zona bassa) · sceso 19% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 2.6× la media (ripartenza con scambi sopra la norma) · trend di fondo anco…",
 "stato": ""
 }
 ],
@@ -228,20 +256,6 @@
 "stato": ""
 },
 {
-"t": "ENI.MI",
-"nome": "ENI",
-"conv": 51.0,
-"prezzo": 23.63,
-"dal_max": -14.5,
-"perf": 50.3,
-"salita": 78.0,
-"perdita": 9.0,
-"affid": "🟢 Alta",
-"settore": "Energy",
-"perche": "qualità del business 61/100 · ✅ conti che tengono · in saldo: 15% sotto il massimo dell'anno · ultimo anno +50%",
-"stato": "seguita"
-},
-{
 "t": "NU",
 "nome": "Nu Holdings Ltd.",
 "conv": 50.0,
@@ -254,6 +268,20 @@
 "settore": "Banking",
 "perche": "qualità del business 63/100 · ✅ conti che tengono · ROIC 6% · in saldo: 32% sotto il massimo dell'anno · ricavi 3 anni +49%/anno",
 "stato": "in osservazione"
+},
+{
+"t": "ENI.MI",
+"nome": "ENI",
+"conv": 49.0,
+"prezzo": 23.785,
+"dal_max": -14.0,
+"perf": 48.2,
+"salita": 75.0,
+"perdita": 9.0,
+"affid": "🟢 Alta",
+"settore": "Energy",
+"perche": "qualità del business 61/100 · ✅ conti che tengono · in saldo: 14% sotto il massimo dell'anno · ultimo anno +48%",
+"stato": "seguita"
 },
 {
 "t": "SMCI",
@@ -300,7 +328,7 @@
 {
 "t": "MU",
 "nome": "Micron Technology, Inc.",
-"conv": 38.0,
+"conv": 39.0,
 "prezzo": 806.37,
 "dal_max": -33.6,
 "perf": 203.2,
@@ -329,14 +357,14 @@
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
 "conv": 31.0,
-"prezzo": 43.405,
-"dal_max": -37.4,
-"perf": 98.0,
-"salita": 52.0,
-"perdita": 37.0,
+"prezzo": 44.325,
+"dal_max": -36.1,
+"perf": 100.4,
+"salita": 51.0,
+"perdita": 36.0,
 "affid": "🔴 Bassa",
 "settore": "Technology",
-"perche": "qualità nella media 53/100 · ✅ conti che tengono · in saldo: 37% sotto il massimo dell'anno · ultimo anno +98%",
+"perche": "qualità nella media 53/100 · ✅ conti che tengono · in saldo: 36% sotto il massimo dell'anno · ultimo anno +100%",
 "stato": "in osservazione"
 }
 ]
