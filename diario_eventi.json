@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:MTG:2026-09-30",
-"ticker": "MTG",
-"kind": "short",
-"evento": "ingresso_osservazione",
-"scritto_il": "2026-09-30 19:01",
-"data": "2026-09-30 19:01",
-"prezzo": 26.74,
-"conv": 75,
-"prob_gain": 60,
-"prob_loss": 1,
-"reliab": "🟢 Alta",
-"mkt": 1.0504,
-"fonte": "osservazione",
-"note": null,
-"dovuto_il": null,
-"soglie": {
-"media50": 30.2408,
-"media20": 29.743,
-"quattro_atr": 29.5451,
-"meta_caduta": 29.105,
-"bollinger": 32.1813,
-"consigliata": 29.5451
-},
-"stop": 25.3374,
-"atr": 0.7013,
-"res": {
-"7g": 1.21,
-"30g": 6.84,
-"soglia": 6.84
-},
-"res_soglia": {
-"media50": {
-"ret": 6.84,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": 6.84,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": 6.84,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 6.84,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 6.84,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": 6.84,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:MWA:2026-09-17",
 "ticker": "MWA",
 "kind": "short",
@@ -39947,5 +39883,25 @@
 },
 "stop": 25.3547,
 "atr": 1.2227
+},
+{
+"episodio": "short:JNJ:2026-10-13",
+"ticker": "JNJ",
+"kind": "short",
+"evento": "uscita",
+"scritto_il": "2026-12-21 08:04",
+"data": "2026-12-21 08:04",
+"prezzo": 254.11,
+"conv": 68,
+"prob_gain": 52,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "in perdita da 45 giorni di Borsa: valuta l'uscita",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
 }
 ]
