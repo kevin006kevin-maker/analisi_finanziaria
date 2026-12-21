@@ -10993,5 +10993,69 @@
 "giorni": null
 }
 }
+},
+{
+"episodio": "short:MWA:2026-09-17",
+"ticker": "MWA",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-09-30 19:11",
+"data": "2026-09-30 19:01",
+"prezzo": 21.3,
+"conv": 69,
+"prob_gain": 52,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": 1.0504,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 24.27,
+"media20": 22.6295,
+"quattro_atr": 23.2177,
+"meta_caduta": 24.195,
+"bollinger": 24.696,
+"consigliata": 23.2177
+},
+"stop": 20.3411,
+"atr": 0.4794,
+"res": {
+"7g": 0.8,
+"30g": 6.85,
+"soglia": 6.85
+},
+"res_soglia": {
+"media50": {
+"ret": 6.85,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 6.24,
+"toccato": true,
+"giorni": 29
+},
+"quattro_atr": {
+"ret": 6.85,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 6.85,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 6.85,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 6.85,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
