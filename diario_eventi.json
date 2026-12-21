@@ -1,69 +1,5 @@
 [
 {
-"episodio": "short:COUR:2026-10-01",
-"ticker": "COUR",
-"kind": "short",
-"evento": "ingresso_osservazione",
-"scritto_il": "2026-10-01 02:49",
-"data": "2026-10-01 02:49",
-"prezzo": 4.67,
-"conv": 66,
-"prob_gain": 55,
-"prob_loss": 9,
-"reliab": "🟡 Media",
-"mkt": 0.263,
-"fonte": "osservazione",
-"note": null,
-"dovuto_il": null,
-"soglie": {
-"media50": 5.609,
-"media20": 5.3195,
-"quattro_atr": 5.6056,
-"meta_caduta": 5.595,
-"bollinger": 6.1655,
-"consigliata": 5.6056
-},
-"stop": 4.2022,
-"atr": 0.2339,
-"res": {
-"7g": 10.06,
-"30g": -17.88,
-"soglia": -17.88
-},
-"res_soglia": {
-"media50": {
-"ret": -17.88,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -17.88,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -17.88,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -17.88,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -17.88,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -17.88,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:NESR:2026-09-29",
 "ticker": "NESR",
 "kind": "short",
@@ -39623,5 +39559,32 @@
 },
 "stop": 44.5579,
 "atr": 1.076
+},
+{
+"episodio": "short:MTDR:2026-12-12",
+"ticker": "MTDR",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-12-21 15:36",
+"data": "2026-12-21 15:36",
+"prezzo": 43.65,
+"conv": 79,
+"prob_gain": 52,
+"prob_loss": 11,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 51.3196,
+"media20": 46.524,
+"quattro_atr": 50.3963,
+"meta_caduta": 52.265,
+"bollinger": 52.5985,
+"consigliata": 50.3963
+},
+"stop": 40.2769,
+"atr": 1.6866
 }
 ]
