@@ -39149,5 +39149,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:BBWI:2026-12-22",
+"ticker": "BBWI",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-12-22 08:01",
+"data": "2026-12-22 08:01",
+"prezzo": 13.92,
+"conv": 73,
+"prob_gain": 50,
+"prob_loss": 12,
+"reliab": "🟡 Media",
+"mkt": 6.3494,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 19.2884,
+"media20": 17.066,
+"quattro_atr": 17.4353,
+"meta_caduta": 18.73,
+"bollinger": 20.957,
+"consigliata": 17.4353
+},
+"stop": 12.1624,
+"atr": 0.8788
 }
 ]
