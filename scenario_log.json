@@ -27085,5 +27085,62 @@
 }
 },
 "res": {}
+},
+{
+"ticker": "GHC",
+"kind": "short",
+"date": "2026-12-22",
+"promo_price": 1121.24,
+"obs_price": 1072.11,
+"obs_date": "2026-12-17",
+"pre_price": 1057.04,
+"pre_date": "2026-12-18",
+"conf_price": null,
+"conf_date": null,
+"target": 1212.8302,
+"stop": 1045.3237,
+"reliab": "🟢 Alta",
+"prob_gain": 57,
+"prob_loss": 1,
+"conv": 68,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-17 08:11",
+"prezzo": 1072.11,
+"conv": 72,
+"prob_gain": 61,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": -4.9921
+},
+"anticipo": {
+"data": "2026-12-18",
+"prezzo": 1057.04,
+"conv": 76,
+"prob_gain": 60,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-22 08:04",
+"prezzo": 1121.24,
+"conv": 68,
+"prob_gain": 57,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
