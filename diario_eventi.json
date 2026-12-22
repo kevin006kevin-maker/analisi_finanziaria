@@ -39250,5 +39250,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:SAH:2026-12-15",
+"ticker": "SAH",
+"kind": "short",
+"evento": "fine_verifica",
+"scritto_il": "2026-12-22 08:07",
+"data": "2026-12-22 08:05",
+"prezzo": 57.91,
+"conv": 70,
+"prob_gain": 49,
+"prob_loss": 10,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "passati 5 giorni di Borsa dalla promozione",
+"dovuto_il": "2026-12-22",
+"soglie": {
+"media50": 59.9642,
+"media20": null,
+"quattro_atr": 67.7177,
+"meta_caduta": 60.98,
+"bollinger": 60.9648,
+"consigliata": 59.9642
+},
+"stop": 53.0061,
+"atr": 2.4519
 }
 ]
