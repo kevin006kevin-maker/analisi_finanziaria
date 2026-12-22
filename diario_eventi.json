@@ -39331,5 +39331,32 @@
 },
 "stop": 54.8111,
 "atr": 1.3644
+},
+{
+"episodio": "short:MRP:2026-12-17",
+"ticker": "MRP",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-12-22 08:07",
+"data": "2026-12-22 08:01",
+"prezzo": 22.77,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-12-22",
+"soglie": {
+"media50": 24.61,
+"media20": 24.535,
+"quattro_atr": 25.808,
+"meta_caduta": 24.85,
+"bollinger": 26.9817,
+"consigliata": 24.61
+},
+"stop": 21.251,
+"atr": 0.7595
 }
 ]
