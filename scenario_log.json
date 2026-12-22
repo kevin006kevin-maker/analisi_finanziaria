@@ -27028,5 +27028,62 @@
 "prob_loss": null,
 "conv": 64,
 "res": {}
+},
+{
+"ticker": "EEM",
+"kind": "short",
+"date": "2026-12-22",
+"promo_price": 57.54,
+"obs_price": 55.85,
+"obs_date": "2026-12-17",
+"pre_price": null,
+"pre_date": null,
+"conf_price": null,
+"conf_date": null,
+"target": 59.9798,
+"stop": 54.8111,
+"reliab": "🟢 Alta",
+"prob_gain": 47,
+"prob_loss": 1,
+"conv": 71,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-17 08:11",
+"prezzo": 55.85,
+"conv": 61,
+"prob_gain": 51,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": -4.9921
+},
+"anticipo": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-22 08:04",
+"prezzo": 57.54,
+"conv": 71,
+"prob_gain": 47,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
