@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-22 18:05",
+"aggiornato": "2026-12-22 20:07",
 "metodi": {
 "short": {
 "vendite": [
@@ -13,7 +13,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 100,
+"scelte": 101,
 "vendite": {
 "soglia": {
 "n": 71,
@@ -223,7 +223,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 282,
+"scelte": 283,
 "vendite": {
 "soglia": {
 "n": 253,
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-22 15:07",
+"aggiornato": "2026-12-22 19:06",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -948,7 +948,7 @@
 {
 "chiave": "s1_osservazione",
 "nome": "Appena entra in osservazione",
-"quante": 263,
+"quante": 264,
 "celle": {
 "soglia": {
 "n": 240,
@@ -1074,13 +1074,13 @@
 "imbuto": [
 {
 "nome": "Appena entra in osservazione",
-"quante": 266,
+"quante": 267,
 "passa": null
 },
 {
 "nome": "Appena entra in «In anticipo»",
 "quante": 196,
-"passa": 74.0
+"passa": 73.0
 },
 {
 "nome": "Alla fine dei giorni di osservazione",
@@ -1389,21 +1389,21 @@
 "archivio/scatti": 27580,
 "archivio/mondo": 126,
 "archivio/settori": 1386,
-"archivio/profili": 29812,
-"archivio/notizie": 4793,
+"archivio/profili": 29824,
+"archivio/notizie": 4795,
 "archivio/esiti": 64649,
 "archivio/osservazioni": 27107,
 "archivio/regole": 93,
-"archivio/ombra": 7181,
+"archivio/ombra": 7182,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1844,
-"episodi": 467,
+"righe": 1845,
+"episodi": 468,
 "per_evento": {
-"ingresso_osservazione": 348,
+"ingresso_osservazione": 349,
 "ingresso_anticipo": 257,
 "fine_osservazione": 346,
 "salita_2pct": 279,
@@ -1415,6 +1415,14 @@
 "al": "2026-12-22"
 },
 "ultimi": [
+{
+"t": "CAMT",
+"tipo": "short",
+"evento": "ingresso_osservazione",
+"data": "2026-12-22 19:58",
+"prezzo": 81.185,
+"conv": 64.0
+},
 {
 "t": "MRP",
 "tipo": "short",
@@ -1726,14 +1734,6 @@
 "data": "2026-12-17 15:36",
 "prezzo": 45.27,
 "conv": 62.0
-},
-{
-"t": "MHO",
-"tipo": "short",
-"evento": "uscita",
-"data": "2026-12-17 15:40",
-"prezzo": 111.37,
-"conv": 82.0
 }
 ]
 }
