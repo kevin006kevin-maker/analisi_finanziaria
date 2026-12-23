@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-23 08:14",
+"aggiornato": "2026-12-23 08:56",
 "osservazione": [
 {
 "t": "CABO",
@@ -386,18 +386,6 @@
 "affid": ""
 },
 {
-"t": "HP",
-"nome": "HP",
-"tipo": "short",
-"giorni": 2,
-"rend": 3.9,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 1,
-"affid": ""
-},
-{
 "t": "PBR-A",
 "nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
 "tipo": "long",
@@ -626,6 +614,18 @@
 "affid": ""
 },
 {
+"t": "MRP",
+"nome": "MRP",
+"tipo": "short",
+"giorni": 3,
+"rend": 2.7,
+"conv": 71.0,
+"dconv": -3.0,
+"run": 4,
+"mancano": 0,
+"affid": "🟢 Alta"
+},
+{
 "t": "EDU",
 "nome": "EDU",
 "tipo": "short",
@@ -698,16 +698,16 @@
 "affid": ""
 },
 {
-"t": "MRP",
-"nome": "MRP",
+"t": "HP",
+"nome": "HP",
 "tipo": "short",
-"giorni": 2,
+"giorni": 3,
 "rend": 2.6,
-"conv": 71.0,
-"dconv": -3.0,
-"run": 4,
-"mancano": 1,
-"affid": "🟢 Alta"
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 0,
+"affid": ""
 },
 {
 "t": "SYK",
@@ -1226,6 +1226,30 @@
 "affid": ""
 },
 {
+"t": "SPY",
+"nome": "SPY",
+"tipo": "short",
+"giorni": 3,
+"rend": 0.6,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 0,
+"affid": ""
+},
+{
+"t": "VTI",
+"nome": "VTI",
+"tipo": "short",
+"giorni": 3,
+"rend": 0.6,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 0,
+"affid": ""
+},
+{
 "t": "EIX",
 "nome": "Edison International",
 "tipo": "long",
@@ -1310,6 +1334,18 @@
 "affid": "🟢 Alta"
 },
 {
+"t": "VOO",
+"nome": "VOO",
+"tipo": "short",
+"giorni": 3,
+"rend": 0.3,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 0,
+"affid": ""
+},
+{
 "t": "TE",
 "nome": "TE",
 "tipo": "short",
@@ -1391,18 +1427,6 @@
 "dconv": 0.0,
 "run": 0,
 "mancano": 2,
-"affid": ""
-},
-{
-"t": "SPY",
-"nome": "SPY",
-"tipo": "short",
-"giorni": 2,
-"rend": 0.1,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 1,
 "affid": ""
 },
 {
@@ -1598,18 +1622,6 @@
 "affid": ""
 },
 {
-"t": "VOO",
-"nome": "VOO",
-"tipo": "short",
-"giorni": 2,
-"rend": -0.2,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 1,
-"affid": ""
-},
-{
 "t": "MNSO",
 "nome": "MINISO Group Holding Ltd",
 "tipo": "long",
@@ -1655,18 +1667,6 @@
 "dconv": 0.0,
 "run": 0,
 "mancano": 0,
-"affid": ""
-},
-{
-"t": "VTI",
-"nome": "VTI",
-"tipo": "short",
-"giorni": 2,
-"rend": -0.3,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 1,
 "affid": ""
 },
 {
@@ -4388,5 +4388,5 @@
 ],
 "portafoglio": [],
 "richieste": [],
-"giro": "2026-12-23 08:14"
+"giro": "2026-12-23 08:56"
 }
