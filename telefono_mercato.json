@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-23 08:56",
+"aggiornato": "2026-12-23 10:57",
 "short": [
 {
 "t": "BBWI",
@@ -60,7 +60,7 @@
 {
 "t": "MTDR",
 "nome": "MTDR",
-"conv": 65.0,
+"conv": 66.0,
 "prezzo": 43.87,
 "dal_max": -33.0,
 "perf": -9.8,
@@ -74,7 +74,7 @@
 {
 "t": "NVDA",
 "nome": "NVDA",
-"conv": 64.0,
+"conv": 65.0,
 "prezzo": 141.44,
 "dal_max": -40.9,
 "perf": 12.7,
@@ -104,7 +104,7 @@
 {
 "t": "BMY",
 "nome": "Bristol-Myers Squibb Company",
-"conv": 69.0,
+"conv": 70.0,
 "prezzo": 55.75,
 "dal_max": -18.1,
 "perf": 2.7,
@@ -118,7 +118,7 @@
 {
 "t": "NVDA",
 "nome": "Nvidia Corp",
-"conv": 68.0,
+"conv": 69.0,
 "prezzo": 141.44,
 "dal_max": -40.9,
 "perf": -25.2,
@@ -132,7 +132,7 @@
 {
 "t": "PBR-A",
 "nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
-"conv": 62.0,
+"conv": 63.0,
 "prezzo": 14.68,
 "dal_max": -37.6,
 "perf": 30.0,
@@ -141,6 +141,20 @@
 "affid": "🟡 Media",
 "settore": "nan",
 "perche": "qualità del business 100/100 · ⚠️ trend incerto · in saldo: 38% sotto il massimo dell'anno · ultimo anno +30%",
+"stato": "in osservazione"
+},
+{
+"t": "PBR",
+"nome": "Petroleo Brasileiro SA Petrobras",
+"conv": 58.0,
+"prezzo": 16.41,
+"dal_max": -37.3,
+"perf": 38.7,
+"salita": 66.0,
+"perdita": 25.0,
+"affid": "🟡 Media",
+"settore": "Energy",
+"perche": "qualità del business 73/100 · ✅ conti che tengono · ROIC 17% · in saldo: 37% sotto il massimo dell'anno · ricavi 3 anni -8%/anno",
 "stato": "in osservazione"
 },
 {
@@ -155,20 +169,6 @@
 "affid": "🟡 Media",
 "settore": "nan",
 "perche": "qualità del business 65/100 · ⚠️ trend incerto · in saldo: 35% sotto il massimo dell'anno · ultimo anno -28%",
-"stato": "in osservazione"
-},
-{
-"t": "PBR",
-"nome": "Petroleo Brasileiro SA Petrobras",
-"conv": 57.0,
-"prezzo": 16.41,
-"dal_max": -37.3,
-"perf": 38.7,
-"salita": 66.0,
-"perdita": 25.0,
-"affid": "🟡 Media",
-"settore": "Energy",
-"perche": "qualità del business 73/100 · ✅ conti che tengono · ROIC 17% · in saldo: 37% sotto il massimo dell'anno · ricavi 3 anni -8%/anno",
 "stato": "in osservazione"
 },
 {
@@ -200,6 +200,20 @@
 "stato": "seguita"
 },
 {
+"t": "VG",
+"nome": "Venture Global, Inc.",
+"conv": 50.0,
+"prezzo": 11.17,
+"dal_max": -36.3,
+"perf": 58.9,
+"salita": 67.0,
+"perdita": 28.0,
+"affid": "🔴 Bassa",
+"settore": "Energy",
+"perche": "qualità del business 71/100 · ✅ conti che tengono · ROIC 12% · in saldo: 36% sotto il massimo dell'anno · ricavi 3 anni +29%/anno",
+"stato": ""
+},
+{
 "t": "NU",
 "nome": "Nu Holdings Ltd.",
 "conv": 50.0,
@@ -228,37 +242,23 @@
 "stato": "in osservazione"
 },
 {
-"t": "VG",
-"nome": "Venture Global, Inc.",
-"conv": 49.0,
-"prezzo": 11.17,
-"dal_max": -36.3,
-"perf": 58.9,
-"salita": 67.0,
-"perdita": 28.0,
-"affid": "🔴 Bassa",
-"settore": "Energy",
-"perche": "qualità del business 71/100 · ✅ conti che tengono · ROIC 12% · in saldo: 36% sotto il massimo dell'anno · ricavi 3 anni +29%/anno",
-"stato": ""
-},
-{
 "t": "ENI.MI",
 "nome": "ENI",
-"conv": 48.0,
-"prezzo": 24.14,
-"dal_max": -12.7,
-"perf": 50.4,
-"salita": 75.0,
-"perdita": 9.0,
+"conv": 46.0,
+"prezzo": 24.28,
+"dal_max": -12.2,
+"perf": 52.1,
+"salita": 74.0,
+"perdita": 11.0,
 "affid": "🟢 Alta",
 "settore": "Energy",
-"perche": "qualità del business 60/100 · ✅ conti che tengono · in saldo: 13% sotto il massimo dell'anno · ultimo anno +50%",
+"perche": "qualità del business 60/100 · ✅ conti che tengono · in saldo: 12% sotto il massimo dell'anno · ultimo anno +52%",
 "stato": "seguita"
 },
 {
 "t": "UMC",
 "nome": "United Microelectronics Corp",
-"conv": 45.0,
+"conv": 46.0,
 "prezzo": 13.26,
 "dal_max": -52.7,
 "perf": 66.4,
@@ -272,7 +272,7 @@
 {
 "t": "MU",
 "nome": "Micron Technology, Inc",
-"conv": 44.0,
+"conv": 45.0,
 "prezzo": 800.0,
 "dal_max": -34.1,
 "perf": 189.6,
@@ -300,21 +300,21 @@
 {
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
-"conv": 33.0,
-"prezzo": 43.42,
-"dal_max": -37.4,
-"perf": 96.3,
-"salita": 51.0,
-"perdita": 37.0,
+"conv": 36.0,
+"prezzo": 41.94,
+"dal_max": -39.5,
+"perf": 89.8,
+"salita": 53.0,
+"perdita": 36.0,
 "affid": "🔴 Bassa",
 "settore": "Technology",
-"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 37% sotto il massimo dell'anno · ultimo anno +96%",
+"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 40% sotto il massimo dell'anno · ultimo anno +90%",
 "stato": "in osservazione"
 },
 {
 "t": "AXTI",
 "nome": "AXT, Inc.",
-"conv": 30.0,
+"conv": 31.0,
 "prezzo": 40.7,
 "dal_max": -71.1,
 "perf": 178.0,
