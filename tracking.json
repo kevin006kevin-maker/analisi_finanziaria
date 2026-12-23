@@ -3289,11 +3289,11 @@
 "exit_notified": false,
 "incasso_notified": true,
 "incasso": {
-"gain": 3.6,
+"gain": 4.2,
 "max": 27.66,
 "max_date": "2026-10-23 17:30",
-"giu_dal_max": -12.7,
-"motivo": "scesa 13% dal massimo (27.66) restando in guadagno (+3.6%): il guadagno si sta sgonfiando",
+"giu_dal_max": -12.2,
+"motivo": "scesa 12% dal massimo (27.66) restando in guadagno (+4.2%): il guadagno si sta sgonfiando",
 "urgenza": "incassa",
 "tipo": "sgonfia"
 }
@@ -5964,11 +5964,11 @@
 "entry_check": "2026-12-23",
 "incasso_notified": true,
 "incasso": {
-"gain": 6.0,
-"max": 45.72,
-"max_date": "2026-12-09 19:55",
-"giu_dal_max": -1.9,
-"motivo": "bersaglio 43.85 raggiunto (sei a +6.0%): valuta di incassare",
+"gain": 8.5,
+"max": 45.9,
+"max_date": "2026-12-23 10:54",
+"giu_dal_max": 0.0,
+"motivo": "bersaglio 43.85 raggiunto (sei a +8.5%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 }
@@ -6789,7 +6789,17 @@
 "max_date": "2026-11-12 12:00",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-23"
+"entry_check": "2026-12-23",
+"incasso": {
+"gain": 10.8,
+"max": 84.5,
+"max_date": "2026-11-12 12:00",
+"giu_dal_max": -3.1,
+"motivo": "bersaglio 80.46 raggiunto (sei a +10.8%): valuta di incassare",
+"urgenza": "incassa",
+"tipo": "bersaglio"
+},
+"incasso_notified": true
 },
 "EEFT": {
 "kind": "short",
