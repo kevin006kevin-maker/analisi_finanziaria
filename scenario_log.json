@@ -27184,5 +27184,62 @@
 }
 },
 "res": {}
+},
+{
+"ticker": "NOG",
+"kind": "short",
+"date": "2026-12-23",
+"promo_price": 20.1,
+"obs_price": 19.53,
+"obs_date": "2026-12-12",
+"pre_price": 19.51,
+"pre_date": "2026-12-20",
+"conf_price": null,
+"conf_date": null,
+"target": 23.9524,
+"stop": 18.3649,
+"reliab": "🟡 Media",
+"prob_gain": 52,
+"prob_loss": 12,
+"conv": 75,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-12 10:28",
+"prezzo": 19.53,
+"conv": 62,
+"prob_gain": 55,
+"prob_loss": 10,
+"reliab": "🟡 Media",
+"mkt": -6.931
+},
+"anticipo": {
+"data": "2026-12-20",
+"prezzo": 19.51,
+"conv": 65,
+"prob_gain": 50,
+"prob_loss": 13,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-23 08:05",
+"prezzo": 20.1,
+"conv": 75,
+"prob_gain": 52,
+"prob_loss": 12,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
