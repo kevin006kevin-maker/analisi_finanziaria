@@ -39501,5 +39501,32 @@
 "soglie": null,
 "stop": null,
 "atr": null
+},
+{
+"episodio": "short:CAMT:2026-12-22",
+"ticker": "CAMT",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-12-23 16:46",
+"data": "2026-12-23 16:44",
+"prezzo": 79.155,
+"conv": 66,
+"prob_gain": 51,
+"prob_loss": 19,
+"reliab": "🔴 Bassa",
+"mkt": 1.2575,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 105.3007,
+"media20": 93.2292,
+"quattro_atr": 105.0681,
+"meta_caduta": 122.1725,
+"bollinger": 110.0695,
+"consigliata": 105.0681
+},
+"stop": 66.1984,
+"atr": 6.4783
 }
 ]
