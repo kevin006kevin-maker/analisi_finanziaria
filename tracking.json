@@ -8830,7 +8830,9 @@
 "max_date": "2026-12-03 09:56",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-23"
+"entry_check": "2026-12-23",
+"warn_since": "2026-12-23",
+"warn": "in perdita da 21 giorni di Borsa: valuta l'uscita"
 },
 "QQQ": {
 "kind": "short",
@@ -9385,9 +9387,7 @@
 "max_date": "2026-12-11 19:07",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-23",
-"warn_since": "2026-12-23",
-"warn": "in perdita da 15 giorni di Borsa: valuta l'uscita"
+"entry_check": "2026-12-23"
 },
 "CW": {
 "kind": "short",
@@ -11055,7 +11055,7 @@
 "max_price": 29.02,
 "max_date": "2026-12-22 18:00",
 "auto": true,
-"notified": false,
+"notified": true,
 "entry_check": "2026-12-23"
 },
 "BAC": {
