@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-23 22:25",
+"aggiornato": "2026-12-24 08:08",
 "osservazione": [
 {
 "t": "CABO",
@@ -26,18 +26,6 @@
 "affid": ""
 },
 {
-"t": "STLAM.MI",
-"nome": "STELLANTIS",
-"tipo": "long",
-"giorni": 3,
-"rend": 13.5,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
 "t": "CAR",
 "nome": "CAR",
 "tipo": "short",
@@ -48,18 +36,6 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
-},
-{
-"t": "LDO.MI",
-"nome": "LEONARDO",
-"tipo": "long",
-"giorni": 3,
-"rend": 9.2,
-"conv": 35.0,
-"dconv": 3.0,
-"run": 2,
-"mancano": 4,
-"affid": "🟡 Media"
 },
 {
 "t": "MIAX",
@@ -74,6 +50,18 @@
 "affid": ""
 },
 {
+"t": "LDO.MI",
+"nome": "LEONARDO",
+"tipo": "long",
+"giorni": 3,
+"rend": 8.8,
+"conv": 35.0,
+"dconv": 0.0,
+"run": 1,
+"mancano": 4,
+"affid": "🟡 Media"
+},
+{
 "t": "GENI",
 "nome": "GENI",
 "tipo": "short",
@@ -83,6 +71,18 @@
 "dconv": 0.0,
 "run": 0,
 "mancano": 0,
+"affid": ""
+},
+{
+"t": "STLAM.MI",
+"nome": "STELLANTIS",
+"tipo": "long",
+"giorni": 3,
+"rend": 8.1,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
 "affid": ""
 },
 {
@@ -96,18 +96,6 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
-},
-{
-"t": "SMCI",
-"nome": "Super Micro Computer Inc",
-"tipo": "long",
-"giorni": 3,
-"rend": 7.7,
-"conv": 48.0,
-"dconv": 0.0,
-"run": 6,
-"mancano": 4,
-"affid": "🔴 Bassa"
 },
 {
 "t": "RELY",
@@ -131,18 +119,6 @@
 "dconv": 0.0,
 "run": 0,
 "mancano": 0,
-"affid": ""
-},
-{
-"t": "NESR",
-"nome": "National Energy Services Reunited ",
-"tipo": "long",
-"giorni": 3,
-"rend": 7.3,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
 "affid": ""
 },
 {
@@ -170,30 +146,6 @@
 "affid": ""
 },
 {
-"t": "RELY",
-"nome": "Remitly Global, Inc.",
-"tipo": "long",
-"giorni": 3,
-"rend": 7.0,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
-"t": "MRP",
-"nome": "MRP",
-"tipo": "short",
-"giorni": 3,
-"rend": 6.7,
-"conv": 71.0,
-"dconv": -3.0,
-"run": 4,
-"mancano": 0,
-"affid": "🟢 Alta"
-},
-{
 "t": "DELL",
 "nome": "DELL",
 "tipo": "short",
@@ -204,6 +156,18 @@
 "run": 1,
 "mancano": 0,
 "affid": "🔴 Bassa"
+},
+{
+"t": "MRP",
+"nome": "MRP",
+"tipo": "short",
+"giorni": 3,
+"rend": 6.3,
+"conv": 71.0,
+"dconv": -2.0,
+"run": 3,
+"mancano": 0,
+"affid": "🟢 Alta"
 },
 {
 "t": "INIO",
@@ -218,18 +182,6 @@
 "affid": ""
 },
 {
-"t": "STMMI.MI",
-"nome": "STMICROELECTRONICS",
-"tipo": "long",
-"giorni": 3,
-"rend": 5.6,
-"conv": 36.0,
-"dconv": 4.0,
-"run": 6,
-"mancano": 4,
-"affid": "🔴 Bassa"
-},
-{
 "t": "GRND",
 "nome": "GRND",
 "tipo": "short",
@@ -242,40 +194,28 @@
 "affid": ""
 },
 {
-"t": "BKR",
-"nome": "Baker Hughes Company",
+"t": "LULU",
+"nome": "Lululemon Athletica Inc",
 "tipo": "long",
 "giorni": 3,
-"rend": 5.6,
-"conv": 52.0,
-"dconv": -3.0,
+"rend": 5.3,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
+"t": "SMCI",
+"nome": "Super Micro Computer Inc",
+"tipo": "long",
+"giorni": 4,
+"rend": 5.1,
+"conv": 46.0,
+"dconv": 0.0,
 "run": 6,
-"mancano": 4,
-"affid": "🟡 Media"
-},
-{
-"t": "OXY",
-"nome": "Occidental Petroleum Corporation",
-"tipo": "long",
-"giorni": 3,
-"rend": 5.5,
-"conv": 56.0,
-"dconv": -2.0,
-"run": 2,
-"mancano": 4,
-"affid": "🟡 Media"
-},
-{
-"t": "PR",
-"nome": "Permian Resources Corporation",
-"tipo": "long",
-"giorni": 3,
-"rend": 4.8,
-"conv": 51.0,
-"dconv": 1.0,
-"run": 2,
-"mancano": 4,
-"affid": "🟡 Media"
+"mancano": 3,
+"affid": "🔴 Bassa"
 },
 {
 "t": "HVII",
@@ -290,14 +230,14 @@
 "affid": ""
 },
 {
-"t": "NU",
-"nome": "Nu Holdings Ltd.",
+"t": "SAN",
+"nome": "Banco Santander S.A.",
 "tipo": "long",
 "giorni": 3,
 "rend": 4.7,
-"conv": 48.0,
-"dconv": 2.0,
-"run": 3,
+"conv": 66.0,
+"dconv": -4.0,
+"run": 5,
 "mancano": 4,
 "affid": "🟡 Media"
 },
@@ -338,42 +278,6 @@
 "affid": ""
 },
 {
-"t": "QLYS",
-"nome": "Qualys, Inc.",
-"tipo": "long",
-"giorni": 3,
-"rend": 4.5,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
-"t": "ORC",
-"nome": "Orchid Island Capital Inc",
-"tipo": "long",
-"giorni": 3,
-"rend": 4.5,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
-"t": "PURR",
-"nome": "Hyperliquid Strategies Inc",
-"tipo": "long",
-"giorni": 3,
-"rend": 4.4,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
 "t": "VZ",
 "nome": "VZ",
 "tipo": "short",
@@ -383,30 +287,6 @@
 "dconv": 0.0,
 "run": 0,
 "mancano": 0,
-"affid": ""
-},
-{
-"t": "SAN",
-"nome": "Banco Santander S.A.",
-"tipo": "long",
-"giorni": 3,
-"rend": 4.2,
-"conv": 66.0,
-"dconv": -3.0,
-"run": 6,
-"mancano": 4,
-"affid": "🟡 Media"
-},
-{
-"t": "PYPL",
-"nome": "PayPal Holdings, Inc.",
-"tipo": "long",
-"giorni": 3,
-"rend": 4.0,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
 "affid": ""
 },
 {
@@ -434,30 +314,6 @@
 "affid": ""
 },
 {
-"t": "BMY",
-"nome": "Bristol-Myers Squibb Company",
-"tipo": "long",
-"giorni": 3,
-"rend": 4.0,
-"conv": 69.0,
-"dconv": -4.0,
-"run": 6,
-"mancano": 4,
-"affid": "🟢 Alta"
-},
-{
-"t": "CVE",
-"nome": "Cenovus Energy Incorporation",
-"tipo": "long",
-"giorni": 3,
-"rend": 4.0,
-"conv": 55.0,
-"dconv": 1.0,
-"run": 5,
-"mancano": 4,
-"affid": "🟡 Media"
-},
-{
 "t": "ADTN",
 "nome": "ADTN",
 "tipo": "short",
@@ -468,6 +324,30 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
+},
+{
+"t": "NU",
+"nome": "Nu Holdings Ltd.",
+"tipo": "long",
+"giorni": 4,
+"rend": 3.8,
+"conv": 48.0,
+"dconv": 2.0,
+"run": 4,
+"mancano": 3,
+"affid": "🟡 Media"
+},
+{
+"t": "PR",
+"nome": "Permian Resources Corporation",
+"tipo": "long",
+"giorni": 3,
+"rend": 3.8,
+"conv": 51.0,
+"dconv": 1.0,
+"run": 2,
+"mancano": 4,
+"affid": "🟡 Media"
 },
 {
 "t": "HP",
@@ -482,30 +362,6 @@
 "affid": ""
 },
 {
-"t": "LYG",
-"nome": "Lloyds Banking Group PLC",
-"tipo": "long",
-"giorni": 3,
-"rend": 3.7,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
-"t": "CCL",
-"nome": "Carnival Corporation Ltd",
-"tipo": "long",
-"giorni": 3,
-"rend": 3.6,
-"conv": 32.0,
-"dconv": 0.0,
-"run": 1,
-"mancano": 4,
-"affid": "🟡 Media"
-},
-{
 "t": "PYPL",
 "nome": "PYPL",
 "tipo": "short",
@@ -518,40 +374,16 @@
 "affid": ""
 },
 {
-"t": "ITUB",
-"nome": "Itau Unibanco Holding SA",
+"t": "OXY",
+"nome": "Occidental Petroleum Corporation",
 "tipo": "long",
-"giorni": 3,
-"rend": 3.4,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
-"t": "AGNC",
-"nome": "AGNC Investment Corp",
-"tipo": "long",
-"giorni": 3,
-"rend": 3.4,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
-"t": "LULU",
-"nome": "Lululemon Athletica Inc",
-"tipo": "long",
-"giorni": 3,
-"rend": 3.4,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
+"giorni": 4,
+"rend": 3.6,
+"conv": 56.0,
+"dconv": -1.0,
+"run": 3,
+"mancano": 3,
+"affid": "🟡 Media"
 },
 {
 "t": "AGNC",
@@ -602,40 +434,40 @@
 "affid": "🟢 Alta"
 },
 {
-"t": "NLY",
-"nome": "ANNALY CAPITAL MANAGEMENT INC",
+"t": "ITUB",
+"nome": "Itau Unibanco Holding SA",
 "tipo": "long",
 "giorni": 3,
 "rend": 3.1,
-"conv": 68.0,
+"conv": null,
 "dconv": 0.0,
-"run": 1,
+"run": 0,
 "mancano": 4,
-"affid": "🟢 Alta"
+"affid": ""
 },
 {
-"t": "PBR",
-"nome": "Petroleo Brasileiro SA Petrobras",
+"t": "ACAD",
+"nome": "ACADIA PHARMACEUTICALS INC.",
+"tipo": "long",
+"giorni": 3,
+"rend": 3.1,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
+"t": "LYG",
+"nome": "Lloyds Banking Group PLC",
 "tipo": "long",
 "giorni": 3,
 "rend": 3.0,
-"conv": 55.0,
+"conv": null,
 "dconv": 0.0,
-"run": 6,
+"run": 0,
 "mancano": 4,
-"affid": "🟡 Media"
-},
-{
-"t": "ENVA",
-"nome": "Enova International, Inc.",
-"tipo": "long",
-"giorni": 3,
-"rend": 3.0,
-"conv": 50.0,
-"dconv": 3.0,
-"run": 6,
-"mancano": 4,
-"affid": "🟡 Media"
+"affid": ""
 },
 {
 "t": "MWA",
@@ -662,18 +494,6 @@
 "affid": "🔴 Bassa"
 },
 {
-"t": "PBR-A",
-"nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
-"tipo": "long",
-"giorni": 3,
-"rend": 2.7,
-"conv": 65.0,
-"dconv": 2.0,
-"run": 6,
-"mancano": 4,
-"affid": "🟡 Media"
-},
-{
 "t": "BAND",
 "nome": "BAND",
 "tipo": "short",
@@ -684,6 +504,18 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
+},
+{
+"t": "NLY",
+"nome": "ANNALY CAPITAL MANAGEMENT INC",
+"tipo": "long",
+"giorni": 4,
+"rend": 2.7,
+"conv": 68.0,
+"dconv": 0.0,
+"run": 1,
+"mancano": 3,
+"affid": "🟢 Alta"
 },
 {
 "t": "DKNG",
@@ -710,20 +542,8 @@
 "affid": ""
 },
 {
-"t": "MCHP",
-"nome": "MCHP",
-"tipo": "short",
-"giorni": 3,
-"rend": 2.7,
-"conv": 57.0,
-"dconv": 0.0,
-"run": 1,
-"mancano": 0,
-"affid": "🟡 Media"
-},
-{
-"t": "FIS",
-"nome": "Fidelity National Information Serv",
+"t": "PURR",
+"nome": "Hyperliquid Strategies Inc",
 "tipo": "long",
 "giorni": 3,
 "rend": 2.6,
@@ -734,16 +554,16 @@
 "affid": ""
 },
 {
-"t": "JBHT",
-"nome": "JBHT",
-"tipo": "short",
+"t": "RELY",
+"nome": "Remitly Global, Inc.",
+"tipo": "long",
 "giorni": 3,
 "rend": 2.6,
-"conv": 61.0,
+"conv": null,
 "dconv": 0.0,
-"run": 1,
-"mancano": 0,
-"affid": "🟡 Media"
+"run": 0,
+"mancano": 4,
+"affid": ""
 },
 {
 "t": "SYK",
@@ -758,16 +578,28 @@
 "affid": "🟢 Alta"
 },
 {
-"t": "TAL",
-"nome": "TAL Education Group",
+"t": "ENVA",
+"nome": "Enova International, Inc.",
+"tipo": "long",
+"giorni": 4,
+"rend": 2.5,
+"conv": 50.0,
+"dconv": 0.0,
+"run": 5,
+"mancano": 3,
+"affid": "🟡 Media"
+},
+{
+"t": "HMY",
+"nome": "Harmony Gold Mining Company Ltd",
 "tipo": "long",
 "giorni": 3,
 "rend": 2.4,
-"conv": 56.0,
-"dconv": -8.0,
-"run": 1,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
 "mancano": 4,
-"affid": "🟡 Media"
+"affid": ""
 },
 {
 "t": "AXGN",
@@ -780,6 +612,18 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
+},
+{
+"t": "BKR",
+"nome": "Baker Hughes Company",
+"tipo": "long",
+"giorni": 3,
+"rend": 2.3,
+"conv": 52.0,
+"dconv": -2.0,
+"run": 5,
+"mancano": 4,
+"affid": "🟡 Media"
 },
 {
 "t": "RARE",
@@ -830,27 +674,15 @@
 "affid": ""
 },
 {
-"t": "AA",
-"nome": "Alcoa Corp",
+"t": "IAG",
+"nome": "IAMGOLD Corp",
 "tipo": "long",
-"giorni": 3,
-"rend": 2.2,
-"conv": 48.0,
-"dconv": -2.0,
-"run": 4,
-"mancano": 4,
-"affid": "🟡 Media"
-},
-{
-"t": "AG",
-"nome": "First Majestic Silver Corp",
-"tipo": "long",
-"giorni": 3,
-"rend": 2.2,
+"giorni": 4,
+"rend": 2.1,
 "conv": 52.0,
-"dconv": 0.0,
-"run": 1,
-"mancano": 4,
+"dconv": 1.0,
+"run": 5,
+"mancano": 3,
 "affid": "🔴 Bassa"
 },
 {
@@ -866,6 +698,18 @@
 "affid": "🟡 Media"
 },
 {
+"t": "AGNC",
+"nome": "AGNC Investment Corp",
+"tipo": "long",
+"giorni": 3,
+"rend": 2.1,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
 "t": "TBBK",
 "nome": "TBBK",
 "tipo": "short",
@@ -876,6 +720,18 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
+},
+{
+"t": "GFI",
+"nome": "Gold Fields Limited",
+"tipo": "long",
+"giorni": 3,
+"rend": 2.1,
+"conv": 52.0,
+"dconv": 0.0,
+"run": 4,
+"mancano": 4,
+"affid": "🔴 Bassa"
 },
 {
 "t": "MMYT",
@@ -890,6 +746,18 @@
 "affid": ""
 },
 {
+"t": "BMY",
+"nome": "Bristol-Myers Squibb Company",
+"tipo": "long",
+"giorni": 4,
+"rend": 2.0,
+"conv": 71.0,
+"dconv": -1.0,
+"run": 6,
+"mancano": 3,
+"affid": "🟢 Alta"
+},
+{
 "t": "STUB",
 "nome": "STUB",
 "tipo": "short",
@@ -902,16 +770,16 @@
 "affid": "🔴 Bassa"
 },
 {
-"t": "HMY",
-"nome": "Harmony Gold Mining Company Ltd",
+"t": "PYPL",
+"nome": "PayPal Holdings, Inc.",
 "tipo": "long",
 "giorni": 3,
 "rend": 1.9,
-"conv": 56.0,
+"conv": null,
 "dconv": 0.0,
-"run": 1,
+"run": 0,
 "mancano": 4,
-"affid": "🔴 Bassa"
+"affid": ""
 },
 {
 "t": "PTRN",
@@ -938,11 +806,23 @@
 "affid": "🟢 Alta"
 },
 {
-"t": "HL",
-"nome": "Hecla Mining Co",
+"t": "ECG",
+"nome": "Everus Construction Group, Inc.",
+"tipo": "long",
+"giorni": 4,
+"rend": 1.9,
+"conv": 50.0,
+"dconv": 2.0,
+"run": 4,
+"mancano": 3,
+"affid": "🔴 Bassa"
+},
+{
+"t": "FIS",
+"nome": "Fidelity National Information Serv",
 "tipo": "long",
 "giorni": 3,
-"rend": 1.8,
+"rend": 1.7,
 "conv": null,
 "dconv": 0.0,
 "run": 0,
@@ -986,30 +866,6 @@
 "affid": ""
 },
 {
-"t": "ECG",
-"nome": "Everus Construction Group, Inc.",
-"tipo": "long",
-"giorni": 3,
-"rend": 1.7,
-"conv": 50.0,
-"dconv": 2.0,
-"run": 5,
-"mancano": 4,
-"affid": "🔴 Bassa"
-},
-{
-"t": "EIX",
-"nome": "Edison International",
-"tipo": "long",
-"giorni": 3,
-"rend": 1.6,
-"conv": 52.0,
-"dconv": 2.0,
-"run": 6,
-"mancano": 4,
-"affid": "🟡 Media"
-},
-{
 "t": "GRAB",
 "nome": "GRAB",
 "tipo": "short",
@@ -1044,6 +900,42 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
+},
+{
+"t": "CVE",
+"nome": "Cenovus Energy Incorporation",
+"tipo": "long",
+"giorni": 3,
+"rend": 1.5,
+"conv": 55.0,
+"dconv": 4.0,
+"run": 4,
+"mancano": 4,
+"affid": "🟡 Media"
+},
+{
+"t": "KGC",
+"nome": "Kinross Gold Corporation",
+"tipo": "long",
+"giorni": 3,
+"rend": 1.4,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
+"t": "PBR",
+"nome": "Petroleo Brasileiro SA Petrobras",
+"tipo": "long",
+"giorni": 4,
+"rend": 1.4,
+"conv": 58.0,
+"dconv": 0.0,
+"run": 6,
+"mancano": 3,
+"affid": "🟡 Media"
 },
 {
 "t": "AXTI",
@@ -1082,42 +974,6 @@
 "affid": ""
 },
 {
-"t": "GFI",
-"nome": "Gold Fields Limited",
-"tipo": "long",
-"giorni": 3,
-"rend": 1.2,
-"conv": 52.0,
-"dconv": 0.0,
-"run": 5,
-"mancano": 4,
-"affid": "🔴 Bassa"
-},
-{
-"t": "BCE",
-"nome": "BCE Inc",
-"tipo": "long",
-"giorni": 3,
-"rend": 1.2,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
-"t": "IAG",
-"nome": "IAMGOLD Corp",
-"tipo": "long",
-"giorni": 3,
-"rend": 1.1,
-"conv": 52.0,
-"dconv": 1.0,
-"run": 6,
-"mancano": 4,
-"affid": "🔴 Bassa"
-},
-{
 "t": "OSIS",
 "nome": "OSI Systems Inc",
 "tipo": "long",
@@ -1127,6 +983,18 @@
 "dconv": 0.0,
 "run": 1,
 "mancano": 7,
+"affid": "🟡 Media"
+},
+{
+"t": "EIX",
+"nome": "Edison International",
+"tipo": "long",
+"giorni": 4,
+"rend": 1.0,
+"conv": 52.0,
+"dconv": 5.0,
+"run": 5,
+"mancano": 3,
 "affid": "🟡 Media"
 },
 {
@@ -1142,6 +1010,30 @@
 "affid": "🟡 Media"
 },
 {
+"t": "NESR",
+"nome": "National Energy Services Reunited ",
+"tipo": "long",
+"giorni": 3,
+"rend": 1.0,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
+"t": "ORC",
+"nome": "Orchid Island Capital Inc",
+"tipo": "long",
+"giorni": 2,
+"rend": 1.0,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 5,
+"affid": ""
+},
+{
 "t": "SPY",
 "nome": "SPY",
 "tipo": "short",
@@ -1152,6 +1044,18 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
+},
+{
+"t": "PBR-A",
+"nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
+"tipo": "long",
+"giorni": 4,
+"rend": 0.9,
+"conv": 65.0,
+"dconv": 6.0,
+"run": 6,
+"mancano": 3,
+"affid": "🟡 Media"
 },
 {
 "t": "MNSO",
@@ -1193,25 +1097,13 @@
 "t": "CAMT",
 "nome": "CAMT",
 "tipo": "short",
-"giorni": 1,
+"giorni": 2,
 "rend": 0.9,
-"conv": 65.0,
-"dconv": 3.0,
-"run": 2,
-"mancano": 2,
+"conv": 68.0,
+"dconv": 5.0,
+"run": 3,
+"mancano": 1,
 "affid": "🔴 Bassa"
-},
-{
-"t": "KGC",
-"nome": "Kinross Gold Corporation",
-"tipo": "long",
-"giorni": 3,
-"rend": 0.8,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
 },
 {
 "t": "DUOL",
@@ -1322,6 +1214,18 @@
 "affid": ""
 },
 {
+"t": "PCG",
+"nome": "PG&E Corporation",
+"tipo": "long",
+"giorni": 4,
+"rend": 0.5,
+"conv": 51.0,
+"dconv": 4.0,
+"run": 4,
+"mancano": 3,
+"affid": "🟡 Media"
+},
+{
 "t": "ESNT",
 "nome": "ESNT",
 "tipo": "short",
@@ -1346,18 +1250,6 @@
 "affid": ""
 },
 {
-"t": "FSM",
-"nome": "Fortuna Mining Corp.",
-"tipo": "long",
-"giorni": 3,
-"rend": 0.4,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
 "t": "COUR",
 "nome": "COUR",
 "tipo": "short",
@@ -1368,18 +1260,6 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
-},
-{
-"t": "PCG",
-"nome": "PG&E Corporation",
-"tipo": "long",
-"giorni": 3,
-"rend": 0.3,
-"conv": 51.0,
-"dconv": 6.0,
-"run": 5,
-"mancano": 4,
-"affid": "🟡 Media"
 },
 {
 "t": "RSI",
@@ -1406,8 +1286,8 @@
 "affid": "🟢 Alta"
 },
 {
-"t": "PAAS",
-"nome": "Pan American Silver Corp.",
+"t": "HL",
+"nome": "Hecla Mining Co",
 "tipo": "long",
 "giorni": 3,
 "rend": 0.3,
@@ -1418,16 +1298,16 @@
 "affid": ""
 },
 {
-"t": "CDE",
-"nome": "Coeur Mining, Inc.",
+"t": "FSM",
+"nome": "Fortuna Mining Corp.",
 "tipo": "long",
 "giorni": 3,
 "rend": 0.2,
-"conv": 51.0,
+"conv": null,
 "dconv": 0.0,
-"run": 1,
+"run": 0,
 "mancano": 4,
-"affid": "🔴 Bassa"
+"affid": ""
 },
 {
 "t": "TE",
@@ -1466,8 +1346,32 @@
 "affid": "🔴 Bassa"
 },
 {
-"t": "HST",
-"nome": "HOST HOTELS & RESORTS, INC.",
+"t": "BCE",
+"nome": "BCE Inc",
+"tipo": "long",
+"giorni": 3,
+"rend": 0.1,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
+"t": "TAL",
+"nome": "TAL Education Group",
+"tipo": "long",
+"giorni": 3,
+"rend": 0.1,
+"conv": 56.0,
+"dconv": -6.0,
+"run": 1,
+"mancano": 4,
+"affid": "🟡 Media"
+},
+{
+"t": "PAAS",
+"nome": "Pan American Silver Corp.",
 "tipo": "long",
 "giorni": 3,
 "rend": 0.1,
@@ -1538,6 +1442,18 @@
 "affid": ""
 },
 {
+"t": "HST",
+"nome": "HOST HOTELS & RESORTS, INC.",
+"tipo": "long",
+"giorni": 3,
+"rend": 0.0,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
 "t": "TKC",
 "nome": "TKC",
 "tipo": "short",
@@ -1586,18 +1502,6 @@
 "affid": "🔴 Bassa"
 },
 {
-"t": "PATH",
-"nome": "UiPath Inc",
-"tipo": "long",
-"giorni": 3,
-"rend": 0.0,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
 "t": "FSLR",
 "nome": "FSLR",
 "tipo": "short",
@@ -1622,6 +1526,18 @@
 "affid": "🟢 Alta"
 },
 {
+"t": "AG",
+"nome": "First Majestic Silver Corp",
+"tipo": "long",
+"giorni": 3,
+"rend": 0.0,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
 "t": "GOF",
 "nome": "GOF",
 "tipo": "short",
@@ -1632,6 +1548,18 @@
 "run": 1,
 "mancano": 3,
 "affid": "🟢 Alta"
+},
+{
+"t": "AA",
+"nome": "Alcoa Corp",
+"tipo": "long",
+"giorni": 3,
+"rend": -0.1,
+"conv": 48.0,
+"dconv": -1.0,
+"run": 3,
+"mancano": 4,
+"affid": "🟡 Media"
 },
 {
 "t": "MOMO",
@@ -1730,18 +1658,6 @@
 "affid": "🔴 Bassa"
 },
 {
-"t": "DY",
-"nome": "Dycom Industries Inc",
-"tipo": "long",
-"giorni": 3,
-"rend": -0.6,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
 "t": "DYN",
 "nome": "DYN",
 "tipo": "short",
@@ -1826,6 +1742,18 @@
 "affid": "🔴 Bassa"
 },
 {
+"t": "WDC",
+"nome": "Western Digital Corporation",
+"tipo": "long",
+"giorni": 3,
+"rend": -0.7,
+"conv": 38.0,
+"dconv": 2.0,
+"run": 5,
+"mancano": 4,
+"affid": "🔴 Bassa"
+},
+{
 "t": "RCUS",
 "nome": "RCUS",
 "tipo": "short",
@@ -1860,6 +1788,18 @@
 "run": 1,
 "mancano": 7,
 "affid": "🟡 Media"
+},
+{
+"t": "CTVA",
+"nome": "Corteva, Inc.",
+"tipo": "long",
+"giorni": 3,
+"rend": -0.8,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
 },
 {
 "t": "SEDG",
@@ -1934,18 +1874,6 @@
 "affid": ""
 },
 {
-"t": "DKS",
-"nome": "DICK'S Sporting Goods, Inc.",
-"tipo": "long",
-"giorni": 3,
-"rend": -1.0,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
-},
-{
 "t": "CLDX",
 "nome": "CLDX",
 "tipo": "short",
@@ -1955,18 +1883,6 @@
 "dconv": 0.0,
 "run": 2,
 "mancano": 0,
-"affid": "🟡 Media"
-},
-{
-"t": "ACAD",
-"nome": "ACADIA PHARMACEUTICALS INC.",
-"tipo": "long",
-"giorni": 3,
-"rend": -1.0,
-"conv": 57.0,
-"dconv": 0.0,
-"run": 1,
-"mancano": 4,
 "affid": "🟡 Media"
 },
 {
@@ -1994,6 +1910,18 @@
 "affid": "🟡 Media"
 },
 {
+"t": "CDE",
+"nome": "Coeur Mining, Inc.",
+"tipo": "long",
+"giorni": 3,
+"rend": -1.2,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
 "t": "FN",
 "nome": "Fabrinet",
 "tipo": "long",
@@ -2006,8 +1934,8 @@
 "affid": "🔴 Bassa"
 },
 {
-"t": "FICO",
-"nome": "Fair Isaac Corp",
+"t": "ONON",
+"nome": "On Holding AG",
 "tipo": "long",
 "giorni": 3,
 "rend": -1.2,
@@ -2078,6 +2006,18 @@
 "affid": "🟡 Media"
 },
 {
+"t": "FICO",
+"nome": "Fair Isaac Corp",
+"tipo": "long",
+"giorni": 3,
+"rend": -1.3,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
 "t": "MGM",
 "nome": "MGM",
 "tipo": "short",
@@ -2100,6 +2040,18 @@
 "run": 1,
 "mancano": 0,
 "affid": "🔴 Bassa"
+},
+{
+"t": "PATH",
+"nome": "UiPath Inc",
+"tipo": "long",
+"giorni": 3,
+"rend": -1.4,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
 },
 {
 "t": "LPLA",
@@ -2186,28 +2138,16 @@
 "affid": "🔴 Bassa"
 },
 {
-"t": "ONON",
-"nome": "On Holding AG",
+"t": "DY",
+"nome": "Dycom Industries Inc",
 "tipo": "long",
 "giorni": 3,
-"rend": -1.8,
+"rend": -1.9,
 "conv": null,
 "dconv": 0.0,
 "run": 0,
 "mancano": 4,
 "affid": ""
-},
-{
-"t": "DAVE",
-"nome": "Dave Inc./DE",
-"tipo": "long",
-"giorni": 3,
-"rend": -1.8,
-"conv": 52.0,
-"dconv": 7.0,
-"run": 6,
-"mancano": 4,
-"affid": "🔴 Bassa"
 },
 {
 "t": "MONC.MI",
@@ -2219,6 +2159,18 @@
 "dconv": 0.0,
 "run": 0,
 "mancano": 0,
+"affid": ""
+},
+{
+"t": "QLYS",
+"nome": "Qualys, Inc.",
+"tipo": "long",
+"giorni": 3,
+"rend": -1.9,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
 "affid": ""
 },
 {
@@ -2234,6 +2186,18 @@
 "affid": ""
 },
 {
+"t": "DAVE",
+"nome": "Dave Inc./DE",
+"tipo": "long",
+"giorni": 4,
+"rend": -2.0,
+"conv": 52.0,
+"dconv": 6.0,
+"run": 5,
+"mancano": 3,
+"affid": "🔴 Bassa"
+},
+{
 "t": "HTO",
 "nome": "HTO",
 "tipo": "short",
@@ -2244,6 +2208,18 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
+},
+{
+"t": "AEO",
+"nome": "American Eagle Outfitters, Inc.",
+"tipo": "long",
+"giorni": 4,
+"rend": -2.2,
+"conv": 41.0,
+"dconv": 1.0,
+"run": 4,
+"mancano": 3,
+"affid": "🟡 Media"
 },
 {
 "t": "RVLV",
@@ -2294,16 +2270,16 @@
 "affid": "🟢 Alta"
 },
 {
-"t": "GAP",
-"nome": "The Gap, Inc.",
+"t": "STMMI.MI",
+"nome": "STMICROELECTRONICS",
 "tipo": "long",
 "giorni": 3,
 "rend": -2.5,
-"conv": 63.0,
-"dconv": 6.0,
-"run": 5,
+"conv": 35.0,
+"dconv": 5.0,
+"run": 6,
 "mancano": 4,
-"affid": "🟡 Media"
+"affid": "🔴 Bassa"
 },
 {
 "t": "TIT.MI",
@@ -2330,16 +2306,16 @@
 "affid": ""
 },
 {
-"t": "AEO",
-"nome": "American Eagle Outfitters, Inc.",
+"t": "CCL",
+"nome": "Carnival Corporation Ltd",
 "tipo": "long",
-"giorni": 3,
-"rend": -2.6,
-"conv": 41.0,
-"dconv": 2.0,
-"run": 5,
-"mancano": 4,
-"affid": "🟡 Media"
+"giorni": 4,
+"rend": -2.7,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 3,
+"affid": ""
 },
 {
 "t": "STMMI.MI",
@@ -2388,18 +2364,6 @@
 "run": 2,
 "mancano": 0,
 "affid": "🟡 Media"
-},
-{
-"t": "CTVA",
-"nome": "Corteva, Inc.",
-"tipo": "long",
-"giorni": 3,
-"rend": -3.0,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 4,
-"affid": ""
 },
 {
 "t": "VWO",
@@ -2498,6 +2462,18 @@
 "affid": "🟡 Media"
 },
 {
+"t": "DKS",
+"nome": "DICK'S Sporting Goods, Inc.",
+"tipo": "long",
+"giorni": 3,
+"rend": -3.6,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 4,
+"affid": ""
+},
+{
 "t": "CELC",
 "nome": "CELC",
 "tipo": "short",
@@ -2534,15 +2510,27 @@
 "affid": "🟢 Alta"
 },
 {
-"t": "ASO",
-"nome": "Academy Sports and Outdoors, Inc.",
+"t": "UMC",
+"nome": "United Microelectronics Corp",
 "tipo": "long",
-"giorni": 3,
+"giorni": 4,
 "rend": -4.0,
-"conv": 42.0,
+"conv": 46.0,
+"dconv": 1.0,
+"run": 6,
+"mancano": 3,
+"affid": "🔴 Bassa"
+},
+{
+"t": "GAP",
+"nome": "GAP INC",
+"tipo": "long",
+"giorni": 4,
+"rend": -4.2,
+"conv": 58.0,
 "dconv": 6.0,
 "run": 5,
-"mancano": 4,
+"mancano": 3,
 "affid": "🟡 Media"
 },
 {
@@ -2582,6 +2570,18 @@
 "affid": ""
 },
 {
+"t": "ASO",
+"nome": "Academy Sports and Outdoors, Inc.",
+"tipo": "long",
+"giorni": 4,
+"rend": -4.4,
+"conv": 42.0,
+"dconv": 8.0,
+"run": 4,
+"mancano": 3,
+"affid": "🟡 Media"
+},
+{
 "t": "BYND",
 "nome": "BYND",
 "tipo": "short",
@@ -2606,6 +2606,18 @@
 "affid": ""
 },
 {
+"t": "MU",
+"nome": "Micron Technology, Inc",
+"tipo": "long",
+"giorni": 4,
+"rend": -4.4,
+"conv": 48.0,
+"dconv": 11.0,
+"run": 6,
+"mancano": 3,
+"affid": "🔴 Bassa"
+},
+{
 "t": "BBOT",
 "nome": "BBOT",
 "tipo": "short",
@@ -2616,18 +2628,6 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
-},
-{
-"t": "WDC",
-"nome": "Western Digital Corporation",
-"tipo": "long",
-"giorni": 3,
-"rend": -4.6,
-"conv": 38.0,
-"dconv": 1.0,
-"run": 6,
-"mancano": 4,
-"affid": "🔴 Bassa"
 },
 {
 "t": "HWC",
@@ -2748,18 +2748,6 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
-},
-{
-"t": "UMC",
-"nome": "United Microelectronics Corp",
-"tipo": "long",
-"giorni": 3,
-"rend": -6.1,
-"conv": 47.0,
-"dconv": 4.0,
-"run": 6,
-"mancano": 4,
-"affid": "🔴 Bassa"
 },
 {
 "t": "QURE",
@@ -2942,18 +2930,6 @@
 "affid": ""
 },
 {
-"t": "MU",
-"nome": "Micron Technology, Inc",
-"tipo": "long",
-"giorni": 3,
-"rend": -10.3,
-"conv": 46.0,
-"dconv": 7.0,
-"run": 6,
-"mancano": 4,
-"affid": "🔴 Bassa"
-},
-{
 "t": "FIX",
 "nome": "FIX",
 "tipo": "short",
@@ -3046,9 +3022,9 @@
 "aggiunta": "2026-07-07",
 "conv": 62.0,
 "affid": "🟢 Alta",
-"salita": 50.0,
+"salita": 48.0,
 "perdita": 2.0,
-"prezzo": 61.53,
+"prezzo": 61.54,
 "ingresso": 54.64,
 "rend": 12.6,
 "dconv": 16.0,
@@ -3059,7 +3035,7 @@
 "avviso": "🎯 bersaglio raggiunto",
 "nota": "🤖 Promossa il 2026-07-07: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.5% e la convenienza (73) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 71.1752
+"soglia_suggerita": 71.1868
 },
 {
 "t": "T",
@@ -3067,14 +3043,14 @@
 "tipo": "long",
 "auto": true,
 "aggiunta": "2026-07-15",
-"conv": 56.0,
+"conv": 64.0,
 "affid": "🟢 Alta",
-"salita": 46.0,
-"perdita": 35.0,
+"salita": 64.0,
+"perdita": 18.0,
 "prezzo": 24.18,
 "ingresso": 21.43,
 "rend": 12.8,
-"dconv": -10.0,
+"dconv": -2.0,
 "bersaglio": 22.9092,
 "stop": 19.9226,
 "uscita": "",
@@ -3113,14 +3089,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-07-22",
-"conv": 63.0,
+"conv": 62.0,
 "affid": "🟡 Media",
-"salita": 52.0,
-"perdita": 7.0,
+"salita": 48.0,
+"perdita": 10.0,
 "prezzo": 422.41,
 "ingresso": 377.61,
 "rend": 11.9,
-"dconv": -12.0,
+"dconv": -13.0,
 "bersaglio": 458.2048,
 "stop": 346.1003,
 "uscita": "",
@@ -3136,14 +3112,14 @@
 "tipo": "long",
 "auto": true,
 "aggiunta": "2026-07-28",
-"conv": 59.0,
+"conv": 69.0,
 "affid": "🟡 Media",
-"salita": 51.0,
-"perdita": 36.0,
+"salita": 67.0,
+"perdita": 23.0,
 "prezzo": 107.8,
 "ingresso": 93.47,
 "rend": 15.3,
-"dconv": -18.0,
+"dconv": -8.0,
 "bersaglio": 100.1594,
 "stop": 86.448,
 "uscita": "",
@@ -3159,15 +3135,15 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-07-31",
-"conv": 45.0,
+"conv": 43.0,
 "affid": "🔴 Bassa",
-"salita": 54.0,
-"perdita": 28.0,
+"salita": 49.0,
+"perdita": 32.0,
 "prezzo": 23.43,
 "ingresso": 10.955,
 "rend": 113.9,
-"dconv": 4.0,
-"bersaglio": 19.9737,
+"dconv": 2.0,
+"bersaglio": 20.2003,
 "stop": 8.2102,
 "uscita": "",
 "incasso": "scesa 13% dal massimo (26.90) restando in guadagno (+113.9%): il guadagno si sta sgonfiando",
@@ -3320,14 +3296,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-08-20",
-"conv": 63.0,
+"conv": 64.0,
 "affid": "🔴 Bassa",
-"salita": 53.0,
-"perdita": 16.0,
+"salita": 56.0,
+"perdita": 13.0,
 "prezzo": 11.7,
 "ingresso": 11.24,
 "rend": 4.1,
-"dconv": -12.0,
+"dconv": -11.0,
 "bersaglio": 14.2411,
 "stop": 9.2776,
 "uscita": "",
@@ -3345,20 +3321,20 @@
 "aggiunta": "2026-09-02",
 "conv": 60.0,
 "affid": "🟢 Alta",
-"salita": 51.0,
-"perdita": 2.0,
-"prezzo": 24.47,
+"salita": 52.0,
+"perdita": 3.0,
+"prezzo": 24.53,
 "ingresso": 23.305,
-"rend": 5.0,
+"rend": 5.3,
 "dconv": 4.0,
-"bersaglio": 25.0708,
+"bersaglio": 25.0961,
 "stop": 22.256,
 "uscita": "",
-"incasso": "scesa 12% dal massimo (27.66) restando in guadagno (+5.0%): il guadagno si sta sgonfiando",
-"avviso": "💰 giù 12% dal massimo",
+"incasso": "scesa 11% dal massimo (27.66) restando in guadagno (+5.3%): il guadagno si sta sgonfiando",
+"avviso": "💰 giù 11% dal massimo",
 "nota": "🤖 Promossa il 2026-09-02: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.3% e la convenienza (56) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 28.3058
+"soglia_suggerita": 28.3752
 },
 {
 "t": "TTAN",
@@ -3366,14 +3342,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-09-14",
-"conv": 64.0,
+"conv": 65.0,
 "affid": "🔴 Bassa",
 "salita": 55.0,
-"perdita": 22.0,
+"perdita": 20.0,
 "prezzo": 67.5,
 "ingresso": 59.16,
 "rend": 14.1,
-"dconv": -7.0,
+"dconv": -6.0,
 "bersaglio": 82.8296,
 "stop": 47.6286,
 "uscita": "",
@@ -3389,14 +3365,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-09-16",
-"conv": 46.0,
+"conv": 47.0,
 "affid": "🔴 Bassa",
-"salita": 50.0,
-"perdita": 22.0,
+"salita": 52.0,
+"perdita": 23.0,
 "prezzo": 5.87,
 "ingresso": 3.87,
 "rend": 51.7,
-"dconv": -14.0,
+"dconv": -13.0,
 "bersaglio": 4.0973,
 "stop": 3.3986,
 "uscita": "",
@@ -3435,14 +3411,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-09-22",
-"conv": 55.0,
+"conv": 56.0,
 "affid": "🟡 Media",
-"salita": 44.0,
-"perdita": 15.0,
+"salita": 46.0,
+"perdita": 16.0,
 "prezzo": 117.35,
 "ingresso": 95.36,
 "rend": 23.1,
-"dconv": -10.0,
+"dconv": -9.0,
 "bersaglio": 104.012,
 "stop": 85.7427,
 "uscita": "",
@@ -3527,14 +3503,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-10-03",
-"conv": 54.0,
+"conv": 55.0,
 "affid": "🔴 Bassa",
-"salita": 49.0,
-"perdita": 39.0,
+"salita": 51.0,
+"perdita": 34.0,
 "prezzo": 12.08,
 "ingresso": 3.99,
 "rend": 202.8,
-"dconv": -12.0,
+"dconv": -11.0,
 "bersaglio": 6.2981,
 "stop": 2.5917,
 "uscita": "",
@@ -3575,9 +3551,9 @@
 "aggiunta": "2026-10-06",
 "conv": 53.0,
 "affid": "🟢 Alta",
-"salita": 49.0,
+"salita": 51.0,
 "perdita": 0.0,
-"prezzo": 55.51,
+"prezzo": 55.52,
 "ingresso": 54.095,
 "rend": 2.6,
 "dconv": -8.0,
@@ -3588,7 +3564,7 @@
 "avviso": "—",
 "nota": "🤖 Promossa il 2026-10-06: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.2% e la convenienza (66) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 64.2116
+"soglia_suggerita": 64.2231
 },
 {
 "t": "TDOC",
@@ -3665,22 +3641,22 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-10-13",
-"conv": 47.0,
+"conv": 50.0,
 "affid": "🟢 Alta",
-"salita": 48.0,
+"salita": 53.0,
 "perdita": 0.0,
-"prezzo": 45.91,
+"prezzo": 45.27,
 "ingresso": 42.3,
-"rend": 8.5,
-"dconv": -14.0,
+"rend": 7.0,
+"dconv": -11.0,
 "bersaglio": 43.8488,
 "stop": 40.6482,
 "uscita": "",
-"incasso": "bersaglio 43.85 raggiunto (sei a +8.5%): valuta di incassare",
+"incasso": "bersaglio 43.85 raggiunto (sei a +7.0%): valuta di incassare",
 "avviso": "🎯 bersaglio raggiunto",
 "nota": "🤖 Promossa il 2026-10-13: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +3.1% e la convenienza (67) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 53.1067
+"soglia_suggerita": 52.3664
 },
 {
 "t": "SPHR",
@@ -3688,14 +3664,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-10-19",
-"conv": 63.0,
+"conv": 62.0,
 "affid": "🟡 Media",
-"salita": 55.0,
-"perdita": 15.0,
+"salita": 53.0,
+"perdita": 17.0,
 "prezzo": 134.18,
 "ingresso": 105.27,
 "rend": 27.5,
-"dconv": -17.0,
+"dconv": -18.0,
 "bersaglio": 138.833,
 "stop": 92.473,
 "uscita": "",
@@ -3711,14 +3687,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-10-22",
-"conv": 52.0,
+"conv": 51.0,
 "affid": "🔴 Bassa",
-"salita": 48.0,
-"perdita": 12.0,
+"salita": 45.0,
+"perdita": 14.0,
 "prezzo": 52.8,
 "ingresso": 35.95,
 "rend": 46.9,
-"dconv": -23.0,
+"dconv": -24.0,
 "bersaglio": 49.0376,
 "stop": 32.5658,
 "uscita": "",
@@ -3734,14 +3710,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-10-28",
-"conv": 56.0,
+"conv": 59.0,
 "affid": "🟢 Alta",
-"salita": 52.0,
-"perdita": 6.0,
-"prezzo": 26.68,
+"salita": 51.0,
+"perdita": 7.0,
+"prezzo": 26.28,
 "ingresso": 25.76,
-"rend": 3.6,
-"dconv": -6.0,
+"rend": 2.0,
+"dconv": -3.0,
 "bersaglio": 27.2374,
 "stop": 24.483,
 "uscita": "",
@@ -3749,7 +3725,7 @@
 "avviso": "—",
 "nota": "🤖 Promossa il 2026-10-28: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.7% e la convenienza (64) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 30.8623
+"soglia_suggerita": 30.3996
 },
 {
 "t": "UCG.MI",
@@ -3757,22 +3733,22 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-10-29",
-"conv": 49.0,
+"conv": 52.0,
 "affid": "🟢 Alta",
-"salita": 49.0,
-"perdita": 4.0,
-"prezzo": 81.77,
+"salita": 48.0,
+"perdita": 2.0,
+"prezzo": 80.45,
 "ingresso": 73.88,
-"rend": 10.7,
-"dconv": -17.0,
+"rend": 8.9,
+"dconv": -14.0,
 "bersaglio": 80.46,
 "stop": 69.9967,
 "uscita": "",
-"incasso": "bersaglio 80.46 raggiunto (sei a +10.7%): valuta di incassare",
-"avviso": "🎯 bersaglio raggiunto",
+"incasso": "",
+"avviso": "—",
 "nota": "🤖 Promossa il 2026-10-29: dopo 4 giorni di Borsa di osservazione il prezzo è risalito di +3.2% e la convenienza (57) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 94.588
+"soglia_suggerita": 93.0611
 },
 {
 "t": "EEFT",
@@ -3928,9 +3904,9 @@
 "dconv": -4.0,
 "bersaglio": 58.5032,
 "stop": 38.0681,
-"uscita": "in perdita da 21 giorni di Borsa: valuta l'uscita",
+"uscita": "in perdita da 22 giorni di Borsa: valuta l'uscita",
 "incasso": "",
-"avviso": "⚠️ in perdita da 21 gg",
+"avviso": "⚠️ in perdita da 22 gg",
 "nota": "🤖 Promossa il 2026-11-23: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.4% e la convenienza (64) regge.",
 "mia_soglia": null,
 "soglia_suggerita": 50.8857
@@ -3964,14 +3940,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-11-27",
-"conv": 68.0,
+"conv": 67.0,
 "affid": "🟢 Alta",
-"salita": 49.0,
+"salita": 50.0,
 "perdita": 0.0,
 "prezzo": 65.97,
 "ingresso": 65.67,
 "rend": 0.5,
-"dconv": -3.0,
+"dconv": -4.0,
 "bersaglio": 69.5566,
 "stop": 63.299,
 "uscita": "",
@@ -4056,14 +4032,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-12-17",
-"conv": 75.0,
+"conv": 74.0,
 "affid": "🟡 Media",
-"salita": 49.0,
-"perdita": 11.0,
+"salita": 51.0,
+"perdita": 10.0,
 "prezzo": 140.81,
 "ingresso": 133.45,
 "rend": 5.5,
-"dconv": -2.0,
+"dconv": -3.0,
 "bersaglio": 175.8217,
 "stop": 114.2042,
 "uscita": "",
@@ -4102,14 +4078,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-12-18",
-"conv": 74.0,
+"conv": 75.0,
 "affid": "🔴 Bassa",
 "salita": 57.0,
-"perdita": 15.0,
-"prezzo": 29.79,
+"perdita": 16.0,
+"prezzo": 28.66,
 "ingresso": 30.02,
-"rend": -0.8,
-"dconv": -1.0,
+"rend": -4.5,
+"dconv": 0.0,
 "bersaglio": 48.1378,
 "stop": 25.1381,
 "uscita": "",
@@ -4117,7 +4093,7 @@
 "avviso": "—",
 "nota": "🤖 Promossa il 2026-12-18: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +6.6% e la convenienza (67) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 34.4598
+"soglia_suggerita": 33.1526
 },
 {
 "t": "HBAN",
@@ -4217,14 +4193,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-12-21",
-"conv": 71.0,
+"conv": 70.0,
 "affid": "🟢 Alta",
-"salita": 46.0,
+"salita": 47.0,
 "perdita": 1.0,
 "prezzo": 46.89,
 "ingresso": 46.76,
 "rend": 0.3,
-"dconv": 0.0,
+"dconv": -1.0,
 "bersaglio": 49.0852,
 "stop": 44.5579,
 "uscita": "",
@@ -4286,14 +4262,14 @@
 "tipo": "short",
 "auto": true,
 "aggiunta": "2026-12-22",
-"conv": 68.0,
+"conv": 67.0,
 "affid": "🟢 Alta",
-"salita": 55.0,
+"salita": 53.0,
 "perdita": 1.0,
 "prezzo": 1123.5,
 "ingresso": 1121.24,
 "rend": 0.2,
-"dconv": 0.0,
+"dconv": -1.0,
 "bersaglio": 1212.8302,
 "stop": 1045.3237,
 "uscita": "",
@@ -4325,6 +4301,52 @@
 "nota": "🤖 Promossa il 2026-12-23: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +3.0% e la convenienza (63) regge.",
 "mia_soglia": null,
 "soglia_suggerita": 23.5747
+},
+{
+"t": "JBHT",
+"nome": "JBHT",
+"tipo": "short",
+"auto": true,
+"aggiunta": "2026-12-24",
+"conv": 68.0,
+"affid": "🟡 Media",
+"salita": 53.0,
+"perdita": 4.0,
+"prezzo": 224.59,
+"ingresso": 224.59,
+"rend": 0.0,
+"dconv": 0.0,
+"bersaglio": 226.2418,
+"stop": 211.8021,
+"uscita": "",
+"incasso": "",
+"avviso": "—",
+"nota": "🤖 Promossa il 2026-12-24: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.6% e la convenienza (61) regge.",
+"mia_soglia": null,
+"soglia_suggerita": 259.796
+},
+{
+"t": "MCHP",
+"nome": "MCHP",
+"tipo": "short",
+"auto": true,
+"aggiunta": "2026-12-24",
+"conv": 64.0,
+"affid": "🟡 Media",
+"salita": 50.0,
+"perdita": 14.0,
+"prezzo": 66.85,
+"ingresso": 66.85,
+"rend": 0.0,
+"dconv": 0.0,
+"bersaglio": 65.802,
+"stop": 60.143,
+"uscita": "",
+"incasso": "",
+"avviso": "—",
+"nota": "🤖 Promossa il 2026-12-24: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.7% e la convenienza (57) regge.",
+"mia_soglia": null,
+"soglia_suggerita": 77.3292
 }
 ],
 "motivi": {
@@ -4386,13 +4408,25 @@
 "affid": "🔴 Bassa"
 },
 {
+"t": "ERO",
+"nome": "ERO",
+"tipo": "short",
+"conv": 67.0,
+"dconv": 0.0,
+"giorni": 3,
+"rend": 0.2,
+"salita": 49.0,
+"perdita": 20.0,
+"affid": "🔴 Bassa"
+},
+{
 "t": "NLY",
 "nome": "ANNALY CAPITAL MANAGEMENT INC",
 "tipo": "long",
 "conv": 68.0,
 "dconv": 0.0,
-"giorni": 3,
-"rend": 3.1,
+"giorni": 4,
+"rend": 2.7,
 "salita": 71.0,
 "perdita": 10.0,
 "affid": "🟢 Alta"
@@ -4402,15 +4436,15 @@
 "nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
 "tipo": "long",
 "conv": 65.0,
-"dconv": 2.0,
-"giorni": 3,
-"rend": 2.7,
+"dconv": 6.0,
+"giorni": 4,
+"rend": 0.9,
 "salita": 71.0,
-"perdita": 22.0,
+"perdita": 20.0,
 "affid": "🟡 Media"
 }
 ],
 "portafoglio": [],
 "richieste": [],
-"giro": "2026-12-23 22:25"
+"giro": "2026-12-24 08:08"
 }
