@@ -23951,7 +23951,15 @@
 "res": {
 "anticipo|7g": -5.62,
 "osservazione|7g": -8.9,
-"promozione|7g": -2.61
+"promozione|7g": -2.61,
+"anticipo|30g": -8.48,
+"osservazione|30g": -11.66,
+"promozione|30g": -5.56,
+"conferma|30g": -0.37,
+"anticipo|bersaglio": -8.48,
+"osservazione|bersaglio": -11.66,
+"promozione|bersaglio": -5.56,
+"conferma|bersaglio": -0.37
 }
 },
 {
@@ -26295,8 +26303,8 @@
 "obs_date": "2026-11-05",
 "pre_price": 184.65,
 "pre_date": "2026-11-06",
-"conf_price": null,
-"conf_date": null,
+"conf_price": 143.3188934326172,
+"conf_date": "2026-12-24",
 "target": 175.8217,
 "stop": 114.2042,
 "reliab": "🟡 Media",
@@ -26332,16 +26340,20 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-24",
+"prezzo": 143.3188934326172,
+"conv": 75,
+"prob_gain": 49,
+"prob_loss": 11,
+"reliab": "🟡 Media",
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"anticipo|7g": -22.38,
+"osservazione|7g": -22.38,
+"promozione|7g": 8.02
+}
 },
 {
 "ticker": "TYRA",
