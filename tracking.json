@@ -4377,11 +4377,11 @@
 "exit_notified": false,
 "incasso_notified": true,
 "incasso": {
-"gain": 5.0,
+"gain": 5.3,
 "max": 27.66,
 "max_date": "2026-10-23 17:30",
-"giu_dal_max": -11.5,
-"motivo": "scesa 12% dal massimo (27.66) restando in guadagno (+5.0%): il guadagno si sta sgonfiando",
+"giu_dal_max": -11.3,
+"motivo": "scesa 11% dal massimo (27.66) restando in guadagno (+5.3%): il guadagno si sta sgonfiando",
 "urgenza": "incassa",
 "tipo": "sgonfia"
 }
@@ -8022,11 +8022,11 @@
 "entry_check": "2026-12-23",
 "incasso_notified": true,
 "incasso": {
-"gain": 8.5,
+"gain": 7.0,
 "max": 45.97,
 "max_date": "2026-12-23 16:46",
-"giu_dal_max": -0.1,
-"motivo": "bersaglio 43.85 raggiunto (sei a +8.5%): valuta di incassare",
+"giu_dal_max": -1.5,
+"motivo": "bersaglio 43.85 raggiunto (sei a +7.0%): valuta di incassare",
 "urgenza": "incassa",
 "tipo": "bersaglio"
 }
@@ -9136,15 +9136,6 @@
 "auto": true,
 "notified": true,
 "entry_check": "2026-12-23",
-"incasso": {
-"gain": 10.7,
-"max": 84.5,
-"max_date": "2026-11-12 12:00",
-"giu_dal_max": -3.2,
-"motivo": "bersaglio 80.46 raggiunto (sei a +10.7%): valuta di incassare",
-"urgenza": "incassa",
-"tipo": "bersaglio"
-},
 "incasso_notified": true
 },
 "EEFT": {
@@ -9641,8 +9632,7 @@
 "max_date": "2026-12-02 19:13",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-23",
-"incasso_notified": true
+"entry_check": "2026-12-23"
 },
 "CHRW": {
 "kind": "short",
