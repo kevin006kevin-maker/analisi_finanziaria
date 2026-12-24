@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-24 09:55",
+"aggiornato": "2026-12-24 11:56",
 "short": [
 {
 "t": "CAMT",
@@ -34,7 +34,7 @@
 {
 "t": "NVDA",
 "nome": "Nvidia Corp",
-"conv": 67.0,
+"conv": 68.0,
 "prezzo": 140.81,
 "dal_max": -41.1,
 "perf": -25.3,
@@ -48,7 +48,7 @@
 {
 "t": "BMY",
 "nome": "Bristol-Myers Squibb Company",
-"conv": 67.0,
+"conv": 68.0,
 "prezzo": 56.1,
 "dal_max": -17.6,
 "perf": 2.5,
@@ -62,7 +62,7 @@
 {
 "t": "SAN",
 "nome": "Banco Santander S.A.",
-"conv": 66.0,
+"conv": 67.0,
 "prezzo": 11.34,
 "dal_max": -24.7,
 "perf": -4.5,
@@ -118,7 +118,7 @@
 {
 "t": "GAP",
 "nome": "GAP INC",
-"conv": 54.0,
+"conv": 55.0,
 "prezzo": 19.26,
 "dal_max": -33.9,
 "perf": -27.5,
@@ -242,6 +242,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "EIX",
+"nome": "EDISON INTERNATIONAL",
+"conv": 49.0,
+"prezzo": 64.36,
+"dal_max": -19.9,
+"perf": 7.1,
+"salita": 71.0,
+"perdita": 16.0,
+"affid": "🟡 Media",
+"settore": "nan",
+"perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 20% sotto il massimo dell'anno · ultimo anno +7%",
+"stato": "in osservazione"
+},
+{
 "t": "UMC",
 "nome": "United Microelectronics Corpora",
 "conv": 48.0,
@@ -253,20 +267,6 @@
 "affid": "🔴 Bassa",
 "settore": "Technology",
 "perche": "qualità del business 81/100 · ✅ conti che tengono · in saldo: 54% sotto il massimo dell'anno · ultimo anno +61%",
-"stato": "in osservazione"
-},
-{
-"t": "EIX",
-"nome": "EDISON INTERNATIONAL",
-"conv": 48.0,
-"prezzo": 64.36,
-"dal_max": -19.9,
-"perf": 7.1,
-"salita": 71.0,
-"perdita": 16.0,
-"affid": "🟡 Media",
-"settore": "nan",
-"perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 20% sotto il massimo dell'anno · ultimo anno +7%",
 "stato": "in osservazione"
 },
 {
@@ -312,6 +312,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "NCLH",
+"nome": "Norwegian Cruise Line Holdings Ltd",
+"conv": 40.0,
+"prezzo": 18.48,
+"dal_max": -26.1,
+"perf": -20.2,
+"salita": 64.0,
+"perdita": 24.0,
+"affid": "🟡 Media",
+"settore": "Hotels, Restaurants & Leisure",
+"perche": "qualità nella media 49/100 · ✅ conti che tengono · ROIC 5% · in saldo: 26% sotto il massimo dell'anno · ricavi 3 anni +27%/anno",
+"stato": ""
+},
+{
 "t": "WDC",
 "nome": "Western Digital Corporation",
 "conv": 40.0,
@@ -326,23 +340,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "NCLH",
-"nome": "Norwegian Cruise Line Holdings Ltd",
-"conv": 39.0,
-"prezzo": 18.48,
-"dal_max": -26.1,
-"perf": -20.2,
-"salita": 64.0,
-"perdita": 24.0,
-"affid": "🟡 Media",
-"settore": "Hotels, Restaurants & Leisure",
-"perche": "qualità nella media 49/100 · ✅ conti che tengono · ROIC 5% · in saldo: 26% sotto il massimo dell'anno · ricavi 3 anni +27%/anno",
-"stato": ""
-},
-{
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
-"conv": 33.0,
+"conv": 34.0,
 "prezzo": 41.94,
 "dal_max": -39.5,
 "perf": 89.8,
