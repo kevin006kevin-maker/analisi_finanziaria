@@ -27342,5 +27342,62 @@
 "prob_loss": null,
 "conv": 58,
 "res": {}
+},
+{
+"ticker": "MCHP",
+"kind": "short",
+"date": "2026-12-24",
+"promo_price": 61.22,
+"obs_price": 56.275,
+"obs_date": "2026-11-06",
+"pre_price": null,
+"pre_date": null,
+"conf_price": null,
+"conf_date": null,
+"target": null,
+"stop": 60.143,
+"reliab": "🟡 Media",
+"prob_gain": 50,
+"prob_loss": 14,
+"conv": 64,
+"passaggi": {
+"osservazione": {
+"data": "2026-11-06 18:27",
+"prezzo": 56.275,
+"conv": 61,
+"prob_gain": 56,
+"prob_loss": 6,
+"reliab": "🟡 Media",
+"mkt": -5.0231
+},
+"anticipo": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-24 08:03",
+"prezzo": 61.22,
+"conv": 64,
+"prob_gain": 50,
+"prob_loss": 14,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
