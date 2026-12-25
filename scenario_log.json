@@ -27449,5 +27449,62 @@
 }
 },
 "res": {}
+},
+{
+"ticker": "MRP",
+"kind": "short",
+"date": "2026-12-25",
+"promo_price": 23.66,
+"obs_price": 22.16,
+"obs_date": "2026-12-17",
+"pre_price": null,
+"pre_date": null,
+"conf_price": null,
+"conf_date": null,
+"target": 24.6904,
+"stop": 21.9302,
+"reliab": "🟢 Alta",
+"prob_gain": 52,
+"prob_loss": 6,
+"conv": 73,
+"passaggi": {
+"osservazione": {
+"data": "2026-12-17 15:36",
+"prezzo": 22.16,
+"conv": 72,
+"prob_gain": 56,
+"prob_loss": 6,
+"reliab": "🟢 Alta",
+"mkt": -3.3396
+},
+"anticipo": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-25 08:07",
+"prezzo": 23.66,
+"conv": 73,
+"prob_gain": 52,
+"prob_loss": 6,
+"reliab": "🟢 Alta",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
