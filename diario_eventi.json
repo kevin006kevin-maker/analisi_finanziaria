@@ -1,153 +1,5 @@
 [
 {
-"episodio": "short:COUR:2026-10-01",
-"ticker": "COUR",
-"kind": "short",
-"evento": "salita_2pct",
-"scritto_il": "2026-10-01 09:16",
-"data": "2026-10-01 09:10",
-"prezzo": 4.96,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
-"mkt": null,
-"fonte": "osservazione",
-"note": "prezzo salito di almeno il 2% da 4.67",
-"dovuto_il": null,
-"soglie": null,
-"stop": null,
-"atr": null
-},
-{
-"episodio": "short:CTVA:2026-10-01",
-"ticker": "CTVA",
-"kind": "short",
-"evento": "ingresso_osservazione",
-"scritto_il": "2026-10-01 16:46",
-"data": "2026-10-01 16:46",
-"prezzo": 12.3399,
-"conv": 81,
-"prob_gain": 96,
-"prob_loss": 0,
-"reliab": "🔴 Bassa",
-"mkt": -0.2598,
-"fonte": "osservazione",
-"note": null,
-"dovuto_il": null,
-"soglie": {
-"media50": 80.3918,
-"media20": 78.398,
-"quattro_atr": 39.4511,
-"meta_caduta": 51.425,
-"bollinger": 110.1726,
-"consigliata": 39.4511
-},
-"stop": null,
-"atr": 6.7778,
-"res": {
-"7g": 13.62,
-"30g": -3.12,
-"soglia": -3.12
-},
-"res_soglia": {
-"media50": {
-"ret": -3.12,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": -3.12,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -3.12,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -3.12,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -3.12,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -3.12,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
-"episodio": "short:ENLT:2026-10-01",
-"ticker": "ENLT",
-"kind": "short",
-"evento": "ingresso_osservazione",
-"scritto_il": "2026-10-01 16:46",
-"data": "2026-10-01 16:46",
-"prezzo": 64.78,
-"conv": 69,
-"prob_gain": 54,
-"prob_loss": 9,
-"reliab": "🟡 Media",
-"mkt": -0.2598,
-"fonte": "osservazione",
-"note": null,
-"dovuto_il": null,
-"soglie": {
-"media50": 78.7636,
-"media20": 72.7445,
-"quattro_atr": 75.732,
-"meta_caduta": 78.19,
-"bollinger": 80.0137,
-"consigliata": 75.732
-},
-"stop": 59.304,
-"atr": 2.738,
-"res": {
-"7g": 3.54,
-"30g": 2.54,
-"soglia": 2.54
-},
-"res_soglia": {
-"media50": {
-"ret": 2.54,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": 12.29,
-"toccato": true,
-"giorni": 26
-},
-"quattro_atr": {
-"ret": 2.54,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 2.54,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": 2.54,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": 2.54,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
 "episodio": "short:GRND:2026-10-01",
 "ticker": "GRND",
 "kind": "short",
@@ -39397,5 +39249,32 @@
 },
 "stop": 22.1902,
 "atr": 0.7349
+},
+{
+"episodio": "long:PBR:2026-12-25",
+"ticker": "PBR",
+"kind": "long",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-12-25 10:01",
+"data": "2026-12-25 10:01",
+"prezzo": 16.38,
+"conv": 74,
+"prob_gain": 70,
+"prob_loss": 21,
+"reliab": "🟡 Media",
+"mkt": 3.4548,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 18.7406,
+"media20": null,
+"quattro_atr": 18.3635,
+"meta_caduta": 21.27,
+"bollinger": 17.3206,
+"consigliata": 18.3635
+},
+"stop": 15.3883,
+"atr": 0.4959
 }
 ]
