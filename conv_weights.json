@@ -3,50 +3,20 @@
 "short": {
 "versione": 2,
 "data": "2026-12-25",
-"adottati": true,
-"righe": 6402,
-"giorni": 49,
-"scartate_frazionamenti": 273,
-"confine": "2026-09-24",
-"righe_train": 4149,
-"righe_verifica": 2253,
-"ordina_meglio_appresi": 0.2933,
-"ordina_meglio_a_mano": 0.1773,
-"asticella": 0.1873,
-"esito": "adottati: ordinano meglio dei pesi a mano",
-"quota_appresa": 0.6,
-"fattori_spenti": [
-"riskadj",
-"prob",
-"relstrength"
-]
+"adottati": false,
+"righe": 1615,
+"giorni": 14,
+"scartate_frazionamenti": 55,
+"esito": "servono almeno 150 righe e 15 giornate distinte: ho 1615 righe in 14 giornate"
 },
 "long": {
 "versione": 2,
 "data": "2026-12-25",
 "adottati": false,
-"righe": 3272,
-"giorni": 49,
-"scartate_frazionamenti": 41,
-"confine": "2026-09-24",
-"righe_train": 2151,
-"righe_verifica": 1121,
-"ordina_meglio_appresi": 0.0347,
-"ordina_meglio_a_mano": 0.0338,
-"asticella": 0.0438,
-"esito": "sulle giornate di verifica i pesi imparati non ordinano i titoli meglio di quelli impostati a mano (o non li ordinano affatto): tengo quelli a mano"
+"righe": 899,
+"giorni": 14,
+"scartate_frazionamenti": 5,
+"esito": "servono almeno 150 righe e 15 giornate distinte: ho 899 righe in 14 giornate"
 }
-},
-"short": {
-"oversold": 0.335,
-"rebound": 0.23,
-"momentum": 0.077,
-"discount": 0.186,
-"riskadj": 0.0,
-"ddpen": 1.446,
-"histcheap": 0.699,
-"trend": 0.487,
-"prob": 0.0,
-"relstrength": 0.0
 }
 }
