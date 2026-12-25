@@ -278,5 +278,61 @@
 "retroattiva": true,
 "atr_pct": 1.6852,
 "ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-12-01:long:NLY:bassa_volatilita",
+"giorno": "2026-12-01",
+"metodo": "bassa_volatilita",
+"kind": "long",
+"ticker": "NLY",
+"nome": "Annaly Capital Management, Inc.",
+"prezzo": 17.559999465942383,
+"profilo": "2026-12-01:long:NLY:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.7513,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-01:long:BMY:bassa_volatilita",
+"giorno": "2026-12-01",
+"metodo": "bassa_volatilita",
+"kind": "long",
+"ticker": "BMY",
+"nome": "BRISTOL-MYERS SQUIBB COMPANY",
+"prezzo": 62.150001525878906,
+"profilo": "2026-12-01:long:BMY:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.7652,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-01:long:DAVE:qualita_forza",
+"giorno": "2026-12-01",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "DAVE",
+"nome": "Dave Inc./DE",
+"prezzo": 244.19000244140625,
+"profilo": "2026-12-01:long:DAVE:troppi_dello_stesso_settore",
+"origine_viva": "scartata:troppi_dello_stesso_settore",
+"retroattiva": false,
+"atr_pct": 8.4562,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-01:long:FFIV:qualita_forza",
+"giorno": "2026-12-01",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "FFIV",
+"nome": "F5, Inc.",
+"prezzo": 328.6400146484375,
+"profilo": "2026-12-01:long:FFIV:troppi_dello_stesso_settore",
+"origine_viva": "scartata:troppi_dello_stesso_settore",
+"retroattiva": false,
+"atr_pct": 4.502,
+"ora": "2026-12-25 07:14"
 }
 ]
