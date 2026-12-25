@@ -712,5 +712,33 @@
 "retroattiva": true,
 "atr_pct": 9.3453,
 "ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-11-24:long:HST:bassa_volatilita",
+"giorno": "2026-11-24",
+"metodo": "bassa_volatilita",
+"kind": "long",
+"ticker": "HST",
+"nome": "HOST HOTELS & RESORTS, INC.",
+"prezzo": 24.739999771118164,
+"profilo": "2026-11-24:long:HST:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.5071,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-11-24:long:XLE:bassa_volatilita",
+"giorno": "2026-11-24",
+"metodo": "bassa_volatilita",
+"kind": "long",
+"ticker": "XLE",
+"nome": "State Street Energy Select Sect",
+"prezzo": 59.869998931884766,
+"profilo": "2026-11-24:long:XLE:convenienza_sotto_cancello",
+"origine_viva": "scartata:convenienza_sotto_cancello",
+"retroattiva": false,
+"atr_pct": 2.5504,
+"ora": "2026-12-25 07:14"
 }
 ]
