@@ -39438,5 +39438,32 @@
 },
 "stop": 11.0329,
 "atr": 0.7436
+},
+{
+"episodio": "long:GAP:2026-12-25",
+"ticker": "GAP",
+"kind": "long",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-12-25 19:34",
+"data": "2026-12-25 19:33",
+"prezzo": 19.15,
+"conv": 69,
+"prob_gain": 69,
+"prob_loss": 18,
+"reliab": "🟡 Media",
+"mkt": 3.4548,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 21.4292,
+"media20": 20.63,
+"quattro_atr": 22.4188,
+"meta_caduta": 21.47,
+"bollinger": 23.6333,
+"consigliata": 21.4292
+},
+"stop": 17.5156,
+"atr": 0.8172
 }
 ]
