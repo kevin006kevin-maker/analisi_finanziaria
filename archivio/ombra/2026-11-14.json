@@ -348,5 +348,61 @@
 "retroattiva": true,
 "atr_pct": 9.4749,
 "ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-11-14:short:KDP:vicino_massimi",
+"giorno": "2026-11-14",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "KDP",
+"nome": "KDP",
+"prezzo": 36.34000015258789,
+"profilo": "2026-11-14:short:KDP:sconto_insufficiente",
+"origine_viva": "scartata:sconto_insufficiente",
+"retroattiva": false,
+"atr_pct": 3.3603,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-11-14:short:SENS:vicino_massimi",
+"giorno": "2026-11-14",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "SENS",
+"nome": "SENS",
+"prezzo": 10.039999961853027,
+"profilo": "2026-11-14:short:SENS:poco_scambiato",
+"origine_viva": "scartata:poco_scambiato",
+"retroattiva": false,
+"atr_pct": 9.3556,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-11-14:long:HST:vicino_massimi",
+"giorno": "2026-11-14",
+"metodo": "vicino_massimi",
+"kind": "long",
+"ticker": "HST",
+"nome": "Host Hotels & Resorts, Inc.",
+"prezzo": 25.5,
+"profilo": "2026-11-14:long:HST:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.3279,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-11-14:long:HTFL:qualita_forza",
+"giorno": "2026-11-14",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "HTFL",
+"nome": "Heartflow, Inc",
+"prezzo": 59.91999816894531,
+"profilo": "2026-11-14:long:HTFL:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 5.5607,
+"ora": "2026-12-25 07:14"
 }
 ]
