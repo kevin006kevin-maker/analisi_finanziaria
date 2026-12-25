@@ -362,5 +362,61 @@
 "retroattiva": false,
 "atr_pct": 3.4217,
 "ora": "2026-12-18 07:18"
+},
+{
+"id": "2026-12-17:long:FFIV:vicino_massimi",
+"giorno": "2026-12-17",
+"metodo": "vicino_massimi",
+"kind": "long",
+"ticker": "FFIV",
+"nome": "F5, Inc.",
+"prezzo": 436.95001220703125,
+"profilo": "2026-12-17:long:FFIV:sconto_insufficiente",
+"origine_viva": "scartata:sconto_insufficiente",
+"retroattiva": false,
+"atr_pct": 5.1731,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-17:short:BAC:bassa_volatilita",
+"giorno": "2026-12-17",
+"metodo": "bassa_volatilita",
+"kind": "short",
+"ticker": "BAC",
+"nome": "BAC",
+"prezzo": 46.04499816894531,
+"profilo": "2026-12-17:short:BAC:rischio_rendimento",
+"origine_viva": "scartata:rischio_rendimento",
+"retroattiva": false,
+"atr_pct": 2.5193,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-17:long:QLYS:qualita_forza",
+"giorno": "2026-12-17",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "QLYS",
+"nome": "Qualys, Inc.",
+"prezzo": 224.2899932861328,
+"profilo": "2026-12-17:long:QLYS:sconto_insufficiente",
+"origine_viva": "scartata:sconto_insufficiente",
+"retroattiva": false,
+"atr_pct": 6.7924,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-17:long:GRAL:qualita_forza",
+"giorno": "2026-12-17",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "GRAL",
+"nome": "Grail Inc",
+"prezzo": 90.98750305175781,
+"profilo": "2026-12-17:long:GRAL:convenienza_sotto_cancello",
+"origine_viva": "scartata:convenienza_sotto_cancello",
+"retroattiva": false,
+"atr_pct": 10.3466,
+"ora": "2026-12-25 07:14"
 }
 ]
