@@ -82,5 +82,47 @@
 "retroattiva": false,
 "atr_pct": 3.9481,
 "ora": "2026-12-07 08:15"
+},
+{
+"id": "2026-12-06:long:ENI.MI:bassa_volatilita",
+"giorno": "2026-12-06",
+"metodo": "bassa_volatilita",
+"kind": "long",
+"ticker": "ENI.MI",
+"nome": "ENI",
+"prezzo": 24.790000915527344,
+"profilo": "2026-12-06:long:ENI.MI:sconto_insufficiente",
+"origine_viva": "scartata:sconto_insufficiente",
+"retroattiva": false,
+"atr_pct": 1.9328,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-06:long:EEM:bassa_volatilita",
+"giorno": "2026-12-06",
+"metodo": "bassa_volatilita",
+"kind": "long",
+"ticker": "EEM",
+"nome": "EEM",
+"prezzo": 59.130001068115234,
+"profilo": "2026-12-06:long:EEM:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.7162,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-06:long:FRHC:qualita_forza",
+"giorno": "2026-12-06",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "FRHC",
+"nome": "Freedom Holding Corp",
+"prezzo": 131.00999450683594,
+"profilo": "2026-12-06:long:FRHC:convenienza_sotto_cancello",
+"origine_viva": "scartata:convenienza_sotto_cancello",
+"retroattiva": false,
+"atr_pct": 11.0587,
+"ora": "2026-12-25 07:14"
 }
 ]
