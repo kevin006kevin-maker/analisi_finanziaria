@@ -1412,5 +1412,47 @@
 "retroattiva": true,
 "atr_pct": 6.5073,
 "ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-09-15:long:ONON:sistema_vero",
+"giorno": "2026-09-15",
+"metodo": "sistema_vero",
+"kind": "long",
+"ticker": "ONON",
+"nome": "On Holding AG",
+"prezzo": 26.76,
+"profilo": "2026-09-15:long:ONON:fine_osservazione",
+"origine_viva": "comprata:fine_osservazione",
+"retroattiva": false,
+"atr_pct": 3.8075,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-09-15:long:FIS:sistema_vero",
+"giorno": "2026-09-15",
+"metodo": "sistema_vero",
+"kind": "long",
+"ticker": "FIS",
+"nome": "Fidelity National Information Serv",
+"prezzo": 37.34,
+"profilo": "2026-09-15:long:FIS:fine_osservazione",
+"origine_viva": "comprata:fine_osservazione",
+"retroattiva": false,
+"atr_pct": 3.7759,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-09-15:short:KVUE:vicino_massimi",
+"giorno": "2026-09-15",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "KVUE",
+"nome": "KVUE",
+"prezzo": 17.920000076293945,
+"profilo": "2026-09-15:short:KVUE:rischio_rendimento",
+"origine_viva": "scartata:rischio_rendimento",
+"retroattiva": true,
+"atr_pct": 2.0561,
+"ora": "2026-12-25 07:14"
 }
 ]
