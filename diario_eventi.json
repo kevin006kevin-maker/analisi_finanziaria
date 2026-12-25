@@ -39465,5 +39465,32 @@
 },
 "stop": 17.5156,
 "atr": 0.8172
+},
+{
+"episodio": "long:PBR-A:2026-12-25",
+"ticker": "PBR-A",
+"kind": "long",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-12-25 19:34",
+"data": "2026-12-25 19:33",
+"prezzo": 14.57,
+"conv": 67,
+"prob_gain": 61,
+"prob_loss": 28,
+"reliab": "🟡 Media",
+"mkt": 3.4548,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 16.63,
+"media20": null,
+"quattro_atr": 16.306,
+"meta_caduta": 19.05,
+"bollinger": 15.3967,
+"consigliata": 16.306
+},
+"stop": 13.702,
+"atr": 0.434
 }
 ]
