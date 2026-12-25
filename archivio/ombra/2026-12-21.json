@@ -362,5 +362,61 @@
 "retroattiva": false,
 "atr_pct": 6.5301,
 "ora": "2026-12-22 07:10"
+},
+{
+"id": "2026-12-21:short:AAPL:vicino_massimi",
+"giorno": "2026-12-21",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "AAPL",
+"nome": "AAPL",
+"prezzo": 337.760009765625,
+"profilo": "2026-12-21:short:AAPL:sconto_insufficiente",
+"origine_viva": "scartata:sconto_insufficiente",
+"retroattiva": false,
+"atr_pct": 2.201,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-21:short:PFE:bassa_volatilita",
+"giorno": "2026-12-21",
+"metodo": "bassa_volatilita",
+"kind": "short",
+"ticker": "PFE",
+"nome": "PFE",
+"prezzo": 25.790000915527344,
+"profilo": "2026-12-21:short:PFE:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.6874,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-21:long:QQQ:bassa_volatilita",
+"giorno": "2026-12-21",
+"metodo": "bassa_volatilita",
+"kind": "long",
+"ticker": "QQQ",
+"nome": "QQQ",
+"prezzo": 677.9000244140625,
+"profilo": "2026-12-21:long:QQQ:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.623,
+"ora": "2026-12-25 07:14"
+},
+{
+"id": "2026-12-21:short:MTDR:qualita_forza",
+"giorno": "2026-12-21",
+"metodo": "qualita_forza",
+"kind": "short",
+"ticker": "MTDR",
+"nome": "Matador Resources Company",
+"prezzo": 43.65,
+"profilo": "2026-12-21:short:MTDR:promozione",
+"origine_viva": "comprata:promozione",
+"retroattiva": false,
+"atr_pct": 3.8638,
+"ora": "2026-12-25 07:14"
 }
 ]
