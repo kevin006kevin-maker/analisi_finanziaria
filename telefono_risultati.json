@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-26 21:49",
+"aggiornato": "2026-12-27 08:12",
 "metodi": {
 "short": {
 "vendite": [
@@ -68,22 +68,22 @@
 "scelte": 241,
 "vendite": {
 "soglia": {
-"n": 120,
-"med": -3.0,
-"hit": 32.0,
+"n": 121,
+"med": -2.99,
+"hit": 31.0,
 "eccesso": null
 },
 "7g": {
-"n": 197,
-"med": -0.02,
+"n": 198,
+"med": 0.03,
 "hit": 50.0,
-"eccesso": 0.13
+"eccesso": 0.14
 },
 "30g": {
-"n": 120,
-"med": -3.0,
+"n": 121,
+"med": -2.99,
 "hit": 31.0,
-"eccesso": -0.94
+"eccesso": -1.0
 }
 }
 },
@@ -100,8 +100,8 @@
 "eccesso": null
 },
 "7g": {
-"n": 163,
-"med": 0.7,
+"n": 167,
+"med": 0.75,
 "hit": 63.0,
 "eccesso": 0.42
 },
@@ -195,7 +195,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 106,
+"scelte": 108,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -204,10 +204,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 78,
+"n": 79,
 "med": 0.81,
-"hit": 55.0,
-"eccesso": 0.2
+"hit": 56.0,
+"eccesso": 0.19
 },
 "30g": {
 "n": 0,
@@ -278,22 +278,22 @@
 "scelte": 418,
 "vendite": {
 "soglia": {
-"n": 292,
-"med": -2.04,
+"n": 293,
+"med": -2.01,
 "hit": 37.0,
 "eccesso": null
 },
 "7g": {
-"n": 371,
+"n": 372,
 "med": -0.09,
 "hit": 49.0,
-"eccesso": 0.05
+"eccesso": 0.06
 },
 "30g": {
-"n": 292,
-"med": -2.13,
+"n": 293,
+"med": -2.07,
 "hit": 36.0,
-"eccesso": 0.11
+"eccesso": 0.07
 }
 }
 },
@@ -310,8 +310,8 @@
 "eccesso": null
 },
 "7g": {
-"n": 283,
-"med": 0.34,
+"n": 287,
+"med": 0.38,
 "hit": 56.0,
 "eccesso": 0.22
 },
@@ -356,8 +356,8 @@
 "scelte": 300,
 "vendite": {
 "soglia": {
-"n": 217,
-"med": -1.27,
+"n": 218,
+"med": -1.25,
 "hit": 41.0,
 "eccesso": null
 },
@@ -365,13 +365,13 @@
 "n": 268,
 "med": 0.32,
 "hit": 54.0,
-"eccesso": 0.32
+"eccesso": 0.34
 },
 "30g": {
-"n": 217,
+"n": 218,
 "med": -1.27,
 "hit": 40.0,
-"eccesso": 1.22
+"eccesso": 1.2
 }
 }
 },
@@ -405,7 +405,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 657,
+"scelte": 659,
 "vendite": {
 "soglia": {
 "n": 530,
@@ -414,7 +414,7 @@
 "eccesso": null
 },
 "7g": {
-"n": 625,
+"n": 626,
 "med": -0.23,
 "hit": 49.0,
 "eccesso": 0.2
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-26 13:13",
+"aggiornato": "2026-12-27 07:11",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -565,8 +565,8 @@
 "eccesso": null
 },
 "30g": {
-"n": 63,
-"med": -1.23,
+"n": 64,
+"med": -1.25,
 "hit": 38.0,
 "eccesso": 1.05
 },
@@ -660,7 +660,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 44,
+"scelte": 46,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -775,10 +775,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 101,
-"med": -1.21,
-"hit": 37.0,
-"eccesso": 0.6
+"n": 102,
+"med": -1.22,
+"hit": 36.0,
+"eccesso": 0.59
 },
 "365g": {
 "n": 0,
@@ -870,7 +870,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 256,
+"scelte": 258,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -879,9 +879,9 @@
 "eccesso": null
 },
 "30g": {
-"n": 201,
+"n": 202,
 "med": -2.2,
-"hit": 37.0,
+"hit": 38.0,
 "eccesso": 0.2
 },
 "365g": {
@@ -905,7 +905,7 @@
 },
 "bassa_volatilita": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 63 occasioni misurate a 30 giorni (ne servono almeno 30) e 9 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 64 occasioni misurate a 30 giorni (ne servono almeno 30) e 9 giornate con entrambi (ne servono 15)."
 },
 "qualita_forza": {
 "stato": "no",
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-26 13:13",
+"aggiornato": "2026-12-27 07:11",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -973,7 +973,7 @@
 {
 "chiave": "s2_anticipo",
 "nome": "Appena entra in «In anticipo»",
-"quante": 195,
+"quante": 196,
 "celle": {
 "soglia": {
 "n": 182,
@@ -982,16 +982,16 @@
 "netto": -3.31
 },
 "7g": {
-"n": 192,
-"med": -0.61,
+"n": 193,
+"med": -0.63,
 "hit": 48.0,
-"netto": -2.45
+"netto": -2.46
 },
 "30g": {
-"n": 182,
-"med": -3.27,
+"n": 183,
+"med": -3.41,
 "hit": 39.0,
-"netto": -3.17
+"netto": -3.22
 }
 }
 },
@@ -1079,7 +1079,7 @@
 },
 {
 "nome": "Appena entra in «In anticipo»",
-"quante": 200,
+"quante": 201,
 "passa": 74.0
 },
 {
@@ -1386,25 +1386,25 @@
 "calcolata_il": "2026-12-26 19:21"
 },
 "righe": {
-"archivio/scatti": 28164,
-"archivio/mondo": 130,
-"archivio/settori": 1430,
-"archivio/profili": 30861,
-"archivio/notizie": 4970,
-"archivio/esiti": 67433,
-"archivio/osservazioni": 28205,
-"archivio/regole": 97,
-"archivio/ombra": 7727,
+"archivio/scatti": 28424,
+"archivio/mondo": 131,
+"archivio/settori": 1441,
+"archivio/profili": 31017,
+"archivio/notizie": 4988,
+"archivio/esiti": 67589,
+"archivio/osservazioni": 28604,
+"archivio/regole": 98,
+"archivio/ombra": 7731,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1865,
-"episodi": 482,
+"righe": 1866,
+"episodi": 483,
 "per_evento": {
 "ingresso_osservazione": 354,
-"ingresso_anticipo": 265,
+"ingresso_anticipo": 266,
 "fine_osservazione": 347,
 "salita_2pct": 280,
 "promozione": 205,
@@ -1412,9 +1412,17 @@
 "uscita": 223
 },
 "dal": "2026-08-21",
-"al": "2026-12-25"
+"al": "2026-12-27"
 },
 "ultimi": [
+{
+"t": "ADXN",
+"tipo": "short",
+"evento": "ingresso_anticipo",
+"data": "2026-08-27 02:02",
+"prezzo": 4.23,
+"conv": 75.0
+},
 {
 "t": "PBR-A",
 "tipo": "long",
@@ -1726,14 +1734,6 @@
 "data": "2026-12-20 09:56",
 "prezzo": 27.8,
 "conv": 82.0
-},
-{
-"t": "NOG",
-"tipo": "short",
-"evento": "ingresso_anticipo",
-"data": "2026-12-20 09:54",
-"prezzo": 19.51,
-"conv": 65.0
 }
 ]
 }
