@@ -35261,7 +35261,8 @@
 "atr": 1.1855,
 "res": {
 "7g": 3.59
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:MTDR:2026-11-27",
@@ -35331,7 +35332,8 @@
 "atr": 1.1855,
 "res": {
 "7g": 3.59
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:SPY:2026-11-23",
@@ -35517,7 +35519,8 @@
 "atr": 1.2454,
 "res": {
 "7g": 0.93
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:XLK:2026-11-27",
@@ -35547,7 +35550,8 @@
 "atr": 6.8047,
 "res": {
 "7g": 2.68
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:SPY:2026-11-23",
@@ -35577,7 +35581,8 @@
 "atr": 15.1291,
 "res": {
 "7g": 0.9
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:VTI:2026-11-23",
@@ -35607,7 +35612,8 @@
 "atr": 7.2751,
 "res": {
 "7g": 1.11
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "short:VOO:2026-11-23",
@@ -35637,7 +35643,8 @@
 "atr": 13.6789,
 "res": {
 "7g": 0.9
-}
+},
+"res_soglia": {}
 },
 {
 "episodio": "long:UCG.MI:2026-11-27",
@@ -39594,6 +39601,43 @@
 "consigliata": 5.676
 },
 "stop": 3.292,
-"atr": 0.469
+"atr": 0.469,
+"res": {
+"7g": -12.29,
+"30g": -33.57,
+"soglia": -33.57
+},
+"res_soglia": {
+"media50": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
