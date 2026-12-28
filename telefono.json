@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-28 12:31",
+"aggiornato": "2026-12-28 14:32",
 "osservazione": [
 {
 "t": "CABO",
@@ -186,7 +186,7 @@
 "nome": "STELLANTIS",
 "tipo": "long",
 "giorni": 1,
-"rend": 4.9,
+"rend": 4.8,
 "conv": null,
 "dconv": 0.0,
 "run": 0,
@@ -211,8 +211,8 @@
 "tipo": "long",
 "giorni": 2,
 "rend": 4.7,
-"conv": 55.0,
-"dconv": 2.0,
+"conv": 47.0,
+"dconv": -1.0,
 "run": 6,
 "mancano": 5,
 "affid": "🔴 Bassa"
@@ -266,12 +266,24 @@
 "affid": ""
 },
 {
+"t": "LDO.MI",
+"nome": "LEONARDO",
+"tipo": "long",
+"giorni": 1,
+"rend": 4.2,
+"conv": null,
+"dconv": 0.0,
+"run": 0,
+"mancano": 6,
+"affid": ""
+},
+{
 "t": "NU",
 "nome": "Nu Holdings Ltd.",
 "tipo": "long",
 "giorni": 2,
 "rend": 4.2,
-"conv": 42.0,
+"conv": 45.0,
 "dconv": -6.0,
 "run": 4,
 "mancano": 5,
@@ -314,18 +326,6 @@
 "affid": ""
 },
 {
-"t": "LDO.MI",
-"nome": "LEONARDO",
-"tipo": "long",
-"giorni": 1,
-"rend": 3.8,
-"conv": null,
-"dconv": 0.0,
-"run": 0,
-"mancano": 6,
-"affid": ""
-},
-{
 "t": "PYPL",
 "nome": "PYPL",
 "tipo": "short",
@@ -343,8 +343,8 @@
 "tipo": "long",
 "giorni": 2,
 "rend": 3.5,
-"conv": 64.0,
-"dconv": 13.0,
+"conv": 46.0,
+"dconv": 4.0,
 "run": 3,
 "mancano": 5,
 "affid": "🟡 Media"
@@ -931,7 +931,7 @@
 "tipo": "long",
 "giorni": 2,
 "rend": 1.4,
-"conv": 63.0,
+"conv": 67.0,
 "dconv": -6.0,
 "run": 6,
 "mancano": 5,
@@ -1063,8 +1063,8 @@
 "tipo": "long",
 "giorni": 2,
 "rend": 0.9,
-"conv": 53.0,
-"dconv": -5.0,
+"conv": 57.0,
+"dconv": -3.0,
 "run": 6,
 "mancano": 5,
 "affid": "🟡 Media"
@@ -1171,8 +1171,8 @@
 "tipo": "short",
 "giorni": 1,
 "rend": 0.7,
-"conv": 71.0,
-"dconv": 0.0,
+"conv": 77.0,
+"dconv": -2.0,
 "run": 5,
 "mancano": 2,
 "affid": "🟡 Media"
@@ -1515,13 +1515,13 @@
 },
 {
 "t": "MS",
-"nome": "Morgan Stanley",
+"nome": "MORGAN STANLEY",
 "tipo": "long",
 "giorni": 1,
 "rend": 0.0,
-"conv": 64.0,
-"dconv": 0.0,
-"run": 3,
+"conv": 52.0,
+"dconv": -6.0,
+"run": 1,
 "mancano": 6,
 "affid": "🟢 Alta"
 },
@@ -1543,8 +1543,8 @@
 "tipo": "long",
 "giorni": 2,
 "rend": -0.2,
-"conv": 71.0,
-"dconv": 10.0,
+"conv": 58.0,
+"dconv": 5.0,
 "run": 3,
 "mancano": 5,
 "affid": "🟡 Media"
@@ -1771,8 +1771,8 @@
 "tipo": "long",
 "giorni": 2,
 "rend": -0.7,
-"conv": 74.0,
-"dconv": 11.0,
+"conv": 62.0,
+"dconv": 5.0,
 "run": 5,
 "mancano": 5,
 "affid": "🟡 Media"
@@ -2462,18 +2462,6 @@
 "affid": ""
 },
 {
-"t": "STMMI.MI",
-"nome": "STMICROELECTRONICS",
-"tipo": "long",
-"giorni": 1,
-"rend": -3.4,
-"conv": 45.0,
-"dconv": -1.0,
-"run": 6,
-"mancano": 6,
-"affid": "🔴 Bassa"
-},
-{
 "t": "FIP",
 "nome": "FIP",
 "tipo": "short",
@@ -2484,6 +2472,18 @@
 "run": 0,
 "mancano": 0,
 "affid": ""
+},
+{
+"t": "STMMI.MI",
+"nome": "STMICROELECTRONICS",
+"tipo": "long",
+"giorni": 1,
+"rend": -3.5,
+"conv": 37.0,
+"dconv": 0.0,
+"run": 6,
+"mancano": 6,
+"affid": "🔴 Bassa"
 },
 {
 "t": "ENVA",
@@ -2635,8 +2635,8 @@
 "tipo": "long",
 "giorni": 2,
 "rend": -5.0,
-"conv": 61.0,
-"dconv": 1.0,
+"conv": 47.0,
+"dconv": 2.0,
 "run": 6,
 "mancano": 5,
 "affid": "🔴 Bassa"
@@ -2695,8 +2695,8 @@
 "tipo": "long",
 "giorni": 2,
 "rend": -5.6,
-"conv": 60.0,
-"dconv": 9.0,
+"conv": 48.0,
+"dconv": 4.0,
 "run": 3,
 "mancano": 5,
 "affid": "🔴 Bassa"
@@ -3333,20 +3333,20 @@
 "aggiunta": "2026-09-02",
 "conv": 58.0,
 "affid": "🟢 Alta",
-"salita": 48.0,
-"perdita": 3.0,
-"prezzo": 24.68,
+"salita": 46.0,
+"perdita": 4.0,
+"prezzo": 24.72,
 "ingresso": 23.305,
-"rend": 5.9,
+"rend": 6.1,
 "dconv": 2.0,
-"bersaglio": 25.0489,
+"bersaglio": 25.0497,
 "stop": 22.256,
 "uscita": "",
-"incasso": "scesa 11% dal massimo (27.66) restando in guadagno (+5.9%): il guadagno si sta sgonfiando",
+"incasso": "scesa 11% dal massimo (27.66) restando in guadagno (+6.1%): il guadagno si sta sgonfiando",
 "avviso": "💰 giù 11% dal massimo",
 "nota": "🤖 Promossa il 2026-09-02: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.3% e la convenienza (56) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 28.5488
+"soglia_suggerita": 28.595
 },
 {
 "t": "TTAN",
@@ -3656,8 +3656,8 @@
 "conv": 47.0,
 "affid": "🟢 Alta",
 "salita": 50.0,
-"perdita": 1.0,
-"prezzo": 45.98,
+"perdita": 0.0,
+"prezzo": 45.96,
 "ingresso": 42.3,
 "rend": 8.7,
 "dconv": -14.0,
@@ -3668,7 +3668,7 @@
 "avviso": "🎯 bersaglio raggiunto",
 "nota": "🤖 Promossa il 2026-10-13: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +3.1% e la convenienza (67) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 53.1877
+"soglia_suggerita": 53.1645
 },
 {
 "t": "SPHR",
@@ -3725,10 +3725,10 @@
 "conv": 56.0,
 "affid": "🟢 Alta",
 "salita": 52.0,
-"perdita": 6.0,
-"prezzo": 26.68,
+"perdita": 8.0,
+"prezzo": 26.65,
 "ingresso": 25.76,
-"rend": 3.6,
+"rend": 3.5,
 "dconv": -6.0,
 "bersaglio": 27.2374,
 "stop": 24.483,
@@ -3737,7 +3737,7 @@
 "avviso": "—",
 "nota": "🤖 Promossa il 2026-10-28: dopo 3 giorni di Borsa di osservazione il prezzo è risalito di +2.7% e la convenienza (64) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 30.8623
+"soglia_suggerita": 30.8276
 },
 {
 "t": "UCG.MI",
@@ -3747,20 +3747,20 @@
 "aggiunta": "2026-10-29",
 "conv": 49.0,
 "affid": "🟢 Alta",
-"salita": 49.0,
+"salita": 46.0,
 "perdita": 3.0,
-"prezzo": 82.04,
+"prezzo": 82.09,
 "ingresso": 73.88,
-"rend": 11.0,
+"rend": 11.1,
 "dconv": -17.0,
 "bersaglio": 80.46,
 "stop": 69.9967,
 "uscita": "",
-"incasso": "bersaglio 80.46 raggiunto (sei a +11.0%): valuta di incassare",
+"incasso": "bersaglio 80.46 raggiunto (sei a +11.1%): valuta di incassare",
 "avviso": "🎯 bersaglio raggiunto",
 "nota": "🤖 Promossa il 2026-10-29: dopo 4 giorni di Borsa di osservazione il prezzo è risalito di +3.2% e la convenienza (57) regge.",
 "mia_soglia": null,
-"soglia_suggerita": 94.9003
+"soglia_suggerita": 94.9582
 },
 {
 "t": "EEFT",
@@ -4431,18 +4431,6 @@
 "affid": "🟢 Alta"
 },
 {
-"t": "FIVE",
-"nome": "FIVE",
-"tipo": "short",
-"conv": 71.0,
-"dconv": 0.0,
-"giorni": 1,
-"rend": 0.7,
-"salita": 54.0,
-"perdita": 7.0,
-"affid": "🟡 Media"
-},
-{
 "t": "BW",
 "nome": "BW",
 "tipo": "short",
@@ -4467,30 +4455,6 @@
 "affid": "🔴 Bassa"
 },
 {
-"t": "PBR-A",
-"nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
-"tipo": "long",
-"conv": 74.0,
-"dconv": 11.0,
-"giorni": 2,
-"rend": -0.7,
-"salita": 66.0,
-"perdita": 24.0,
-"affid": "🟡 Media"
-},
-{
-"t": "PBR",
-"nome": "Petroleo Brasileiro SA Petrobras",
-"tipo": "long",
-"conv": 71.0,
-"dconv": 10.0,
-"giorni": 2,
-"rend": -0.2,
-"salita": 62.0,
-"perdita": 26.0,
-"affid": "🟡 Media"
-},
-{
 "t": "NLY",
 "nome": "ANNALY CAPITAL MANAGEMENT INC",
 "tipo": "long",
@@ -4505,5 +4469,5 @@
 ],
 "portafoglio": [],
 "richieste": [],
-"giro": "2026-12-28 12:31"
+"giro": "2026-12-28 14:32"
 }
