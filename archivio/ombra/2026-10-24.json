@@ -558,5 +558,47 @@
 "retroattiva": true,
 "atr_pct": 2.8127,
 "ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-24:short:XLY:vicino_massimi",
+"giorno": "2026-10-24",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "XLY",
+"nome": "XLY",
+"prezzo": 115.01000213623047,
+"profilo": "2026-10-24:short:XLY:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 1.3491,
+"ora": "2026-12-28 07:14"
+},
+{
+"id": "2026-10-24:long:EEM:bassa_volatilita",
+"giorno": "2026-10-24",
+"metodo": "bassa_volatilita",
+"kind": "long",
+"ticker": "EEM",
+"nome": "EEM",
+"prezzo": 61.720001220703125,
+"profilo": "2026-10-24:long:EEM:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 1.8265,
+"ora": "2026-12-28 07:14"
+},
+{
+"id": "2026-10-24:long:PBR:qualita_forza",
+"giorno": "2026-10-24",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "PBR",
+"nome": "Petroleo Brasileiro SA Petrobras",
+"prezzo": 25.6200008392334,
+"profilo": "2026-10-24:long:PBR:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.7839,
+"ora": "2026-12-28 07:14"
 }
 ]
