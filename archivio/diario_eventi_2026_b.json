@@ -12931,5 +12931,197 @@
 "giorni": null
 }
 }
+},
+{
+"episodio": "short:GRND:2026-10-01",
+"ticker": "GRND",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-10-01 16:46",
+"data": "2026-10-01 16:46",
+"prezzo": 13.755,
+"conv": 67,
+"prob_gain": 56,
+"prob_loss": 9,
+"reliab": "🟡 Media",
+"mkt": -0.2598,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 15.8637,
+"media20": 15.4633,
+"quattro_atr": 16.5486,
+"meta_caduta": 15.8475,
+"bollinger": 16.4433,
+"consigliata": 15.8637
+},
+"stop": 12.3582,
+"atr": 0.6984,
+"res": {
+"7g": 3.89,
+"30g": -6.94,
+"soglia": -6.94
+},
+"res_soglia": {
+"media50": {
+"ret": -6.94,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 12.42,
+"toccato": true,
+"giorni": 12
+},
+"quattro_atr": {
+"ret": -6.94,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -6.94,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -6.94,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -6.94,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:NWG:2026-10-01",
+"ticker": "NWG",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-10-01 16:46",
+"data": "2026-10-01 16:46",
+"prezzo": 17.235,
+"conv": 64,
+"prob_gain": 52,
+"prob_loss": 3,
+"reliab": "🟢 Alta",
+"mkt": -0.2598,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 18.6015,
+"media20": 18.4898,
+"quattro_atr": 18.8436,
+"meta_caduta": 18.3275,
+"bollinger": 19.3268,
+"consigliata": 18.6015
+},
+"stop": 16.4307,
+"atr": 0.4022,
+"res": {
+"7g": -0.73,
+"30g": -8.47,
+"soglia": -8.47
+},
+"res_soglia": {
+"media50": {
+"ret": -8.47,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -8.47,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -8.47,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -8.47,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -8.47,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -8.47,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:XLF:2026-10-01",
+"ticker": "XLF",
+"kind": "short",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-10-01 16:46",
+"data": "2026-10-01 16:46",
+"prezzo": 52.9899,
+"conv": 63,
+"prob_gain": 50,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
+"mkt": -0.2598,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 56.8484,
+"media20": 55.7945,
+"quattro_atr": 55.8366,
+"meta_caduta": 55.775,
+"bollinger": 58.9474,
+"consigliata": 55.8366
+},
+"stop": 51.5665,
+"atr": 0.7117,
+"res": {
+"7g": 1.61,
+"30g": 8.55,
+"soglia": 5.37
+},
+"res_soglia": {
+"media50": {
+"ret": 7.28,
+"toccato": true,
+"giorni": 28
+},
+"media20": {
+"ret": 5.29,
+"toccato": true,
+"giorni": 20
+},
+"quattro_atr": {
+"ret": 5.37,
+"toccato": true,
+"giorni": 20
+},
+"meta_caduta": {
+"ret": 5.26,
+"toccato": true,
+"giorni": 20
+},
+"bollinger": {
+"ret": 8.55,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 5.37,
+"toccato": true,
+"giorni": 20
+}
+}
 }
 ]
