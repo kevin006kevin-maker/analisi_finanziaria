@@ -27778,5 +27778,62 @@
 "prob_loss": 34,
 "conv": 69,
 "res": {}
+},
+{
+"ticker": "LQDA",
+"kind": "short",
+"date": "2026-12-28",
+"promo_price": 27.69,
+"obs_price": 30.26,
+"obs_date": "2026-09-30",
+"pre_price": 30.26,
+"pre_date": "2026-10-01",
+"conf_price": null,
+"conf_date": null,
+"target": null,
+"stop": 59.119,
+"reliab": "🔴 Bassa",
+"prob_gain": 59,
+"prob_loss": 21,
+"conv": 54,
+"passaggi": {
+"osservazione": {
+"data": "2026-09-30 23:25",
+"prezzo": 30.26,
+"conv": 77,
+"prob_gain": 62,
+"prob_loss": 12,
+"reliab": "🔴 Bassa",
+"mkt": 0.2895
+},
+"anticipo": {
+"data": "2026-10-01",
+"prezzo": 30.26,
+"conv": 77,
+"prob_gain": 62,
+"prob_loss": 12,
+"reliab": "🔴 Bassa",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-28 10:05",
+"prezzo": 27.69,
+"conv": 54,
+"prob_gain": 59,
+"prob_loss": 21,
+"reliab": "🔴 Bassa",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+},
+"res": {}
 }
 ]
