@@ -39680,7 +39680,8 @@
 "atr": 0.469,
 "res": {
 "7g": -12.29,
-"30g": -33.57
+"30g": -33.57,
+"soglia": -33.57
 },
 "soglie_contaminate": {
 "media50": 5.676,
@@ -39692,7 +39693,39 @@
 },
 "soglie_ricalcolate_il": "2026-12-28 10:08",
 "taglio_corretto": true,
-"soglie_ritardo_giorni": 123
+"soglie_ritardo_giorni": 123,
+"res_soglia": {
+"media50": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -33.57,
+"toccato": false,
+"giorni": null
+}
+}
 },
 {
 "episodio": "short:ERO:2026-12-28",
