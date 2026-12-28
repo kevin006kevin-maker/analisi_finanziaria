@@ -152,5 +152,61 @@
 "retroattiva": true,
 "atr_pct": 5.815,
 "ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-11-29:long:NLY:bassa_volatilita",
+"giorno": "2026-11-29",
+"metodo": "bassa_volatilita",
+"kind": "long",
+"ticker": "NLY",
+"nome": "Annaly Capital Management, Inc.",
+"prezzo": 17.850000381469727,
+"profilo": "2026-11-29:long:NLY:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.7252,
+"ora": "2026-12-28 07:14"
+},
+{
+"id": "2026-11-29:long:NESR:qualita_forza",
+"giorno": "2026-11-29",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "NESR",
+"nome": "National Energy Services Reunited ",
+"prezzo": 19.670000076293945,
+"profilo": "2026-11-29:long:NESR:troppi_dello_stesso_settore",
+"origine_viva": "scartata:troppi_dello_stesso_settore",
+"retroattiva": false,
+"atr_pct": 7.2126,
+"ora": "2026-12-28 07:14"
+},
+{
+"id": "2026-11-29:long:DAVE:qualita_forza",
+"giorno": "2026-11-29",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "DAVE",
+"nome": "Dave Inc./DE",
+"prezzo": 246.3699951171875,
+"profilo": "2026-11-29:long:DAVE:troppi_dello_stesso_settore",
+"origine_viva": "scartata:troppi_dello_stesso_settore",
+"retroattiva": false,
+"atr_pct": 8.613,
+"ora": "2026-12-28 07:14"
+},
+{
+"id": "2026-11-29:long:FFIV:qualita_forza",
+"giorno": "2026-11-29",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "FFIV",
+"nome": "F5, Inc.",
+"prezzo": 322.8599853515625,
+"profilo": "2026-11-29:long:FFIV:troppi_dello_stesso_settore",
+"origine_viva": "scartata:troppi_dello_stesso_settore",
+"retroattiva": false,
+"atr_pct": 4.5663,
+"ora": "2026-12-28 07:14"
 }
 ]
