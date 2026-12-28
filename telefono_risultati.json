@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-27 21:58",
+"aggiornato": "2026-12-28 08:23",
 "metodi": {
 "short": {
 "vendite": [
@@ -13,25 +13,25 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 134,
+"scelte": 90,
 "vendite": {
 "soglia": {
-"n": 96,
-"med": 0.41,
-"hit": 52.0,
+"n": 56,
+"med": -0.23,
+"hit": 50.0,
 "eccesso": null
 },
 "7g": {
-"n": 125,
-"med": 1.31,
+"n": 70,
+"med": 0.6,
 "hit": 57.0,
-"eccesso": 0.74
+"eccesso": 0.81
 },
 "30g": {
-"n": 96,
-"med": 0.41,
-"hit": 52.0,
-"eccesso": 2.79
+"n": 56,
+"med": -0.23,
+"hit": 50.0,
+"eccesso": 3.25
 }
 }
 },
@@ -39,25 +39,25 @@
 "chiave": "ombra_trend",
 "nome": "Solo in trend positivo",
 "riferimento": false,
-"scelte": 32,
+"scelte": 21,
 "vendite": {
 "soglia": {
-"n": 27,
-"med": -3.48,
-"hit": 37.0,
+"n": 16,
+"med": -4.53,
+"hit": 38.0,
 "eccesso": null
 },
 "7g": {
-"n": 31,
-"med": -1.7,
-"hit": 32.0,
-"eccesso": 0.53
+"n": 18,
+"med": -1.68,
+"hit": 39.0,
+"eccesso": 0.92
 },
 "30g": {
-"n": 28,
-"med": -3.79,
-"hit": 36.0,
-"eccesso": -0.01
+"n": 17,
+"med": -5.58,
+"hit": 35.0,
+"eccesso": -0.05
 }
 }
 },
@@ -65,25 +65,25 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 241,
+"scelte": 184,
 "vendite": {
 "soglia": {
-"n": 123,
-"med": -2.68,
-"hit": 32.0,
+"n": 65,
+"med": -5.42,
+"hit": 34.0,
 "eccesso": null
 },
 "7g": {
-"n": 204,
-"med": 0.21,
-"hit": 51.0,
+"n": 140,
+"med": 0.61,
+"hit": 59.0,
 "eccesso": 0.14
 },
 "30g": {
-"n": 123,
-"med": -2.68,
-"hit": 31.0,
-"eccesso": -1.31
+"n": 65,
+"med": -5.42,
+"hit": 32.0,
+"eccesso": 0.6
 }
 }
 },
@@ -91,25 +91,25 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 195,
+"scelte": 155,
 "vendite": {
 "soglia": {
-"n": 113,
-"med": -1.33,
+"n": 57,
+"med": -2.54,
 "hit": 33.0,
 "eccesso": null
 },
 "7g": {
-"n": 182,
-"med": 0.84,
-"hit": 66.0,
+"n": 125,
+"med": 1.09,
+"hit": 74.0,
 "eccesso": 0.42
 },
 "30g": {
-"n": 113,
-"med": -1.43,
-"hit": 31.0,
-"eccesso": -0.49
+"n": 57,
+"med": -2.54,
+"hit": 30.0,
+"eccesso": 1.98
 }
 }
 },
@@ -117,25 +117,25 @@
 "chiave": "qualita_forza",
 "nome": "Qualità e forza relativa",
 "riferimento": false,
-"scelte": 56,
+"scelte": 33,
 "vendite": {
 "soglia": {
-"n": 45,
-"med": -1.38,
-"hit": 42.0,
+"n": 24,
+"med": -3.46,
+"hit": 33.0,
 "eccesso": null
 },
 "7g": {
-"n": 51,
+"n": 27,
 "med": 0.24,
-"hit": 51.0,
+"hit": 52.0,
 "eccesso": 1.34
 },
 "30g": {
-"n": 45,
-"med": -1.46,
-"hit": 40.0,
-"eccesso": 0.67
+"n": 24,
+"med": -3.52,
+"hit": 29.0,
+"eccesso": -0.03
 }
 }
 },
@@ -152,10 +152,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 34,
-"med": 1.81,
-"hit": 79.0,
-"eccesso": 0.18
+"n": 33,
+"med": 1.86,
+"hit": 82.0,
+"eccesso": 0.22
 },
 "30g": {
 "n": 0,
@@ -195,7 +195,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 108,
+"scelte": 110,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -204,10 +204,10 @@
 "eccesso": null
 },
 "7g": {
-"n": 80,
-"med": 0.81,
-"hit": 56.0,
-"eccesso": 0.16
+"n": 66,
+"med": 1.68,
+"hit": 61.0,
+"eccesso": 0.14
 },
 "30g": {
 "n": 0,
@@ -223,25 +223,25 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 344,
+"scelte": 122,
 "vendite": {
 "soglia": {
-"n": 306,
-"med": -1.89,
-"hit": 43.0,
+"n": 88,
+"med": 1.51,
+"hit": 53.0,
 "eccesso": null
 },
 "7g": {
-"n": 335,
-"med": -0.27,
-"hit": 47.0,
-"eccesso": 0.36
+"n": 102,
+"med": 0.65,
+"hit": 58.0,
+"eccesso": 0.95
 },
 "30g": {
-"n": 306,
-"med": -1.94,
-"hit": 42.0,
-"eccesso": 1.18
+"n": 88,
+"med": 1.51,
+"hit": 53.0,
+"eccesso": 4.8
 }
 }
 },
@@ -249,25 +249,25 @@
 "chiave": "ombra_trend",
 "nome": "Solo in trend positivo",
 "riferimento": false,
-"scelte": 71,
+"scelte": 29,
 "vendite": {
 "soglia": {
-"n": 66,
-"med": -2.74,
-"hit": 42.0,
+"n": 24,
+"med": -5.91,
+"hit": 33.0,
 "eccesso": null
 },
 "7g": {
-"n": 70,
-"med": -1.01,
-"hit": 41.0,
-"eccesso": 0.64
+"n": 26,
+"med": -1.17,
+"hit": 38.0,
+"eccesso": 0.81
 },
 "30g": {
-"n": 67,
-"med": -4.09,
-"hit": 40.0,
-"eccesso": 0.03
+"n": 25,
+"med": -6.23,
+"hit": 32.0,
+"eccesso": -0.71
 }
 }
 },
@@ -275,25 +275,25 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 418,
+"scelte": 199,
 "vendite": {
 "soglia": {
-"n": 295,
-"med": -2.0,
-"hit": 37.0,
+"n": 80,
+"med": -5.79,
+"hit": 36.0,
 "eccesso": null
 },
 "7g": {
-"n": 378,
-"med": 0.01,
-"hit": 50.0,
-"eccesso": 0.06
+"n": 155,
+"med": 0.58,
+"hit": 57.0,
+"eccesso": 0.13
 },
 "30g": {
-"n": 295,
-"med": -2.01,
-"hit": 36.0,
-"eccesso": 0.07
+"n": 80,
+"med": -5.79,
+"hit": 35.0,
+"eccesso": 0.51
 }
 }
 },
@@ -301,25 +301,25 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 318,
+"scelte": 162,
 "vendite": {
 "soglia": {
-"n": 231,
-"med": -1.73,
-"hit": 32.0,
+"n": 64,
+"med": -2.91,
+"hit": 34.0,
 "eccesso": null
 },
 "7g": {
-"n": 302,
-"med": 0.46,
-"hit": 58.0,
-"eccesso": 0.22
+"n": 132,
+"med": 1.05,
+"hit": 73.0,
+"eccesso": 0.42
 },
 "30g": {
-"n": 231,
-"med": -1.81,
+"n": 64,
+"med": -2.91,
 "hit": 31.0,
-"eccesso": 0.36
+"eccesso": 1.97
 }
 }
 },
@@ -327,25 +327,25 @@
 "chiave": "qualita_forza",
 "nome": "Qualità e forza relativa",
 "riferimento": false,
-"scelte": 116,
+"scelte": 45,
 "vendite": {
 "soglia": {
-"n": 105,
-"med": -2.0,
-"hit": 40.0,
+"n": 36,
+"med": -3.46,
+"hit": 36.0,
 "eccesso": null
 },
 "7g": {
-"n": 111,
-"med": -0.44,
-"hit": 45.0,
+"n": 39,
+"med": -0.27,
+"hit": 46.0,
 "eccesso": 0.74
 },
 "30g": {
-"n": 105,
-"med": -2.65,
-"hit": 38.0,
-"eccesso": 0.67
+"n": 36,
+"med": -3.52,
+"hit": 33.0,
+"eccesso": -0.03
 }
 }
 },
@@ -353,25 +353,25 @@
 "chiave": "lezioni_breve",
 "nome": "Lezioni dell'archivio (breve)",
 "riferimento": false,
-"scelte": 300,
+"scelte": 139,
 "vendite": {
 "soglia": {
-"n": 219,
-"med": -1.23,
-"hit": 41.0,
+"n": 62,
+"med": -2.23,
+"hit": 40.0,
 "eccesso": null
 },
 "7g": {
-"n": 269,
-"med": 0.32,
-"hit": 54.0,
-"eccesso": 0.35
+"n": 109,
+"med": 0.86,
+"hit": 65.0,
+"eccesso": 0.46
 },
 "30g": {
-"n": 219,
-"med": -1.27,
-"hit": 40.0,
-"eccesso": 1.18
+"n": 62,
+"med": -2.48,
+"hit": 39.0,
+"eccesso": 1.35
 }
 }
 },
@@ -405,25 +405,25 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 659,
+"scelte": 266,
 "vendite": {
 "soglia": {
-"n": 531,
-"med": -1.9,
-"hit": 44.0,
+"n": 141,
+"med": -3.43,
+"hit": 41.0,
 "eccesso": null
 },
 "7g": {
-"n": 627,
-"med": -0.23,
-"hit": 49.0,
-"eccesso": 0.19
+"n": 220,
+"med": 0.42,
+"hit": 56.0,
+"eccesso": 0.53
 },
 "30g": {
-"n": 531,
-"med": -1.91,
-"hit": 44.0,
-"eccesso": 1.35
+"n": 141,
+"med": -3.43,
+"hit": 41.0,
+"eccesso": 0.88
 }
 }
 }
@@ -432,19 +432,19 @@
 "verdetti": {
 "ombra_trend": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 28 occasioni misurate a 30 giorni (ne servono almeno 30) e 16 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 17 occasioni misurate a 30 giorni (ne servono almeno 30) e 9 giornate con entrambi (ne servono 15)."
 },
 "vicino_massimi": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 7 giornate su 25: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 5 giornate su 16: queste regole non scelgono meglio."
 },
 "bassa_volatilita": {
-"stato": "incerto",
-"testo": "➖ Nella prova vera batte il sistema vero in 7 giornate su 16: nessuno dei due prevale, serve più tempo."
+"stato": "presto",
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 57 occasioni misurate a 30 giorni (ne servono almeno 30) e 12 giornate con entrambi (ne servono 15)."
 },
 "qualita_forza": {
-"stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 25: queste regole non scelgono meglio."
+"stato": "presto",
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 24 occasioni misurate a 30 giorni (ne servono almeno 30) e 16 giornate con entrambi (ne servono 15)."
 },
 "lezioni_breve": {
 "stato": "presto",
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-27 11:58",
+"aggiornato": "2026-12-28 07:20",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -478,7 +478,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 39,
+"scelte": 40,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -530,7 +530,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 134,
+"scelte": 140,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -556,7 +556,7 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 121,
+"scelte": 134,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -634,7 +634,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 119,
+"scelte": 117,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -660,7 +660,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 46,
+"scelte": 50,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -688,7 +688,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 112,
+"scelte": 113,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -740,7 +740,7 @@
 "chiave": "vicino_massimi",
 "nome": "Vicino ai massimi dell'anno",
 "riferimento": false,
-"scelte": 213,
+"scelte": 219,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -766,7 +766,7 @@
 "chiave": "bassa_volatilita",
 "nome": "Bassa volatilità",
 "riferimento": false,
-"scelte": 160,
+"scelte": 173,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -844,7 +844,7 @@
 "chiave": "lezioni_lungo",
 "nome": "Lezioni dell'archivio (lungo)",
 "riferimento": false,
-"scelte": 438,
+"scelte": 436,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -870,7 +870,7 @@
 "chiave": "convenienza_appresa",
 "nome": "Convenienza appresa",
 "riferimento": false,
-"scelte": 258,
+"scelte": 262,
 "vendite": {
 "soglia": {
 "n": 0,
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-27 13:24",
+"aggiornato": "2026-12-28 07:20",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -973,7 +973,7 @@
 {
 "chiave": "s2_anticipo",
 "nome": "Appena entra in «In anticipo»",
-"quante": 196,
+"quante": 197,
 "celle": {
 "soglia": {
 "n": 183,
@@ -998,7 +998,7 @@
 {
 "chiave": "s3_fine_osservazione",
 "nome": "Alla fine dei giorni di osservazione",
-"quante": 264,
+"quante": 266,
 "celle": {
 "soglia": {
 "n": 242,
@@ -1048,7 +1048,7 @@
 {
 "chiave": "s5_fine_verifica",
 "nome": "Dopo la verifica nel monitoraggio",
-"quante": 180,
+"quante": 186,
 "celle": {
 "soglia": {
 "n": 165,
@@ -1079,13 +1079,13 @@
 },
 {
 "nome": "Appena entra in «In anticipo»",
-"quante": 201,
-"passa": 74.0
+"quante": 202,
+"passa": 75.0
 },
 {
 "nome": "Alla fine dei giorni di osservazione",
-"quante": 265,
-"passa": 98.0
+"quante": 267,
+"passa": 99.0
 },
 {
 "nome": "Appena entra in monitoraggio",
@@ -1094,8 +1094,8 @@
 },
 {
 "nome": "Dopo la verifica nel monitoraggio",
-"quante": 180,
-"passa": 66.0
+"quante": 186,
+"passa": 69.0
 }
 ]
 },
@@ -1166,7 +1166,7 @@
 {
 "chiave": "s5_fine_verifica",
 "nome": "Dopo la verifica nel monitoraggio",
-"quante": 11,
+"quante": 12,
 "celle": {
 "30g": {
 "n": 11,
@@ -1209,212 +1209,292 @@
 "archivio": {
 "short": {
 "chiuse": {
-"quante": 13056,
-"mediana": -3.86,
-"in_guadagno_pct": 36
+"quante": 8475,
+"mediana": -3.57,
+"in_guadagno_pct": 37
 },
 "aperte": {
 "quante": 0,
 "mediana": null,
 "in_guadagno_pct": null
 },
-"giornate": 101,
+"giornate": 79,
 "caratteristiche": [
 {
 "nome": "Prezzo",
 "gruppo": "titolo",
-"guadagna": 28.6,
-"perde": 19.13,
-"concordi": 79.0,
+"guadagna": 31.76,
+"perde": 22.52,
+"concordi": 74.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
 {
 "nome": "Movimento tipico in valuta",
 "gruppo": "titolo",
-"guadagna": 1.214,
-"perde": 0.871,
-"concordi": 69.0,
-"conferma": "confermata",
-"solidita": "solida"
-},
-{
-"nome": "Probabilità di salita",
-"gruppo": "punteggi",
-"guadagna": 51.0,
-"perde": 50.0,
-"concordi": 52.0,
-"conferma": "non confermata",
-"solidita": "solida"
-},
-{
-"nome": "Quanto viene scambiata al giorno",
-"gruppo": "titolo",
-"guadagna": 122828794.294,
-"perde": 93501453.349,
-"concordi": 64.0,
-"conferma": "si rovescia",
-"solidita": "solida"
-},
-{
-"nome": "Rimbalzo possibile",
-"gruppo": "titolo",
-"guadagna": 7.267,
-"perde": 4.612,
-"concordi": 60.0,
+"guadagna": 1.253,
+"perde": 0.93,
+"concordi": 68.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
 {
 "nome": "Quanto è affidabile il dato",
 "gruppo": "punteggi",
-"guadagna": 0.844,
-"perde": 0.797,
-"concordi": 66.0,
-"conferma": "confermata",
-"solidita": "solida"
-},
-{
-"nome": "Forza del prezzo (RSI)",
-"gruppo": "titolo",
-"guadagna": 42.119,
-"perde": 44.461,
-"concordi": 61.0,
-"conferma": "confermata",
-"solidita": "solida"
-},
-{
-"nome": "Margine lordo",
-"gruppo": "titolo",
-"guadagna": 0.465,
-"perde": 0.35,
-"concordi": 68.0,
-"conferma": "confermata",
-"solidita": "solida"
-}
-],
-"avvertenza": "I conteggi sono di OCCASIONI distinte, non di righe: la stessa occasione compare in più scenari e contarla più volte gonfia la fiducia. Sotto le 30 occasioni per lato nessuna differenza è distinguibile dal caso. Guarda anche «in quante giornate» — sessanta casi di un giorno valgono meno di sessanta casi di venti giorni — e la colonna «conferma», che dice se la differenza tiene anche sulla metà pi…",
-"calcolata_il": "2026-12-27 20:57"
-},
-"long": {
-"chiuse": {
-"quante": 7221,
-"mediana": -3.07,
-"in_guadagno_pct": 36
-},
-"aperte": {
-"quante": 0,
-"mediana": null,
-"in_guadagno_pct": null
-},
-"giornate": 101,
-"caratteristiche": [
-{
-"nome": "Rispetto alla sua media storica",
-"gruppo": "titolo",
-"guadagna": 0.02,
-"perde": 0.52,
-"concordi": 82.0,
-"conferma": "confermata",
-"solidita": "solida"
-},
-{
-"nome": "Copertura degli interessi",
-"gruppo": "titolo",
-"guadagna": 4.571,
-"perde": 6.75,
+"guadagna": 0.863,
+"perde": 0.801,
 "concordi": 65.0,
-"conferma": "confermata",
-"solidita": "solida"
-},
-{
-"nome": "Qualità della salita",
-"gruppo": "titolo",
-"guadagna": 0.355,
-"perde": 0.66,
-"concordi": 63.0,
-"conferma": "confermata",
-"solidita": "solida"
-},
-{
-"nome": "Rendimento contro rischio",
-"gruppo": "titolo",
-"guadagna": 0.26,
-"perde": 0.45,
-"concordi": 62.0,
-"conferma": "confermata",
-"solidita": "solida"
-},
-{
-"nome": "Quanto viene scambiata al giorno",
-"gruppo": "titolo",
-"guadagna": 210711539.608,
-"perde": 264947808.296,
-"concordi": 68.0,
-"conferma": "confermata",
-"solidita": "solida"
-},
-{
-"nome": "Copertura del dividendo",
-"gruppo": "titolo",
-"guadagna": 2.83,
-"perde": 3.79,
-"concordi": 64.0,
-"conferma": "confermata",
-"solidita": "indicativa"
-},
-{
-"nome": "Quanto è scesa dai massimi",
-"gruppo": "titolo",
-"guadagna": -20.415,
-"perde": -16.386,
-"concordi": 70.0,
 "conferma": "confermata",
 "solidita": "solida"
 },
 {
 "nome": "Rimbalzo possibile",
 "gruppo": "titolo",
-"guadagna": 3.786,
-"perde": 1.503,
-"concordi": 62.0,
+"guadagna": 7.289,
+"perde": 4.742,
+"concordi": 65.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Margine lordo",
+"gruppo": "titolo",
+"guadagna": 0.496,
+"perde": 0.377,
+"concordi": 69.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Rischio di perdita",
+"gruppo": "punteggi",
+"guadagna": 11.0,
+"perde": 14.0,
+"concordi": 71.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Rischio contro rendimento",
+"gruppo": "titolo",
+"guadagna": 1.45,
+"perde": 1.28,
+"concordi": 66.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Quanto viene scambiata al giorno",
+"gruppo": "titolo",
+"guadagna": 122355601.876,
+"perde": 97830634.61,
+"concordi": 64.0,
+"conferma": "si rovescia",
+"solidita": "solida"
+}
+],
+"avvertenza": "I conteggi sono di OCCASIONI distinte, non di righe: la stessa occasione compare in più scenari e contarla più volte gonfia la fiducia. Sotto le 30 occasioni per lato nessuna differenza è distinguibile dal caso. Guarda anche «in quante giornate» — sessanta casi di un giorno valgono meno di sessanta casi di venti giorni — e la colonna «conferma», che dice se la differenza tiene anche sulla metà pi…",
+"calcolata_il": "2026-12-28 07:16"
+},
+"long": {
+"chiuse": {
+"quante": 4779,
+"mediana": -3.24,
+"in_guadagno_pct": 34
+},
+"aperte": {
+"quante": 0,
+"mediana": null,
+"in_guadagno_pct": null
+},
+"giornate": 82,
+"caratteristiche": [
+{
+"nome": "Copertura degli interessi",
+"gruppo": "titolo",
+"guadagna": 3.204,
+"perde": 6.75,
+"concordi": 65.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Rispetto alla sua media storica",
+"gruppo": "titolo",
+"guadagna": 0.065,
+"perde": 0.52,
+"concordi": 85.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Quanto è scesa dai massimi",
+"gruppo": "titolo",
+"guadagna": -20.411,
+"perde": -15.703,
+"concordi": 71.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Ultimi 5 giorni",
+"gruppo": "titolo",
+"guadagna": -1.326,
+"perde": -0.138,
+"concordi": 53.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Copertura del dividendo",
+"gruppo": "titolo",
+"guadagna": 2.805,
+"perde": 3.64,
+"concordi": 68.0,
+"conferma": "confermata",
+"solidita": "indicativa"
+},
+{
+"nome": "Rendimento contro rischio",
+"gruppo": "titolo",
+"guadagna": 0.27,
+"perde": 0.46,
+"concordi": 59.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Qualità della salita",
+"gruppo": "titolo",
+"guadagna": 0.38,
+"perde": 0.67,
+"concordi": 59.0,
+"conferma": "confermata",
+"solidita": "solida"
+},
+{
+"nome": "Movimento tipico in valuta",
+"gruppo": "titolo",
+"guadagna": 1.209,
+"perde": 1.004,
+"concordi": 68.0,
 "conferma": "confermata",
 "solidita": "solida"
 }
 ],
 "avvertenza": "I conteggi sono di OCCASIONI distinte, non di righe: la stessa occasione compare in più scenari e contarla più volte gonfia la fiducia. Sotto le 30 occasioni per lato nessuna differenza è distinguibile dal caso. Guarda anche «in quante giornate» — sessanta casi di un giorno valgono meno di sessanta casi di venti giorni — e la colonna «conferma», che dice se la differenza tiene anche sulla metà pi…",
-"calcolata_il": "2026-12-27 20:57"
+"calcolata_il": "2026-12-28 07:16"
 },
 "righe": {
-"archivio/scatti": 28424,
-"archivio/mondo": 131,
-"archivio/settori": 1441,
-"archivio/profili": 31078,
-"archivio/notizie": 4999,
-"archivio/esiti": 68049,
-"archivio/osservazioni": 28604,
-"archivio/regole": 98,
-"archivio/ombra": 7732,
+"archivio/scatti": 28456,
+"archivio/mondo": 132,
+"archivio/settori": 1452,
+"archivio/profili": 31243,
+"archivio/notizie": 5024,
+"archivio/esiti": 68448,
+"archivio/osservazioni": 29078,
+"archivio/regole": 99,
+"archivio/ombra": 7864,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1866,
+"righe": 1876,
 "episodi": 483,
 "per_evento": {
 "ingresso_osservazione": 354,
-"ingresso_anticipo": 266,
-"fine_osservazione": 347,
+"ingresso_anticipo": 267,
+"fine_osservazione": 349,
 "salita_2pct": 280,
 "promozione": 205,
-"fine_verifica": 191,
+"fine_verifica": 198,
 "uscita": 223
 },
 "dal": "2026-08-21",
-"al": "2026-12-27"
+"al": "2026-12-28"
 },
 "ultimi": [
+{
+"t": "CAMT",
+"tipo": "short",
+"evento": "fine_osservazione",
+"data": "2026-12-24 19:26",
+"prezzo": 81.35,
+"conv": null
+},
+{
+"t": "BBWI",
+"tipo": "short",
+"evento": "fine_osservazione",
+"data": "2026-12-24 21:27",
+"prezzo": 13.55,
+"conv": null
+},
+{
+"t": "DEMAX",
+"tipo": "short",
+"evento": "fine_verifica",
+"data": "2026-12-25 08:08",
+"prezzo": 29.08,
+"conv": 74.0
+},
+{
+"t": "EFA",
+"tipo": "short",
+"evento": "fine_verifica",
+"data": "2026-12-24 19:28",
+"prezzo": 100.62,
+"conv": 61.0
+},
+{
+"t": "DIA",
+"tipo": "short",
+"evento": "fine_verifica",
+"data": "2026-12-24 19:28",
+"prezzo": 504.53,
+"conv": 57.0
+},
+{
+"t": "MUR",
+"tipo": "short",
+"evento": "fine_verifica",
+"data": "2026-12-24 21:30",
+"prezzo": 29.39,
+"conv": 75.0
+},
+{
+"t": "HBAN",
+"tipo": "short",
+"evento": "fine_verifica",
+"data": "2026-12-24 19:28",
+"prezzo": 13.59,
+"conv": 74.0
+},
+{
+"t": "DDS",
+"tipo": "short",
+"evento": "fine_verifica",
+"data": "2026-12-24 21:30",
+"prezzo": 450.74,
+"conv": 80.0
+},
+{
+"t": "BBD",
+"tipo": "long",
+"evento": "fine_verifica",
+"data": "2026-12-24 21:30",
+"prezzo": 2.52,
+"conv": null
+},
+{
+"t": "FIVE",
+"tipo": "short",
+"evento": "ingresso_anticipo",
+"data": "2026-12-28 08:01",
+"prezzo": 171.35,
+"conv": 87.0
+},
 {
 "t": "ADXN",
 "tipo": "short",
@@ -1654,86 +1734,6 @@
 "data": "2026-12-22 08:01",
 "prezzo": 13.92,
 "conv": 73.0
-},
-{
-"t": "NOG",
-"tipo": "short",
-"evento": "salita_2pct",
-"data": "2026-12-21 19:03",
-"prezzo": 20.03,
-"conv": 61.0
-},
-{
-"t": "MUR",
-"tipo": "short",
-"evento": "salita_2pct",
-"data": "2026-12-21 19:05",
-"prezzo": 28.21,
-"conv": 81.0
-},
-{
-"t": "MTDR",
-"tipo": "short",
-"evento": "salita_2pct",
-"data": "2026-12-21 17:38",
-"prezzo": 43.8,
-"conv": 79.0
-},
-{
-"t": "MTDR",
-"tipo": "short",
-"evento": "promozione",
-"data": "2026-12-21 15:36",
-"prezzo": 43.65,
-"conv": 79.0
-},
-{
-"t": "BAC",
-"tipo": "short",
-"evento": "promozione",
-"data": "2026-12-21 15:36",
-"prezzo": 46.7099,
-"conv": 71.0
-},
-{
-"t": "VEA",
-"tipo": "short",
-"evento": "fine_osservazione",
-"data": "2026-12-19 08:06",
-"prezzo": 64.67,
-"conv": 74.0
-},
-{
-"t": "BAC",
-"tipo": "short",
-"evento": "fine_osservazione",
-"data": "2026-12-19 08:02",
-"prezzo": 46.56,
-"conv": null
-},
-{
-"t": "HTO",
-"tipo": "short",
-"evento": "uscita",
-"data": "2026-12-21 08:04",
-"prezzo": 55.64,
-"conv": 75.0
-},
-{
-"t": "JNJ",
-"tipo": "short",
-"evento": "uscita",
-"data": "2026-12-21 08:04",
-"prezzo": 254.11,
-"conv": 68.0
-},
-{
-"t": "MUR",
-"tipo": "short",
-"evento": "promozione",
-"data": "2026-12-20 09:56",
-"prezzo": 27.8,
-"conv": 82.0
 }
 ]
 }
