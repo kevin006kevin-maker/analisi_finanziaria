@@ -292,5 +292,33 @@
 "retroattiva": true,
 "atr_pct": 2.3785,
 "ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-11-23:short:XLY:vicino_massimi",
+"giorno": "2026-11-23",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "XLY",
+"nome": "XLY",
+"prezzo": 112.45999908447266,
+"profilo": "2026-11-23:short:XLY:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.2932,
+"ora": "2026-12-28 07:14"
+},
+{
+"id": "2026-11-23:long:EEM:bassa_volatilita",
+"giorno": "2026-11-23",
+"metodo": "bassa_volatilita",
+"kind": "long",
+"ticker": "EEM",
+"nome": "EEM",
+"prezzo": 53.84000015258789,
+"profilo": "2026-11-23:long:EEM:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 2.7975,
+"ora": "2026-12-28 07:14"
 }
 ]
