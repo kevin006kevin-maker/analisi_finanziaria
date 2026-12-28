@@ -138,5 +138,47 @@
 "retroattiva": true,
 "atr_pct": 8.9208,
 "ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-04:short:WDC:convenienza_appresa",
+"giorno": "2026-10-04",
+"metodo": "convenienza_appresa",
+"kind": "short",
+"ticker": "WDC",
+"nome": "WDC",
+"prezzo": 415.2900085449219,
+"profilo": "2026-10-04:short:WDC:rischio_rendimento",
+"origine_viva": "scartata:rischio_rendimento",
+"retroattiva": true,
+"atr_pct": 6.978,
+"ora": "2026-12-28 09:12"
+},
+{
+"id": "2026-10-04:short:GDS:convenienza_appresa",
+"giorno": "2026-10-04",
+"metodo": "convenienza_appresa",
+"kind": "short",
+"ticker": "GDS",
+"nome": "GDS",
+"prezzo": 27.56999969482422,
+"profilo": "2026-10-04:short:GDS:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": true,
+"atr_pct": 5.0603,
+"ora": "2026-12-28 09:12"
+},
+{
+"id": "2026-10-04:long:PYPL:convenienza_appresa",
+"giorno": "2026-10-04",
+"metodo": "convenienza_appresa",
+"kind": "long",
+"ticker": "PYPL",
+"nome": "PayPal Holdings, Inc.",
+"prezzo": 52.79999923706055,
+"profilo": "2026-10-04:long:PYPL:troppi_dello_stesso_settore",
+"origine_viva": "scartata:troppi_dello_stesso_settore",
+"retroattiva": true,
+"atr_pct": 2.9769,
+"ora": "2026-12-28 09:12"
 }
 ]
