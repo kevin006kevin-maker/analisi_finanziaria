@@ -39701,5 +39701,32 @@
 },
 "stop": 11.9679,
 "atr": 0.7911
+},
+{
+"episodio": "short:CAMT:2026-12-22",
+"ticker": "CAMT",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-12-28 08:08",
+"data": "2026-12-24 19:26",
+"prezzo": 81.35,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-12-28",
+"soglie": {
+"media50": 103.0206,
+"media20": 91.941,
+"quattro_atr": 105.5504,
+"meta_caduta": 123.27,
+"bollinger": 109.9585,
+"consigliata": 103.0206
+},
+"stop": 69.2498,
+"atr": 6.0501
 }
 ]
