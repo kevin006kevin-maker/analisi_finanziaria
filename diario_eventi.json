@@ -1,195 +1,5 @@
 [
 {
-"episodio": "long:FSM:2026-10-01",
-"ticker": "FSM",
-"kind": "long",
-"evento": "ingresso_osservazione",
-"scritto_il": "2026-10-01 16:47",
-"data": "2026-10-01 16:47",
-"prezzo": 11.14,
-"conv": 68,
-"prob_gain": 65,
-"prob_loss": 24,
-"reliab": "🟡 Media",
-"mkt": -0.2598,
-"fonte": "osservazione",
-"note": null,
-"dovuto_il": null,
-"soglie": {
-"media50": null,
-"media20": 11.7945,
-"quattro_atr": 12.9115,
-"meta_caduta": 11.975,
-"bollinger": 12.6264,
-"consigliata": 12.9115
-},
-"stop": 10.2543,
-"atr": 0.4429,
-"res": {
-"7g": -7.05,
-"30g": -18.67
-}
-},
-{
-"episodio": "long:LYG:2026-10-01",
-"ticker": "LYG",
-"kind": "long",
-"evento": "ingresso_osservazione",
-"scritto_il": "2026-10-01 16:47",
-"data": "2026-10-01 16:47",
-"prezzo": 5.39,
-"conv": 65,
-"prob_gain": 85,
-"prob_loss": 5,
-"reliab": "🟢 Alta",
-"mkt": -0.2598,
-"fonte": "osservazione",
-"note": null,
-"dovuto_il": null,
-"soglie": {
-"media50": 5.9772,
-"media20": 5.8285,
-"quattro_atr": 5.8755,
-"meta_caduta": 5.835,
-"bollinger": 6.1762,
-"consigliata": 5.8755
-},
-"stop": 5.1473,
-"atr": 0.1214,
-"res": {
-"7g": -0.89,
-"30g": -6.3
-}
-},
-{
-"episodio": "short:MTG:2026-09-30",
-"ticker": "MTG",
-"kind": "short",
-"evento": "ingresso_anticipo",
-"scritto_il": "2026-10-01 16:47",
-"data": "2026-10-01 16:46",
-"prezzo": 25.94,
-"conv": 79,
-"prob_gain": 61,
-"prob_loss": 1,
-"reliab": "🟢 Alta",
-"mkt": -0.2598,
-"fonte": "osservazione",
-"note": "pre-segnale diventato solido",
-"dovuto_il": null,
-"soglie": {
-"media50": 30.1608,
-"media20": 29.443,
-"quattro_atr": 29.0433,
-"meta_caduta": 28.705,
-"bollinger": 32.5358,
-"consigliata": 29.0433
-},
-"stop": 24.3883,
-"atr": 0.7758,
-"res": {
-"7g": 4.86,
-"30g": 11.1,
-"soglia": 11.1
-},
-"res_soglia": {
-"media50": {
-"ret": 11.1,
-"toccato": false,
-"giorni": null
-},
-"media20": {
-"ret": 11.1,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": 11.1,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": 10.66,
-"toccato": true,
-"giorni": 22
-},
-"bollinger": {
-"ret": 11.1,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": 11.1,
-"toccato": false,
-"giorni": null
-}
-}
-},
-{
-"episodio": "short:NU:2026-09-28",
-"ticker": "NU",
-"kind": "short",
-"evento": "promozione",
-"scritto_il": "2026-10-01 16:47",
-"data": "2026-10-01 16:47",
-"prezzo": 12.92,
-"conv": 73,
-"prob_gain": 50,
-"prob_loss": 5,
-"reliab": "🟡 Media",
-"mkt": null,
-"fonte": "promozione",
-"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
-"dovuto_il": null,
-"soglie": {
-"media50": 14.2602,
-"media20": 14.0035,
-"quattro_atr": 15.1433,
-"meta_caduta": 14.3,
-"bollinger": 15.9841,
-"consigliata": 14.2602
-},
-"stop": 11.8084,
-"atr": 0.5558,
-"res": {
-"7g": 19.88,
-"30g": -9.13,
-"soglia": 10.37
-},
-"res_soglia": {
-"media50": {
-"ret": 10.37,
-"toccato": true,
-"giorni": 4
-},
-"media20": {
-"ret": 8.39,
-"toccato": true,
-"giorni": 4
-},
-"quattro_atr": {
-"ret": 17.21,
-"toccato": true,
-"giorni": 4
-},
-"meta_caduta": {
-"ret": 10.68,
-"toccato": true,
-"giorni": 4
-},
-"bollinger": {
-"ret": 23.72,
-"toccato": true,
-"giorni": 8
-},
-"consigliata": {
-"ret": 10.37,
-"toccato": true,
-"giorni": 4
-}
-}
-},
-{
 "episodio": "short:NU:2026-09-28",
 "ticker": "NU",
 "kind": "short",
@@ -39511,7 +39321,18 @@
 "consigliata": 2.7266
 },
 "stop": 2.331,
-"atr": 0.0945
+"atr": 0.0945,
+"soglie_contaminate": {
+"media50": 2.7266,
+"media20": null,
+"quattro_atr": 2.8981,
+"meta_caduta": 3.515,
+"bollinger": 2.8084,
+"consigliata": 2.7266
+},
+"soglie_ricalcolate_il": "2026-12-28 08:10",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 4
 },
 {
 "episodio": "short:DDS:2026-12-08",
@@ -39538,7 +39359,18 @@
 "consigliata": 554.428
 },
 "stop": 398.896,
-"atr": 25.922
+"atr": 25.922,
+"soglie_contaminate": {
+"media50": 578.9158,
+"media20": 503.343,
+"quattro_atr": 554.428,
+"meta_caduta": 585.175,
+"bollinger": 615.4294,
+"consigliata": 554.428
+},
+"soglie_ricalcolate_il": "2026-12-28 08:10",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 4
 },
 {
 "episodio": "short:HBAN:2026-12-11",
@@ -39565,7 +39397,18 @@
 "consigliata": 14.7834
 },
 "stop": 12.8356,
-"atr": 0.3772
+"atr": 0.3772,
+"soglie_contaminate": {
+"media50": 14.7834,
+"media20": 13.722,
+"quattro_atr": 15.0989,
+"meta_caduta": 14.825,
+"bollinger": 15.2507,
+"consigliata": 14.7834
+},
+"soglie_ricalcolate_il": "2026-12-28 08:10",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 4
 },
 {
 "episodio": "short:MUR:2026-12-12",
@@ -39592,7 +39435,18 @@
 "consigliata": 33.7466
 },
 "stop": 27.2117,
-"atr": 1.0892
+"atr": 1.0892,
+"soglie_contaminate": {
+"media50": 34.9006,
+"media20": 30.0175,
+"quattro_atr": 33.7466,
+"meta_caduta": 36.865,
+"bollinger": 34.6521,
+"consigliata": 33.7466
+},
+"soglie_ricalcolate_il": "2026-12-28 08:10",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 4
 },
 {
 "episodio": "short:DIA:2026-12-15",
@@ -39619,7 +39473,18 @@
 "consigliata": 509.2064
 },
 "stop": 490.7003,
-"atr": 6.9149
+"atr": 6.9149,
+"soglie_contaminate": {
+"media50": 509.2064,
+"media20": null,
+"quattro_atr": 532.1895,
+"meta_caduta": 518.82,
+"bollinger": 520.423,
+"consigliata": 509.2064
+},
+"soglie_ricalcolate_il": "2026-12-28 08:10",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 4
 },
 {
 "episodio": "short:EFA:2026-12-15",
@@ -39646,7 +39511,18 @@
 "consigliata": 101.3614
 },
 "stop": 98.2608,
-"atr": 1.1796
+"atr": 1.1796,
+"soglie_contaminate": {
+"media50": 101.3614,
+"media20": null,
+"quattro_atr": 105.3385,
+"meta_caduta": 103.17,
+"bollinger": 103.6244,
+"consigliata": 101.3614
+},
+"soglie_ricalcolate_il": "2026-12-28 08:10",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 4
 },
 {
 "episodio": "short:DEMAX:2026-12-15",
@@ -39673,7 +39549,18 @@
 "consigliata": 36.4466
 },
 "stop": 25.3967,
-"atr": 1.8416
+"atr": 1.8416,
+"soglie_contaminate": {
+"media50": 45.3948,
+"media20": 39.7815,
+"quattro_atr": 36.4466,
+"meta_caduta": 46.525,
+"bollinger": 60.2377,
+"consigliata": 36.4466
+},
+"soglie_ricalcolate_il": "2026-12-28 08:10",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 3
 },
 {
 "episodio": "short:BBWI:2026-12-22",
@@ -39700,7 +39587,18 @@
 "consigliata": 16.7143
 },
 "stop": 11.9679,
-"atr": 0.7911
+"atr": 0.7911,
+"soglie_contaminate": {
+"media50": 19.0224,
+"media20": 16.191,
+"quattro_atr": 16.7143,
+"meta_caduta": 18.545,
+"bollinger": 20.1056,
+"consigliata": 16.7143
+},
+"soglie_ricalcolate_il": "2026-12-28 08:10",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 4
 },
 {
 "episodio": "short:CAMT:2026-12-22",
@@ -39727,6 +39625,17 @@
 "consigliata": 103.0206
 },
 "stop": 69.2498,
-"atr": 6.0501
+"atr": 6.0501,
+"soglie_contaminate": {
+"media50": 103.0206,
+"media20": 91.941,
+"quattro_atr": 105.5504,
+"meta_caduta": 123.27,
+"bollinger": 109.9585,
+"consigliata": 103.0206
+},
+"soglie_ricalcolate_il": "2026-12-28 08:10",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 4
 }
 ]
