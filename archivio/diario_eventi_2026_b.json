@@ -13313,5 +13313,45 @@
 "giorni": 4
 }
 }
+},
+{
+"episodio": "short:NU:2026-09-28",
+"ticker": "NU",
+"kind": "short",
+"evento": "salita_2pct",
+"scritto_il": "2026-10-01 16:48",
+"data": "2026-10-01 16:47",
+"prezzo": 12.875,
+"conv": 73,
+"prob_gain": 50,
+"prob_loss": 5,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "prezzo salito di almeno il 2% da 12.46",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
+},
+{
+"episodio": "short:FICO:2026-09-29",
+"ticker": "FICO",
+"kind": "short",
+"evento": "salita_2pct",
+"scritto_il": "2026-10-01 16:49",
+"data": "2026-10-01 16:46",
+"prezzo": 650.74,
+"conv": 75,
+"prob_gain": 52,
+"prob_loss": 14,
+"reliab": "🔴 Bassa",
+"mkt": -0.2598,
+"fonte": "osservazione",
+"note": "prezzo salito di almeno il 2% da 620.979",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
 }
 ]
