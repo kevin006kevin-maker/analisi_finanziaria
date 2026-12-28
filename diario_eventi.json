@@ -39680,41 +39680,19 @@
 "atr": 0.469,
 "res": {
 "7g": -12.29,
-"30g": -33.57,
-"soglia": -33.57
+"30g": -33.57
 },
-"res_soglia": {
-"media50": {
-"ret": -33.57,
-"toccato": false,
-"giorni": null
+"soglie_contaminate": {
+"media50": 5.676,
+"media20": 5.2885,
+"quattro_atr": 6.1061,
+"meta_caduta": 5.465,
+"bollinger": 6.7996,
+"consigliata": 5.676
 },
-"media20": {
-"ret": -33.57,
-"toccato": false,
-"giorni": null
-},
-"quattro_atr": {
-"ret": -33.57,
-"toccato": false,
-"giorni": null
-},
-"meta_caduta": {
-"ret": -33.57,
-"toccato": false,
-"giorni": null
-},
-"bollinger": {
-"ret": -33.57,
-"toccato": false,
-"giorni": null
-},
-"consigliata": {
-"ret": -33.57,
-"toccato": false,
-"giorni": null
-}
-}
+"soglie_ricalcolate_il": "2026-12-28 10:08",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 123
 },
 {
 "episodio": "short:ERO:2026-12-28",
@@ -39744,7 +39722,18 @@
 "atr": 1.6972,
 "res": {
 "7g": 1.54
-}
+},
+"soglie_contaminate": {
+"media50": 31.0542,
+"media20": 25.8485,
+"quattro_atr": 28.8388,
+"meta_caduta": 30.245,
+"bollinger": 33.5197,
+"consigliata": 28.8388
+},
+"soglie_ricalcolate_il": "2026-12-28 10:08",
+"taglio_corretto": true,
+"soglie_ritardo_giorni": 26
 },
 {
 "episodio": "short:ZTO:2026-12-28",
