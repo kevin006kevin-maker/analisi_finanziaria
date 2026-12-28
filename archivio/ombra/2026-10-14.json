@@ -474,5 +474,61 @@
 "retroattiva": true,
 "atr_pct": 5.466,
 "ora": "2026-12-03 09:39"
+},
+{
+"id": "2026-10-14:short:PST.MI:sistema_vero",
+"giorno": "2026-10-14",
+"metodo": "sistema_vero",
+"kind": "short",
+"ticker": "PST.MI",
+"nome": "POSTE ITALIANE",
+"prezzo": 24.35,
+"profilo": "2026-10-14:short:PST.MI:fine_verifica",
+"origine_viva": "comprata:fine_verifica",
+"retroattiva": false,
+"atr_pct": 2.4519,
+"ora": "2026-12-28 07:14"
+},
+{
+"id": "2026-10-14:short:JNJ:vicino_massimi",
+"giorno": "2026-10-14",
+"metodo": "vicino_massimi",
+"kind": "short",
+"ticker": "JNJ",
+"nome": "JNJ",
+"prezzo": 263.7300109863281,
+"profilo": "2026-10-14:short:JNJ:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 1.9618,
+"ora": "2026-12-28 07:14"
+},
+{
+"id": "2026-10-14:short:JNJ:bassa_volatilita",
+"giorno": "2026-10-14",
+"metodo": "bassa_volatilita",
+"kind": "short",
+"ticker": "JNJ",
+"nome": "JNJ",
+"prezzo": 263.7300109863281,
+"profilo": "2026-10-14:short:JNJ:punteggio_basso",
+"origine_viva": "scartata:punteggio_basso",
+"retroattiva": false,
+"atr_pct": 1.9618,
+"ora": "2026-12-28 07:14"
+},
+{
+"id": "2026-10-14:long:RELY:qualita_forza",
+"giorno": "2026-10-14",
+"metodo": "qualita_forza",
+"kind": "long",
+"ticker": "RELY",
+"nome": "Remitly Global Inc",
+"prezzo": 23.760000228881836,
+"profilo": "2026-10-14:long:RELY:sconto_insufficiente",
+"origine_viva": "scartata:sconto_insufficiente",
+"retroattiva": false,
+"atr_pct": 3.9695,
+"ora": "2026-12-28 07:14"
 }
 ]
