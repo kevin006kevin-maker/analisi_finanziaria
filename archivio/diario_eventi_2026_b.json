@@ -13123,5 +13123,195 @@
 "giorni": 20
 }
 }
+},
+{
+"episodio": "long:FSM:2026-10-01",
+"ticker": "FSM",
+"kind": "long",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-10-01 16:47",
+"data": "2026-10-01 16:47",
+"prezzo": 11.14,
+"conv": 68,
+"prob_gain": 65,
+"prob_loss": 24,
+"reliab": "🟡 Media",
+"mkt": -0.2598,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": null,
+"media20": 11.7945,
+"quattro_atr": 12.9115,
+"meta_caduta": 11.975,
+"bollinger": 12.6264,
+"consigliata": 12.9115
+},
+"stop": 10.2543,
+"atr": 0.4429,
+"res": {
+"7g": -7.05,
+"30g": -18.67
+}
+},
+{
+"episodio": "long:LYG:2026-10-01",
+"ticker": "LYG",
+"kind": "long",
+"evento": "ingresso_osservazione",
+"scritto_il": "2026-10-01 16:47",
+"data": "2026-10-01 16:47",
+"prezzo": 5.39,
+"conv": 65,
+"prob_gain": 85,
+"prob_loss": 5,
+"reliab": "🟢 Alta",
+"mkt": -0.2598,
+"fonte": "osservazione",
+"note": null,
+"dovuto_il": null,
+"soglie": {
+"media50": 5.9772,
+"media20": 5.8285,
+"quattro_atr": 5.8755,
+"meta_caduta": 5.835,
+"bollinger": 6.1762,
+"consigliata": 5.8755
+},
+"stop": 5.1473,
+"atr": 0.1214,
+"res": {
+"7g": -0.89,
+"30g": -6.3
+}
+},
+{
+"episodio": "short:MTG:2026-09-30",
+"ticker": "MTG",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-10-01 16:47",
+"data": "2026-10-01 16:46",
+"prezzo": 25.94,
+"conv": 79,
+"prob_gain": 61,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
+"mkt": -0.2598,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 30.1608,
+"media20": 29.443,
+"quattro_atr": 29.0433,
+"meta_caduta": 28.705,
+"bollinger": 32.5358,
+"consigliata": 29.0433
+},
+"stop": 24.3883,
+"atr": 0.7758,
+"res": {
+"7g": 4.86,
+"30g": 11.1,
+"soglia": 11.1
+},
+"res_soglia": {
+"media50": {
+"ret": 11.1,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 11.1,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 11.1,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": 10.66,
+"toccato": true,
+"giorni": 22
+},
+"bollinger": {
+"ret": 11.1,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 11.1,
+"toccato": false,
+"giorni": null
+}
+}
+},
+{
+"episodio": "short:NU:2026-09-28",
+"ticker": "NU",
+"kind": "short",
+"evento": "promozione",
+"scritto_il": "2026-10-01 16:47",
+"data": "2026-10-01 16:47",
+"prezzo": 12.92,
+"conv": 73,
+"prob_gain": 50,
+"prob_loss": 5,
+"reliab": "🟡 Media",
+"mkt": null,
+"fonte": "promozione",
+"note": "entrata in monitoraggio dopo 3 giorni di Borsa di osservazione",
+"dovuto_il": null,
+"soglie": {
+"media50": 14.2602,
+"media20": 14.0035,
+"quattro_atr": 15.1433,
+"meta_caduta": 14.3,
+"bollinger": 15.9841,
+"consigliata": 14.2602
+},
+"stop": 11.8084,
+"atr": 0.5558,
+"res": {
+"7g": 19.88,
+"30g": -9.13,
+"soglia": 10.37
+},
+"res_soglia": {
+"media50": {
+"ret": 10.37,
+"toccato": true,
+"giorni": 4
+},
+"media20": {
+"ret": 8.39,
+"toccato": true,
+"giorni": 4
+},
+"quattro_atr": {
+"ret": 17.21,
+"toccato": true,
+"giorni": 4
+},
+"meta_caduta": {
+"ret": 10.68,
+"toccato": true,
+"giorni": 4
+},
+"bollinger": {
+"ret": 23.72,
+"toccato": true,
+"giorni": 8
+},
+"consigliata": {
+"ret": 10.37,
+"toccato": true,
+"giorni": 4
+}
+}
 }
 ]
