@@ -39061,5 +39061,32 @@
 "stop": 45.2993,
 "atr": 0.9653,
 "res": {}
+},
+{
+"episodio": "long:MS:2026-12-25",
+"ticker": "MS",
+"kind": "long",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-12-29 12:44",
+"data": "2026-12-29 12:43",
+"prezzo": 167.95,
+"conv": 66,
+"prob_gain": 71,
+"prob_loss": 9,
+"reliab": "🟢 Alta",
+"mkt": 1.6647,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 176.4086,
+"media20": null,
+"quattro_atr": 183.9915,
+"meta_caduta": 180.96,
+"bollinger": 176.7544,
+"consigliata": 176.4086
+},
+"stop": 159.9293,
+"atr": 4.0104
 }
 ]
