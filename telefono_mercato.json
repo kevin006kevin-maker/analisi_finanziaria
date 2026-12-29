@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-29 12:51",
+"aggiornato": "2026-12-29 14:50",
 "short": [
 {
 "t": "FIVE",
@@ -144,23 +144,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "PBR",
-"nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
-"conv": 61.0,
-"prezzo": 16.54,
-"dal_max": -36.8,
-"perf": 42.7,
-"salita": 70.0,
-"perdita": 20.0,
-"affid": "🟡 Media",
-"settore": "nan",
-"perche": "qualità del business 100/100 · ⚠️ trend incerto · in saldo: 37% sotto il massimo dell'anno · ultimo anno +43%",
-"stato": "in osservazione"
-},
-{
 "t": "M",
 "nome": "Macy's, Inc.",
-"conv": 60.0,
+"conv": 61.0,
 "prezzo": 17.87,
 "dal_max": -31.8,
 "perf": -19.1,
@@ -183,6 +169,20 @@
 "affid": "🟢 Alta",
 "settore": "Pharmaceuticals",
 "perche": "qualità del business 63/100 · ✅ conti che tengono · ROIC 14% · in saldo: 16% sotto il massimo dell'anno · ricavi 3 anni +1%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "PBR",
+"nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
+"conv": 60.0,
+"prezzo": 16.54,
+"dal_max": -36.8,
+"perf": 42.7,
+"salita": 70.0,
+"perdita": 20.0,
+"affid": "🟡 Media",
+"settore": "nan",
+"perche": "qualità del business 100/100 · ⚠️ trend incerto · in saldo: 37% sotto il massimo dell'anno · ultimo anno +43%",
 "stato": "in osservazione"
 },
 {
@@ -228,18 +228,18 @@
 "stato": "in osservazione"
 },
 {
-"t": "CVE",
-"nome": "Cenovus Energy Incorporation",
+"t": "ADM",
+"nome": "Archer-daniels-midland Co",
 "conv": 53.0,
-"prezzo": 26.34,
-"dal_max": -22.3,
-"perf": 55.9,
-"salita": 59.0,
-"perdita": 24.0,
-"affid": "🟡 Media",
-"settore": "Energy",
-"perche": "qualità del business 76/100 · ✅ conti che tengono · ROIC 19% · in saldo: 22% sotto il massimo dell'anno · ricavi 3 anni -9%/anno",
-"stato": "in osservazione"
+"prezzo": 62.74,
+"dal_max": -28.8,
+"perf": 7.8,
+"salita": 47.0,
+"perdita": 33.0,
+"affid": "🟢 Alta",
+"settore": "Food Products",
+"perche": "qualità nella media 46/100 · ✅ conti che tengono · ROIC 8% · in saldo: 29% sotto il massimo dell'anno · ricavi 3 anni -8%/anno",
+"stato": ""
 },
 {
 "t": "DAVE",
@@ -256,18 +256,18 @@
 "stato": "in osservazione"
 },
 {
-"t": "ADM",
-"nome": "Archer-daniels-midland Co",
-"conv": 52.0,
-"prezzo": 62.74,
-"dal_max": -28.8,
-"perf": 7.8,
-"salita": 47.0,
-"perdita": 33.0,
-"affid": "🟢 Alta",
-"settore": "Food Products",
-"perche": "qualità nella media 46/100 · ✅ conti che tengono · ROIC 8% · in saldo: 29% sotto il massimo dell'anno · ricavi 3 anni -8%/anno",
-"stato": ""
+"t": "CVE",
+"nome": "Cenovus Energy Incorporation",
+"conv": 53.0,
+"prezzo": 26.34,
+"dal_max": -22.3,
+"perf": 55.9,
+"salita": 59.0,
+"perdita": 24.0,
+"affid": "🟡 Media",
+"settore": "Energy",
+"perche": "qualità del business 76/100 · ✅ conti che tengono · ROIC 19% · in saldo: 22% sotto il massimo dell'anno · ricavi 3 anni -9%/anno",
+"stato": "in osservazione"
 },
 {
 "t": "HMY",
@@ -312,6 +312,20 @@
 "stato": "in osservazione"
 },
 {
+"t": "OXY",
+"nome": "Occidental Petroleum Corporation",
+"conv": 49.0,
+"prezzo": 53.06,
+"dal_max": -19.9,
+"perf": 31.3,
+"salita": 52.0,
+"perdita": 31.0,
+"affid": "🟡 Media",
+"settore": "Energy",
+"perche": "qualità del business 75/100 · ✅ conti che tengono · ROIC 15% · in saldo: 20% sotto il massimo dell'anno · ricavi 3 anni -16%/anno",
+"stato": "in osservazione"
+},
+{
 "t": "MU",
 "nome": "Micron Technology, Inc",
 "conv": 49.0,
@@ -323,20 +337,6 @@
 "affid": "🔴 Bassa",
 "settore": "Semiconductors",
 "perche": "qualità del business 92/100 · ✅ conti che tengono · ROIC 97% · in saldo: 39% sotto il massimo dell'anno · ricavi 3 anni +105%/anno",
-"stato": "in osservazione"
-},
-{
-"t": "BKR",
-"nome": "Baker Hughes Company",
-"conv": 48.0,
-"prezzo": 48.69,
-"dal_max": -30.1,
-"perf": 7.3,
-"salita": 49.0,
-"perdita": 34.0,
-"affid": "🟡 Media",
-"settore": "Energy",
-"perche": "qualità nella media 52/100 · ✅ conti che tengono · ROIC 9% · in saldo: 30% sotto il massimo dell'anno · ricavi 3 anni +9%/anno",
 "stato": "in osservazione"
 },
 {
@@ -354,17 +354,31 @@
 "stato": "in osservazione"
 },
 {
-"t": "OXY",
-"nome": "Occidental Petroleum Corporation",
+"t": "BKR",
+"nome": "Baker Hughes Company",
 "conv": 48.0,
-"prezzo": 53.06,
-"dal_max": -19.9,
-"perf": 31.3,
-"salita": 52.0,
-"perdita": 31.0,
+"prezzo": 48.69,
+"dal_max": -30.1,
+"perf": 7.3,
+"salita": 49.0,
+"perdita": 34.0,
 "affid": "🟡 Media",
 "settore": "Energy",
-"perche": "qualità del business 75/100 · ✅ conti che tengono · ROIC 15% · in saldo: 20% sotto il massimo dell'anno · ricavi 3 anni -16%/anno",
+"perche": "qualità nella media 52/100 · ✅ conti che tengono · ROIC 9% · in saldo: 30% sotto il massimo dell'anno · ricavi 3 anni +9%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "SMCI",
+"nome": "Super Micro Computer Inc",
+"conv": 47.0,
+"prezzo": 26.73,
+"dal_max": -46.7,
+"perf": -11.1,
+"salita": 56.0,
+"perdita": 36.0,
+"affid": "🔴 Bassa",
+"settore": "Technology",
+"perche": "qualità del business 79/100 · ✅ conti che tengono · ROIC 19% · in saldo: 47% sotto il massimo dell'anno · ricavi 3 anni +76%/anno",
 "stato": "in osservazione"
 },
 {
@@ -379,20 +393,6 @@
 "affid": "🟡 Media",
 "settore": "Financial Services",
 "perche": "qualità del business 79/100 · ✅ conti che tengono · ROIC 6% · in saldo: 34% sotto il massimo dell'anno · ricavi 3 anni +18%/anno",
-"stato": "in osservazione"
-},
-{
-"t": "SMCI",
-"nome": "Super Micro Computer Inc",
-"conv": 46.0,
-"prezzo": 26.73,
-"dal_max": -46.7,
-"perf": -11.1,
-"salita": 56.0,
-"perdita": 36.0,
-"affid": "🔴 Bassa",
-"settore": "Technology",
-"perche": "qualità del business 79/100 · ✅ conti che tengono · ROIC 19% · in saldo: 47% sotto il massimo dell'anno · ricavi 3 anni +76%/anno",
 "stato": "in osservazione"
 },
 {
@@ -412,7 +412,7 @@
 {
 "t": "NU",
 "nome": "Nu Holdings Ltd.",
-"conv": 42.0,
+"conv": 43.0,
 "prezzo": 13.23,
 "dal_max": -29.5,
 "perf": -20.6,
@@ -468,15 +468,15 @@
 {
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
-"conv": 35.0,
-"prezzo": 42.095,
-"dal_max": -39.3,
-"perf": 90.1,
-"salita": 58.0,
-"perdita": 32.0,
+"conv": 34.0,
+"prezzo": 42.25,
+"dal_max": -39.1,
+"perf": 90.8,
+"salita": 56.0,
+"perdita": 33.0,
 "affid": "🔴 Bassa",
 "settore": "Technology",
-"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 39% sotto il massimo dell'anno · ultimo anno +90%",
+"perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 39% sotto il massimo dell'anno · ultimo anno +91%",
 "stato": "in osservazione"
 }
 ]
