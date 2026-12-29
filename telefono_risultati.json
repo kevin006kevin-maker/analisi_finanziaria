@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-29 21:01",
+"aggiornato": "2026-12-29 23:02",
 "metodi": {
 "short": {
 "vendite": [
@@ -13,7 +13,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 146,
+"scelte": 148,
 "vendite": {
 "soglia": {
 "n": 104,
@@ -223,7 +223,7 @@
 "chiave": "sistema_vero",
 "nome": "Il sistema vero",
 "riferimento": true,
-"scelte": 364,
+"scelte": 366,
 "vendite": {
 "soglia": {
 "n": 322,
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2026-12-29 20:01",
+"aggiornato": "2026-12-29 22:01",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -948,7 +948,7 @@
 {
 "chiave": "s1_osservazione",
 "nome": "Appena entra in osservazione",
-"quante": 268,
+"quante": 270,
 "celle": {
 "soglia": {
 "n": 245,
@@ -1074,7 +1074,7 @@
 "imbuto": [
 {
 "nome": "Appena entra in osservazione",
-"quante": 271,
+"quante": 273,
 "passa": null
 },
 {
@@ -1085,7 +1085,7 @@
 {
 "nome": "Alla fine dei giorni di osservazione",
 "quante": 267,
-"passa": 99.0
+"passa": 98.0
 },
 {
 "nome": "Appena entra in monitoraggio",
@@ -1386,24 +1386,24 @@
 "calcolata_il": "2026-12-29 11:50"
 },
 "righe": {
-"archivio/scatti": 28625,
+"archivio/scatti": 28626,
 "archivio/mondo": 133,
 "archivio/settori": 1463,
-"archivio/profili": 31593,
-"archivio/notizie": 5083,
+"archivio/profili": 31633,
+"archivio/notizie": 5088,
 "archivio/esiti": 69804,
 "archivio/osservazioni": 29551,
 "archivio/regole": 100,
-"archivio/ombra": 8053,
+"archivio/ombra": 8055,
 "archivio/metodi_avvii": 15
 }
 },
 "diario": {
 "riepilogo": {
-"righe": 1888,
-"episodi": 491,
+"righe": 1890,
+"episodi": 493,
 "per_evento": {
-"ingresso_osservazione": 355,
+"ingresso_osservazione": 357,
 "ingresso_anticipo": 270,
 "fine_osservazione": 349,
 "salita_2pct": 281,
@@ -1415,6 +1415,22 @@
 "al": "2026-12-29"
 },
 "ultimi": [
+{
+"t": "FHCCX",
+"tipo": "short",
+"evento": "ingresso_osservazione",
+"data": "2026-12-29 22:54",
+"prezzo": 30.32,
+"conv": 82.0
+},
+{
+"t": "FSLEX",
+"tipo": "short",
+"evento": "ingresso_osservazione",
+"data": "2026-12-29 22:54",
+"prezzo": 36.71,
+"conv": 91.0
+},
 {
 "t": "MS",
 "tipo": "long",
@@ -1718,22 +1734,6 @@
 "data": "2026-12-24 08:03",
 "prezzo": 228.395,
 "conv": 68.0
-},
-{
-"t": "CAMT",
-"tipo": "short",
-"evento": "ingresso_anticipo",
-"data": "2026-12-23 16:44",
-"prezzo": 79.155,
-"conv": 66.0
-},
-{
-"t": "CAMT",
-"tipo": "short",
-"evento": "salita_2pct",
-"data": "2026-12-23 08:02",
-"prezzo": 89.54,
-"conv": null
 }
 ]
 }
