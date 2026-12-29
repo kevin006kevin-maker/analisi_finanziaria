@@ -24642,7 +24642,10 @@
 "conv": 60,
 "res": {
 "osservazione|7g": -10.89,
-"promozione|7g": -9.95
+"promozione|7g": -9.95,
+"osservazione|30g": -14.1,
+"promozione|30g": -13.19,
+"conferma|30g": -7.57
 },
 "passaggi": {
 "osservazione": {
@@ -27031,8 +27034,8 @@
 "obs_date": "2026-12-16",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 47.170101165771484,
+"conf_date": "2026-12-29",
 "target": 49.0852,
 "stop": 44.5579,
 "reliab": "🟢 Alta",
@@ -27068,12 +27071,12 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-29",
+"prezzo": 47.170101165771484,
+"conv": 69,
+"prob_gain": 46,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
 "mkt": null
 }
 },
@@ -27091,8 +27094,8 @@
 "obs_date": "2026-12-12",
 "pre_price": 42.61,
 "pre_date": "2026-12-14",
-"conf_price": null,
-"conf_date": null,
+"conf_price": 45.650001525878906,
+"conf_date": "2026-12-29",
 "target": 51.3196,
 "stop": 40.2769,
 "reliab": "🟡 Media",
@@ -27128,12 +27131,12 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-29",
+"prezzo": 45.650001525878906,
+"conv": 73,
+"prob_gain": 49,
+"prob_loss": 11,
+"reliab": "🟡 Media",
 "mkt": null
 }
 },
@@ -27162,7 +27165,10 @@
 "prob_gain": null,
 "prob_loss": null,
 "conv": 64,
-"res": {},
+"res": {
+"osservazione|7g": -1.87,
+"promozione|7g": -3.73
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-10-07 16:45",
@@ -27257,7 +27263,10 @@
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"osservazione|7g": 1.77,
+"promozione|7g": -1.22
+}
 },
 {
 "ticker": "GHC",
@@ -27314,7 +27323,11 @@
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"anticipo|7g": 5.75,
+"osservazione|7g": 4.26,
+"promozione|7g": -0.31
+}
 },
 {
 "ticker": "NOG",
