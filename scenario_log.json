@@ -26665,8 +26665,8 @@
 "obs_date": "2026-12-15",
 "pre_price": 28.15,
 "pre_date": "2026-12-16",
-"conf_price": null,
-"conf_date": null,
+"conf_price": 28.520000457763672,
+"conf_date": "2026-12-28",
 "target": 48.1378,
 "stop": 25.1381,
 "reliab": "🔴 Bassa",
@@ -26702,16 +26702,20 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-28",
+"prezzo": 28.520000457763672,
+"conv": 75,
+"prob_gain": 58,
+"prob_loss": 15,
+"reliab": "🔴 Bassa",
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"anticipo|7g": 1.31,
+"osservazione|7g": 1.31,
+"promozione|7g": -5.0
+}
 },
 {
 "ticker": "HBAN",
