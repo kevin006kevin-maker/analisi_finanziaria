@@ -4412,7 +4412,9 @@
 "max_date": "2026-12-03 09:56",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-29"
+"entry_check": "2026-12-29",
+"warn_since": "2026-12-29",
+"warn": "in perdita da 24 giorni di Borsa: valuta l'uscita"
 },
 "QQQ": {
 "kind": "short",
@@ -5930,7 +5932,7 @@
 "max_price": 20.99,
 "max_date": "2026-12-29 16:46",
 "auto": true,
-"notified": false,
+"notified": true,
 "entry_check": "2026-12-29"
 },
 "JBHT": {
