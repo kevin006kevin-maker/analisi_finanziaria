@@ -28377,7 +28377,45 @@
 "prob_gain": null,
 "prob_loss": null,
 "conv": 76,
-"res": {}
+"res": {},
+"passaggi": {
+"osservazione": {
+"data": "2026-12-22 08:01",
+"prezzo": 13.92,
+"conv": 73,
+"prob_gain": 50,
+"prob_loss": 12,
+"reliab": "🟡 Media",
+"mkt": 6.3494
+},
+"anticipo": {
+"data": "2026-12-23",
+"prezzo": 13.92,
+"conv": 77,
+"prob_gain": 53,
+"prob_loss": 11,
+"reliab": "🟡 Media",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-29",
+"prezzo": 13.79,
+"conv": 76,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+}
 },
 {
 "ticker": "CAMT",
@@ -28398,6 +28436,44 @@
 "prob_gain": 52,
 "prob_loss": 19,
 "conv": 64,
-"res": {}
+"res": {},
+"passaggi": {
+"osservazione": {
+"data": "2026-12-22 19:58",
+"prezzo": 81.185,
+"conv": 64,
+"prob_gain": 52,
+"prob_loss": 19,
+"reliab": "🔴 Bassa",
+"mkt": 1.0673
+},
+"anticipo": {
+"data": "2026-12-23",
+"prezzo": 79.155,
+"conv": 66,
+"prob_gain": 51,
+"prob_loss": 19,
+"reliab": "🔴 Bassa",
+"mkt": null
+},
+"promozione": {
+"data": "2026-12-29",
+"prezzo": 82.15,
+"conv": 64,
+"prob_gain": 52,
+"prob_loss": 19,
+"reliab": "🔴 Bassa",
+"mkt": null
+},
+"conferma": {
+"data": null,
+"prezzo": null,
+"conv": null,
+"prob_gain": null,
+"prob_loss": null,
+"reliab": null,
+"mkt": null
+}
+}
 }
 ]
