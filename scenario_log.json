@@ -27157,8 +27157,8 @@
 "obs_date": "2026-10-28",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 31.2450008392334,
+"conf_date": "2026-12-30",
 "target": null,
 "stop": null,
 "reliab": null,
@@ -27198,8 +27198,8 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
+"data": "2026-12-30",
+"prezzo": 31.2450008392334,
 "conv": null,
 "prob_gain": null,
 "prob_loss": null,
@@ -27217,8 +27217,8 @@
 "obs_date": "2026-12-17",
 "pre_price": null,
 "pre_date": null,
-"conf_price": null,
-"conf_date": null,
+"conf_price": 56.48500061035156,
+"conf_date": "2026-12-30",
 "target": 59.9798,
 "stop": 54.8111,
 "reliab": "🟢 Alta",
@@ -27254,12 +27254,12 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-30",
+"prezzo": 56.48500061035156,
+"conv": 74,
+"prob_gain": 48,
+"prob_loss": 0,
+"reliab": "🟢 Alta",
 "mkt": null
 }
 },
@@ -27277,8 +27277,8 @@
 "obs_date": "2026-12-17",
 "pre_price": 1057.04,
 "pre_date": "2026-12-18",
-"conf_price": null,
-"conf_date": null,
+"conf_price": 1117.574951171875,
+"conf_date": "2026-12-30",
 "target": 1212.8302,
 "stop": 1045.3237,
 "reliab": "🟢 Alta",
@@ -27314,12 +27314,12 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-30",
+"prezzo": 1117.574951171875,
+"conv": 68,
+"prob_gain": 53,
+"prob_loss": 1,
+"reliab": "🟢 Alta",
 "mkt": null
 }
 },
@@ -27384,7 +27384,11 @@
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"anticipo|7g": 3.74,
+"osservazione|7g": 3.64,
+"promozione|7g": 0.7
+}
 },
 {
 "ticker": "JBHT",
