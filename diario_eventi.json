@@ -34365,9 +34365,42 @@
 "stop": 17.7195,
 "atr": 1.9402,
 "res": {
-"7g": 2.27
+"7g": 2.27,
+"30g": -10.0,
+"soglia": -10.0
 },
-"res_soglia": {}
+"res_soglia": {
+"media50": {
+"ret": -10.0,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -10.0,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -10.0,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -10.0,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -10.0,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -10.0,
+"toccato": false,
+"giorni": null
+}
+}
 },
 {
 "episodio": "short:ARWR:2026-11-10",
@@ -37679,7 +37712,9 @@
 },
 "stop": 12.1624,
 "atr": 0.8788,
-"res": {}
+"res": {
+"7g": -3.99
+}
 },
 {
 "episodio": "short:NOG:2026-12-12",
@@ -37707,7 +37742,9 @@
 },
 "stop": 18.3649,
 "atr": 0.8675,
-"res": {}
+"res": {
+"7g": 0.7
+}
 },
 {
 "episodio": "short:ENI.MI:2026-12-18",
@@ -37785,7 +37822,9 @@
 },
 "stop": 66.1984,
 "atr": 6.4783,
-"res": {}
+"res": {
+"7g": -2.34
+}
 },
 {
 "episodio": "short:JBHT:2026-12-24",
