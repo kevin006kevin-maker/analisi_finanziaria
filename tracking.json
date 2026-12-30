@@ -3775,7 +3775,7 @@
 "tipo": "bersaglio"
 },
 "incasso_notified": true,
-"exit_notified": false
+"exit_notified": true
 },
 "PLNT": {
 "kind": "short",
@@ -6239,7 +6239,8 @@
 "max_date": "2026-12-30 17:32",
 "auto": true,
 "notified": true,
-"entry_check": "2026-12-30"
+"entry_check": "2026-12-30",
+"exit_notified": true
 },
 "ARWR": {
 "kind": "short",
