@@ -39432,5 +39432,32 @@
 "stop": 25.6641,
 "atr": 1.6579,
 "res": {}
+},
+{
+"episodio": "short:ERO:2026-12-31",
+"ticker": "ERO",
+"kind": "short",
+"evento": "ingresso_anticipo",
+"scritto_il": "2026-12-31 08:05",
+"data": "2026-12-02 19:11",
+"prezzo": 22.05,
+"conv": 67,
+"prob_gain": 49,
+"prob_loss": 20,
+"reliab": "🔴 Bassa",
+"mkt": null,
+"fonte": "osservazione",
+"note": "pre-segnale diventato solido",
+"dovuto_il": null,
+"soglie": {
+"media50": 31.0542,
+"media20": 25.8485,
+"quattro_atr": 28.8388,
+"meta_caduta": 30.245,
+"bollinger": 33.5197,
+"consigliata": 28.8388
+},
+"stop": 18.6556,
+"atr": 1.6972
 }
 ]
