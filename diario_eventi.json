@@ -34418,9 +34418,37 @@
 "stop": 45.0794,
 "atr": 2.9653,
 "res": {
-"7g": -8.2
+"7g": -8.2,
+"30g": -15.51,
+"soglia": -15.51
 },
-"res_soglia": {}
+"res_soglia": {
+"media50": {
+"ret": -15.51,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -15.51,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -15.51,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -15.51,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -15.51,
+"toccato": false,
+"giorni": null
+}
+}
 },
 {
 "episodio": "short:ZTO:2026-12-02",
@@ -37822,7 +37850,9 @@
 },
 "stop": 215.6071,
 "atr": 6.394,
-"res": {}
+"res": {
+"7g": -2.05
+}
 },
 {
 "episodio": "short:MCHP:2026-12-24",
@@ -37850,7 +37880,9 @@
 },
 "stop": 54.513,
 "atr": 3.3535,
-"res": {}
+"res": {
+"7g": 6.86
+}
 },
 {
 "episodio": "short:NVDA:2026-12-17",
@@ -37878,7 +37910,9 @@
 },
 "stop": 122.8663,
 "atr": 8.9718,
-"res": {}
+"res": {
+"7g": -3.58
+}
 },
 {
 "episodio": "short:FIVE:2026-12-24",
@@ -37906,7 +37940,9 @@
 },
 "stop": 151.6516,
 "atr": 9.2442,
-"res": {}
+"res": {
+"7g": -3.38
+}
 },
 {
 "episodio": "long:MS:2026-12-25",
@@ -38416,7 +38452,9 @@
 "soglie_ricalcolate_il": "2026-12-28 08:10",
 "taglio_corretto": true,
 "soglie_ritardo_giorni": 4,
-"res": {}
+"res": {
+"7g": -2.98
+}
 },
 {
 "episodio": "short:DDS:2026-12-08",
@@ -38455,7 +38493,9 @@
 "soglie_ricalcolate_il": "2026-12-28 08:10",
 "taglio_corretto": true,
 "soglie_ritardo_giorni": 4,
-"res": {}
+"res": {
+"7g": 4.11
+}
 },
 {
 "episodio": "short:HBAN:2026-12-11",
@@ -38494,7 +38534,9 @@
 "soglie_ricalcolate_il": "2026-12-28 08:10",
 "taglio_corretto": true,
 "soglie_ritardo_giorni": 4,
-"res": {}
+"res": {
+"7g": -3.09
+}
 },
 {
 "episodio": "short:MUR:2026-12-12",
@@ -38533,7 +38575,9 @@
 "soglie_ricalcolate_il": "2026-12-28 08:10",
 "taglio_corretto": true,
 "soglie_ritardo_giorni": 4,
-"res": {}
+"res": {
+"7g": 3.52
+}
 },
 {
 "episodio": "short:DIA:2026-12-15",
@@ -38572,7 +38616,9 @@
 "soglie_ricalcolate_il": "2026-12-28 08:10",
 "taglio_corretto": true,
 "soglie_ritardo_giorni": 4,
-"res": {}
+"res": {
+"7g": -1.73
+}
 },
 {
 "episodio": "short:EFA:2026-12-15",
@@ -38611,7 +38657,9 @@
 "soglie_ricalcolate_il": "2026-12-28 08:10",
 "taglio_corretto": true,
 "soglie_ritardo_giorni": 4,
-"res": {}
+"res": {
+"7g": -1.4
+}
 },
 {
 "episodio": "short:DEMAX:2026-12-15",
@@ -38689,7 +38737,9 @@
 "soglie_ricalcolate_il": "2026-12-28 08:10",
 "taglio_corretto": true,
 "soglie_ritardo_giorni": 4,
-"res": {}
+"res": {
+"7g": -2.95
+}
 },
 {
 "episodio": "short:CAMT:2026-12-22",
@@ -38728,7 +38778,9 @@
 "soglie_ricalcolate_il": "2026-12-28 08:10",
 "taglio_corretto": true,
 "soglie_ritardo_giorni": 4,
-"res": {}
+"res": {
+"7g": -6.12
+}
 },
 {
 "episodio": "short:ADXN:2026-12-28",
