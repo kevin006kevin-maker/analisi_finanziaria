@@ -1,36 +1,5 @@
 [
 {
-"episodio": "long:PR:2026-09-23",
-"ticker": "PR",
-"kind": "long",
-"evento": "fine_osservazione",
-"scritto_il": "2026-10-02 02:16",
-"data": "2026-10-02 02:12",
-"prezzo": 21.12,
-"conv": 43,
-"prob_gain": 57,
-"prob_loss": 22,
-"reliab": "🟢 Alta",
-"mkt": -0.002,
-"fonte": "osservazione",
-"note": "passati 7 giorni di Borsa dall'ingresso in osservazione",
-"dovuto_il": "2026-10-02",
-"soglie": {
-"media50": 22.1598,
-"media20": 22.73,
-"quattro_atr": 23.7111,
-"meta_caduta": 22.805,
-"bollinger": 24.9824,
-"consigliata": 22.1598
-},
-"stop": 19.8244,
-"atr": 0.6478,
-"res": {
-"7g": 10.3,
-"30g": 16.45
-}
-},
-{
 "episodio": "long:DAVE:2026-09-23",
 "ticker": "DAVE",
 "kind": "long",
@@ -39502,5 +39471,25 @@
 "stop": 18.2295,
 "atr": 0.8002,
 "res": {}
+},
+{
+"episodio": "short:MRP:2026-12-31",
+"ticker": "MRP",
+"kind": "short",
+"evento": "uscita",
+"scritto_il": "2026-12-31 15:44",
+"data": "2026-12-31 15:44",
+"prezzo": 21.7325,
+"conv": 80,
+"prob_gain": 52,
+"prob_loss": 7,
+"reliab": "🟢 Alta",
+"mkt": null,
+"fonte": "monitoraggio",
+"note": "sceso sotto lo stop (−2×ATR): valuta l'uscita",
+"dovuto_il": null,
+"soglie": null,
+"stop": null,
+"atr": null
 }
 ]
