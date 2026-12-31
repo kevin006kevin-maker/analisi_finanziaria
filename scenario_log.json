@@ -27338,8 +27338,8 @@
 "obs_date": "2026-12-12",
 "pre_price": 19.51,
 "pre_date": "2026-12-20",
-"conf_price": null,
-"conf_date": null,
+"conf_price": 19.989999771118164,
+"conf_date": "2026-12-31",
 "target": 23.9524,
 "stop": 18.3649,
 "reliab": "🟡 Media",
@@ -27375,12 +27375,12 @@
 "mkt": null
 },
 "conferma": {
-"data": null,
-"prezzo": null,
-"conv": null,
-"prob_gain": null,
-"prob_loss": null,
-"reliab": null,
+"data": "2026-12-31",
+"prezzo": 19.989999771118164,
+"conv": 73,
+"prob_gain": 49,
+"prob_loss": 12,
+"reliab": "🟡 Media",
 "mkt": null
 }
 },
@@ -27445,7 +27445,11 @@
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"anticipo|7g": -5.5,
+"osservazione|7g": -6.24,
+"promozione|7g": -2.05
+}
 },
 {
 "ticker": "NVST",
@@ -27466,7 +27470,10 @@
 "prob_gain": null,
 "prob_loss": null,
 "conv": 58,
-"res": {},
+"res": {
+"osservazione|7g": -4.88,
+"promozione|7g": -4.3
+},
 "passaggi": {
 "osservazione": {
 "data": "2026-09-17 17:18",
@@ -27561,7 +27568,10 @@
 "mkt": null
 }
 },
-"res": {}
+"res": {
+"osservazione|7g": 16.25,
+"promozione|7g": 6.86
+}
 },
 {
 "ticker": "MRP",
