@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-31 08:13",
+"aggiornato": "2026-12-31 11:47",
 "short": [
 {
 "t": "FSLEX",
@@ -46,7 +46,7 @@
 {
 "t": "IONQ",
 "nome": "IONQ",
-"conv": 36.0,
+"conv": 35.0,
 "prezzo": 33.92,
 "dal_max": -52.9,
 "perf": 21.6,
@@ -60,7 +60,7 @@
 {
 "t": "WOLF",
 "nome": "WOLF",
-"conv": 33.0,
+"conv": 31.0,
 "prezzo": 27.55,
 "dal_max": -62.5,
 "perf": 23.6,
@@ -76,7 +76,7 @@
 {
 "t": "NVDA",
 "nome": "Nvidia Corp",
-"conv": 69.0,
+"conv": 70.0,
 "prezzo": 136.67,
 "dal_max": -42.9,
 "perf": -26.7,
@@ -90,7 +90,7 @@
 {
 "t": "MS",
 "nome": "Morgan Stanley",
-"conv": 67.0,
+"conv": 68.0,
 "prezzo": 164.37,
 "dal_max": -28.1,
 "perf": -7.4,
@@ -104,7 +104,7 @@
 {
 "t": "SAN",
 "nome": "Banco Santander S.A.",
-"conv": 64.0,
+"conv": 65.0,
 "prezzo": 11.33,
 "dal_max": -24.7,
 "perf": -3.4,
@@ -118,7 +118,7 @@
 {
 "t": "BMY",
 "nome": "Bristol-Myers Squibb Company",
-"conv": 63.0,
+"conv": 64.0,
 "prezzo": 56.04,
 "dal_max": -17.7,
 "perf": 3.9,
@@ -146,7 +146,7 @@
 {
 "t": "PBR",
 "nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
-"conv": 59.0,
+"conv": 60.0,
 "prezzo": 16.49,
 "dal_max": -37.0,
 "perf": 39.2,
@@ -160,7 +160,7 @@
 {
 "t": "NEM",
 "nome": "Newmont Corporation",
-"conv": 56.0,
+"conv": 57.0,
 "prezzo": 104.77,
 "dal_max": -22.5,
 "perf": 4.9,
@@ -174,7 +174,7 @@
 {
 "t": "PBR-A",
 "nome": "Petroleo Brasileiro SA Petrobras",
-"conv": 55.0,
+"conv": 56.0,
 "prezzo": 14.6,
 "dal_max": -38.0,
 "perf": 29.5,
@@ -183,6 +183,20 @@
 "affid": "🟡 Media",
 "settore": "Energy",
 "perche": "qualità del business 73/100 · ✅ conti che tengono · ROIC 17% · in saldo: 38% sotto il massimo dell'anno · ricavi 3 anni -8%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "DAVE",
+"nome": "Dave Inc.",
+"conv": 54.0,
+"prezzo": 216.98,
+"dal_max": -51.0,
+"perf": -2.0,
+"salita": 64.0,
+"perdita": 27.0,
+"affid": "🔴 Bassa",
+"settore": "Financial Services",
+"perche": "qualità del business 90/100 · ✅ conti che tengono · ROIC 41% · in saldo: 51% sotto il massimo dell'anno · ricavi 3 anni +39%/anno",
 "stato": "in osservazione"
 },
 {
@@ -200,20 +214,6 @@
 "stato": ""
 },
 {
-"t": "DAVE",
-"nome": "Dave Inc.",
-"conv": 53.0,
-"prezzo": 216.98,
-"dal_max": -51.0,
-"perf": -2.0,
-"salita": 64.0,
-"perdita": 27.0,
-"affid": "🔴 Bassa",
-"settore": "Financial Services",
-"perche": "qualità del business 90/100 · ✅ conti che tengono · ROIC 41% · in saldo: 51% sotto il massimo dell'anno · ricavi 3 anni +39%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "GAP",
 "nome": "GAP INC",
 "conv": 52.0,
@@ -225,6 +225,20 @@
 "affid": "🟡 Media",
 "settore": "nan",
 "perche": "qualità del business 65/100 · ⚠️ trend incerto · in saldo: 36% sotto il massimo dell'anno · ultimo anno -27%",
+"stato": "in osservazione"
+},
+{
+"t": "CVE",
+"nome": "Cenovus Energy Incorporation",
+"conv": 51.0,
+"prezzo": 26.36,
+"dal_max": -22.3,
+"perf": 55.8,
+"salita": 58.0,
+"perdita": 26.0,
+"affid": "🟡 Media",
+"settore": "Energy",
+"perche": "qualità del business 76/100 · ✅ conti che tengono · ROIC 19% · in saldo: 22% sotto il massimo dell'anno · ricavi 3 anni -9%/anno",
 "stato": "in osservazione"
 },
 {
@@ -242,23 +256,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "CVE",
-"nome": "Cenovus Energy Incorporation",
-"conv": 50.0,
-"prezzo": 26.36,
-"dal_max": -22.3,
-"perf": 55.8,
-"salita": 58.0,
-"perdita": 26.0,
-"affid": "🟡 Media",
-"settore": "Energy",
-"perche": "qualità del business 76/100 · ✅ conti che tengono · ROIC 19% · in saldo: 22% sotto il massimo dell'anno · ricavi 3 anni -9%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "MU",
 "nome": "Micron Technology, Inc",
-"conv": 49.0,
+"conv": 50.0,
 "prezzo": 698.22,
 "dal_max": -42.5,
 "perf": 144.6,
@@ -272,7 +272,7 @@
 {
 "t": "ENVA",
 "nome": "Enova International, Inc.",
-"conv": 48.0,
+"conv": 49.0,
 "prezzo": 168.45,
 "dal_max": -36.5,
 "perf": 7.2,
@@ -286,7 +286,7 @@
 {
 "t": "GFI",
 "nome": "Gold Fields Limited",
-"conv": 48.0,
+"conv": 49.0,
 "prezzo": 35.54,
 "dal_max": -42.2,
 "perf": -18.6,
@@ -298,17 +298,31 @@
 "stato": "in osservazione"
 },
 {
-"t": "SMCI",
-"nome": "Super Micro Computer Inc",
-"conv": 47.0,
-"prezzo": 26.07,
-"dal_max": -48.0,
-"perf": -10.9,
+"t": "ECG",
+"nome": "Everus Construction Group, Inc.",
+"conv": 48.0,
+"prezzo": 92.56,
+"dal_max": -45.3,
+"perf": 8.2,
 "salita": 59.0,
-"perdita": 34.0,
+"perdita": 31.0,
 "affid": "🔴 Bassa",
-"settore": "Technology",
-"perche": "qualità del business 79/100 · ✅ conti che tengono · ROIC 19% · in saldo: 48% sotto il massimo dell'anno · ricavi 3 anni +76%/anno",
+"settore": "Construction",
+"perche": "qualità del business 70/100 · ✅ conti che tengono · ROIC 27% · in saldo: 45% sotto il massimo dell'anno · ricavi 3 anni +12%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "NU",
+"nome": "Nu Holdings Ltd.",
+"conv": 47.0,
+"prezzo": 12.81,
+"dal_max": -31.7,
+"perf": -23.5,
+"salita": 67.0,
+"perdita": 21.0,
+"affid": "🟡 Media",
+"settore": "Banking",
+"perche": "qualità del business 62/100 · ✅ conti che tengono · ROIC 6% · in saldo: 32% sotto il massimo dell'anno · ricavi 3 anni +49%/anno",
 "stato": "in osservazione"
 },
 {
@@ -326,31 +340,31 @@
 "stato": "in osservazione"
 },
 {
-"t": "ECG",
-"nome": "Everus Construction Group, Inc.",
+"t": "SMCI",
+"nome": "Super Micro Computer Inc",
 "conv": 47.0,
-"prezzo": 92.56,
-"dal_max": -45.3,
-"perf": 8.2,
+"prezzo": 26.07,
+"dal_max": -48.0,
+"perf": -10.9,
 "salita": 59.0,
-"perdita": 31.0,
+"perdita": 34.0,
 "affid": "🔴 Bassa",
-"settore": "Construction",
-"perche": "qualità del business 70/100 · ✅ conti che tengono · ROIC 27% · in saldo: 45% sotto il massimo dell'anno · ricavi 3 anni +12%/anno",
+"settore": "Technology",
+"perche": "qualità del business 79/100 · ✅ conti che tengono · ROIC 19% · in saldo: 48% sotto il massimo dell'anno · ricavi 3 anni +76%/anno",
 "stato": "in osservazione"
 },
 {
-"t": "NU",
-"nome": "Nu Holdings Ltd.",
+"t": "EIX",
+"nome": "EDISON INTERNATIONAL",
 "conv": 46.0,
-"prezzo": 12.81,
-"dal_max": -31.7,
-"perf": -23.5,
-"salita": 67.0,
-"perdita": 21.0,
+"prezzo": 64.27,
+"dal_max": -20.0,
+"perf": 7.1,
+"salita": 73.0,
+"perdita": 15.0,
 "affid": "🟡 Media",
-"settore": "Banking",
-"perche": "qualità del business 62/100 · ✅ conti che tengono · ROIC 6% · in saldo: 32% sotto il massimo dell'anno · ricavi 3 anni +49%/anno",
+"settore": "nan",
+"perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 20% sotto il massimo dell'anno · ultimo anno +7%",
 "stato": "in osservazione"
 },
 {
@@ -368,23 +382,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "EIX",
-"nome": "EDISON INTERNATIONAL",
-"conv": 45.0,
-"prezzo": 64.27,
-"dal_max": -20.0,
-"perf": 7.1,
-"salita": 73.0,
-"perdita": 15.0,
-"affid": "🟡 Media",
-"settore": "nan",
-"perche": "qualità nella media 58/100 · ✅ conti che tengono · in saldo: 20% sotto il massimo dell'anno · ultimo anno +7%",
-"stato": "in osservazione"
-},
-{
 "t": "T",
 "nome": "AT&T INC.",
-"conv": 41.0,
+"conv": 42.0,
 "prezzo": 24.21,
 "dal_max": -16.8,
 "perf": -2.5,
@@ -398,7 +398,7 @@
 {
 "t": "NCLH",
 "nome": "Norwegian Cruise Line Holdings Ltd",
-"conv": 38.0,
+"conv": 39.0,
 "prezzo": 17.97,
 "dal_max": -28.2,
 "perf": -19.5,
@@ -426,12 +426,12 @@
 {
 "t": "STMMI.MI",
 "nome": "STMICROELECTRONICS",
-"conv": 33.0,
-"prezzo": 42.12,
+"conv": 34.0,
+"prezzo": 42.08,
 "dal_max": -39.3,
-"perf": 87.4,
-"salita": 57.0,
-"perdita": 34.0,
+"perf": 87.2,
+"salita": 59.0,
+"perdita": 32.0,
 "affid": "🔴 Bassa",
 "settore": "Technology",
 "perche": "qualità nella media 54/100 · ✅ conti che tengono · in saldo: 39% sotto il massimo dell'anno · ultimo anno +87%",
