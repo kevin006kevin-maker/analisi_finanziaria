@@ -14751,5 +14751,164 @@
 "7g": 10.3,
 "30g": 16.45
 }
+},
+{
+"episodio": "long:DAVE:2026-09-23",
+"ticker": "DAVE",
+"kind": "long",
+"evento": "fine_osservazione",
+"scritto_il": "2026-10-02 02:16",
+"data": "2026-10-02 02:12",
+"prezzo": 321.51,
+"conv": 45,
+"prob_gain": 63,
+"prob_loss": 30,
+"reliab": "🔴 Bassa",
+"mkt": -0.002,
+"fonte": "osservazione",
+"note": "passati 7 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-10-02",
+"soglie": {
+"media50": 360.1585,
+"media20": 352.3852,
+"quattro_atr": 398.6288,
+"meta_caduta": 382.02,
+"bollinger": 395.9277,
+"consigliata": 360.1585
+},
+"stop": 282.9506,
+"atr": 19.2797,
+"res": {
+"7g": 11.97,
+"30g": 0.9
+}
+},
+{
+"episodio": "short:FICO:2026-09-29",
+"ticker": "FICO",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-10-02 02:16",
+"data": "2026-10-02 02:11",
+"prezzo": 592.47,
+"conv": 81,
+"prob_gain": 62,
+"prob_loss": 8,
+"reliab": "🔴 Bassa",
+"mkt": -0.002,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-10-02",
+"soglie": {
+"media50": 1050.5212,
+"media20": 919.87,
+"quattro_atr": 818.4244,
+"meta_caduta": 982.775,
+"bollinger": 1177.3499,
+"consigliata": 818.4244
+},
+"stop": 479.4928,
+"atr": 56.4886,
+"res": {
+"7g": 18.28,
+"30g": 21.26,
+"soglia": 38.14
+},
+"res_soglia": {
+"media50": {
+"ret": 21.26,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": 21.26,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": 38.14,
+"toccato": true,
+"giorni": 20
+},
+"meta_caduta": {
+"ret": 21.26,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": 21.26,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": 38.14,
+"toccato": true,
+"giorni": 20
+}
+}
+},
+{
+"episodio": "short:NESR:2026-09-29",
+"ticker": "NESR",
+"kind": "short",
+"evento": "fine_osservazione",
+"scritto_il": "2026-10-02 02:16",
+"data": "2026-10-02 02:11",
+"prezzo": 25.47,
+"conv": 83,
+"prob_gain": 58,
+"prob_loss": 10,
+"reliab": "🟡 Media",
+"mkt": -0.002,
+"fonte": "osservazione",
+"note": "passati 3 giorni di Borsa dall'ingresso in osservazione",
+"dovuto_il": "2026-10-02",
+"soglie": {
+"media50": 31.8571,
+"media20": 32.3295,
+"quattro_atr": 32.1407,
+"meta_caduta": 30.89,
+"bollinger": 37.328,
+"consigliata": 31.8571
+},
+"stop": 22.1347,
+"atr": 1.6677,
+"res": {
+"7g": -8.68,
+"30g": -17.0,
+"soglia": -17.0
+},
+"res_soglia": {
+"media50": {
+"ret": -17.0,
+"toccato": false,
+"giorni": null
+},
+"media20": {
+"ret": -17.0,
+"toccato": false,
+"giorni": null
+},
+"quattro_atr": {
+"ret": -17.0,
+"toccato": false,
+"giorni": null
+},
+"meta_caduta": {
+"ret": -17.0,
+"toccato": false,
+"giorni": null
+},
+"bollinger": {
+"ret": -17.0,
+"toccato": false,
+"giorni": null
+},
+"consigliata": {
+"ret": -17.0,
+"toccato": false,
+"giorni": null
+}
+}
 }
 ]
