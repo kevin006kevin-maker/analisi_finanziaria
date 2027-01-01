@@ -1,10 +1,24 @@
 {
-"aggiornato": "2027-01-01 08:11",
+"aggiornato": "2027-01-01 10:10",
 "short": [
+{
+"t": "MRP",
+"nome": "MRP",
+"conv": 72.0,
+"prezzo": 22.15,
+"dal_max": -30.8,
+"perf": -12.2,
+"salita": 49.0,
+"perdita": 6.0,
+"affid": "🟢 Alta",
+"settore": "",
+"perche": "ipervenduto (RSI 35) · sceso 31% dai massimi dell'anno · ✅ inversione confermata (giorno verde + RSI in risalita / rientro in Bollinger) · volume 1.2× la media (ripartenza con scambi sopra la norma) · rapporto rischio/r…",
+"stato": "in osservazione"
+},
 {
 "t": "FCX",
 "nome": "FCX",
-"conv": 41.0,
+"conv": 40.0,
 "prezzo": 56.3,
 "dal_max": -29.5,
 "perf": 6.0,
@@ -60,23 +74,9 @@
 "stato": "in osservazione"
 },
 {
-"t": "BMY",
-"nome": "Bristol-Myers Squibb Company",
-"conv": 68.0,
-"prezzo": 55.3,
-"dal_max": -18.8,
-"perf": 3.4,
-"salita": 67.0,
-"perdita": 14.0,
-"affid": "🟢 Alta",
-"settore": "Pharmaceuticals",
-"perche": "qualità del business 63/100 · ✅ conti che tengono · ROIC 14% · in saldo: 19% sotto il massimo dell'anno · ricavi 3 anni +1%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "M",
 "nome": "Macy's, Inc.",
-"conv": 65.0,
+"conv": 66.0,
 "prezzo": 17.14,
 "dal_max": -34.6,
 "perf": -24.7,
@@ -90,7 +90,7 @@
 {
 "t": "ACAD",
 "nome": "ACADIA PHARMACEUTICALS INC.",
-"conv": 60.0,
+"conv": 59.0,
 "prezzo": 18.42,
 "dal_max": -39.7,
 "perf": -29.9,
@@ -99,20 +99,6 @@
 "affid": "🟡 Media",
 "settore": "nan",
 "perche": "qualità del business 87/100 · ✅ conti che tengono · in saldo: 40% sotto il massimo dell'anno · ultimo anno -30%",
-"stato": "in osservazione"
-},
-{
-"t": "PBR",
-"nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
-"conv": 59.0,
-"prezzo": 16.53,
-"dal_max": -36.8,
-"perf": 38.7,
-"salita": 72.0,
-"perdita": 19.0,
-"affid": "🟡 Media",
-"settore": "nan",
-"perche": "qualità del business 100/100 · ⚠️ trend incerto · in saldo: 37% sotto il massimo dell'anno · ultimo anno +39%",
 "stato": "in osservazione"
 },
 {
@@ -130,17 +116,17 @@
 "stato": "in osservazione"
 },
 {
-"t": "GAP",
-"nome": "GAP INC",
-"conv": 55.0,
-"prezzo": 18.45,
-"dal_max": -36.7,
-"perf": -26.8,
-"salita": 61.0,
-"perdita": 24.0,
+"t": "PBR",
+"nome": "PETROBRAS - PETROLEO BRASILEIRO SA",
+"conv": 58.0,
+"prezzo": 16.53,
+"dal_max": -36.8,
+"perf": 38.7,
+"salita": 72.0,
+"perdita": 19.0,
 "affid": "🟡 Media",
 "settore": "nan",
-"perche": "qualità del business 65/100 · ⚠️ trend incerto · in saldo: 37% sotto il massimo dell'anno · ultimo anno -27%",
+"perche": "qualità del business 100/100 · ⚠️ trend incerto · in saldo: 37% sotto il massimo dell'anno · ultimo anno +39%",
 "stato": "in osservazione"
 },
 {
@@ -158,9 +144,23 @@
 "stato": "in osservazione"
 },
 {
+"t": "GAP",
+"nome": "GAP INC",
+"conv": 55.0,
+"prezzo": 18.45,
+"dal_max": -36.7,
+"perf": -26.8,
+"salita": 61.0,
+"perdita": 24.0,
+"affid": "🟡 Media",
+"settore": "nan",
+"perche": "qualità del business 65/100 · ⚠️ trend incerto · in saldo: 37% sotto il massimo dell'anno · ultimo anno -27%",
+"stato": "in osservazione"
+},
+{
 "t": "OXY",
 "nome": "Occidental Petroleum Corporation",
-"conv": 54.0,
+"conv": 53.0,
 "prezzo": 53.13,
 "dal_max": -19.8,
 "perf": 25.4,
@@ -169,6 +169,20 @@
 "affid": "🟡 Media",
 "settore": "Energy",
 "perche": "qualità del business 75/100 · ✅ conti che tengono · ROIC 15% · in saldo: 20% sotto il massimo dell'anno · ricavi 3 anni -16%/anno",
+"stato": "in osservazione"
+},
+{
+"t": "MU",
+"nome": "Micron Technology, Inc",
+"conv": 52.0,
+"prezzo": 680.03,
+"dal_max": -44.0,
+"perf": 115.6,
+"salita": 64.0,
+"perdita": 29.0,
+"affid": "🔴 Bassa",
+"settore": "Semiconductors",
+"perche": "qualità del business 92/100 · ✅ conti che tengono · ROIC 97% · in saldo: 44% sotto il massimo dell'anno · ricavi 3 anni +105%/anno",
 "stato": "in osservazione"
 },
 {
@@ -188,7 +202,7 @@
 {
 "t": "HMY",
 "nome": "Harmony Gold Mining Company Lim",
-"conv": 52.0,
+"conv": 51.0,
 "prezzo": 14.06,
 "dal_max": -46.0,
 "perf": -28.2,
@@ -197,20 +211,6 @@
 "affid": "🔴 Bassa",
 "settore": "Basic Materials",
 "perche": "qualità del business 88/100 · ✅ conti che tengono · in saldo: 46% sotto il massimo dell'anno · ultimo anno -28%",
-"stato": "in osservazione"
-},
-{
-"t": "MU",
-"nome": "Micron Technology, Inc",
-"conv": 52.0,
-"prezzo": 680.03,
-"dal_max": -44.0,
-"perf": 115.6,
-"salita": 64.0,
-"perdita": 29.0,
-"affid": "🔴 Bassa",
-"settore": "Semiconductors",
-"perche": "qualità del business 92/100 · ✅ conti che tengono · ROIC 97% · in saldo: 44% sotto il massimo dell'anno · ricavi 3 anni +105%/anno",
 "stato": "in osservazione"
 },
 {
@@ -230,7 +230,7 @@
 {
 "t": "SMCI",
 "nome": "Super Micro Computer Inc",
-"conv": 51.0,
+"conv": 50.0,
 "prezzo": 25.65,
 "dal_max": -48.9,
 "perf": -17.2,
@@ -300,7 +300,7 @@
 {
 "t": "CRBG",
 "nome": "Corebridge Financial Inc",
-"conv": 43.0,
+"conv": 44.0,
 "prezzo": 31.88,
 "dal_max": -12.3,
 "perf": 5.0,
@@ -312,23 +312,9 @@
 "stato": ""
 },
 {
-"t": "WDC",
-"nome": "Western Digital Corporation",
-"conv": 42.0,
-"prezzo": 346.05,
-"dal_max": -53.6,
-"perf": 84.4,
-"salita": 58.0,
-"perdita": 33.0,
-"affid": "🔴 Bassa",
-"settore": "Technology",
-"perche": "qualità del business 71/100 · ✅ conti che tengono · ROIC 93% · in saldo: 54% sotto il massimo dell'anno · ricavi 3 anni +27%/anno",
-"stato": "in osservazione"
-},
-{
 "t": "CCL",
 "nome": "Carnival Corporation Ltd",
-"conv": 36.0,
+"conv": 37.0,
 "prezzo": 29.02,
 "dal_max": -14.6,
 "perf": -6.1,
