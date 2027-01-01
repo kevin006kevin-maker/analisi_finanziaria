@@ -1,5 +1,5 @@
 {
-"aggiornato": "2027-01-01 10:10",
+"aggiornato": "2027-01-01 12:09",
 "metodi": {
 "short": {
 "vendite": [
@@ -16,8 +16,8 @@
 "scelte": 148,
 "vendite": {
 "soglia": {
-"n": 105,
-"med": 0.27,
+"n": 106,
+"med": 0.23,
 "hit": 51.0,
 "eccesso": null
 },
@@ -28,10 +28,10 @@
 "eccesso": 0.64
 },
 "30g": {
-"n": 105,
-"med": 0.27,
+"n": 106,
+"med": 0.23,
 "hit": 51.0,
-"eccesso": 2.75
+"eccesso": 2.59
 }
 }
 },
@@ -68,22 +68,22 @@
 "scelte": 255,
 "vendite": {
 "soglia": {
-"n": 135,
-"med": -2.43,
-"hit": 33.0,
+"n": 136,
+"med": -2.48,
+"hit": 32.0,
 "eccesso": null
 },
 "7g": {
-"n": 238,
+"n": 241,
 "med": 0.41,
 "hit": 55.0,
 "eccesso": 0.22
 },
 "30g": {
-"n": 135,
-"med": -2.5,
+"n": 136,
+"med": -2.52,
 "hit": 32.0,
-"eccesso": -1.19
+"eccesso": -1.25
 }
 }
 },
@@ -120,9 +120,9 @@
 "scelte": 59,
 "vendite": {
 "soglia": {
-"n": 49,
-"med": -1.46,
-"hit": 41.0,
+"n": 50,
+"med": -1.71,
+"hit": 40.0,
 "eccesso": null
 },
 "7g": {
@@ -132,10 +132,10 @@
 "eccesso": 1.32
 },
 "30g": {
-"n": 49,
-"med": -1.96,
-"hit": 39.0,
-"eccesso": 0.31
+"n": 50,
+"med": -2.31,
+"hit": 38.0,
+"eccesso": 0.15
 }
 }
 },
@@ -152,9 +152,9 @@
 "eccesso": null
 },
 "7g": {
-"n": 69,
-"med": 1.73,
-"hit": 74.0,
+"n": 73,
+"med": 1.68,
+"hit": 73.0,
 "eccesso": 0.11
 },
 "30g": {
@@ -226,8 +226,8 @@
 "scelte": 366,
 "vendite": {
 "soglia": {
-"n": 323,
-"med": -1.86,
+"n": 324,
+"med": -1.89,
 "hit": 43.0,
 "eccesso": null
 },
@@ -238,8 +238,8 @@
 "eccesso": 0.43
 },
 "30g": {
-"n": 323,
-"med": -1.91,
+"n": 324,
+"med": -1.94,
 "hit": 42.0,
 "eccesso": 1.23
 }
@@ -278,20 +278,20 @@
 "scelte": 436,
 "vendite": {
 "soglia": {
-"n": 311,
-"med": -1.75,
+"n": 312,
+"med": -1.76,
 "hit": 37.0,
 "eccesso": null
 },
 "7g": {
-"n": 416,
+"n": 419,
 "med": 0.27,
 "hit": 52.0,
-"eccesso": 0.15
+"eccesso": 0.16
 },
 "30g": {
-"n": 311,
-"med": -1.77,
+"n": 312,
+"med": -1.84,
 "hit": 37.0,
 "eccesso": 0.07
 }
@@ -330,9 +330,9 @@
 "scelte": 121,
 "vendite": {
 "soglia": {
-"n": 111,
-"med": -2.61,
-"hit": 40.0,
+"n": 112,
+"med": -2.63,
+"hit": 39.0,
 "eccesso": null
 },
 "7g": {
@@ -342,10 +342,10 @@
 "eccesso": 0.36
 },
 "30g": {
-"n": 111,
-"med": -3.2,
+"n": 112,
+"med": -3.28,
 "hit": 38.0,
-"eccesso": 0.31
+"eccesso": 0.29
 }
 }
 },
@@ -362,7 +362,7 @@
 "eccesso": null
 },
 "7g": {
-"n": 325,
+"n": 329,
 "med": 0.39,
 "hit": 55.0,
 "eccesso": 0.25
@@ -408,8 +408,8 @@
 "scelte": 739,
 "vendite": {
 "soglia": {
-"n": 585,
-"med": -1.7,
+"n": 586,
+"med": -1.74,
 "hit": 44.0,
 "eccesso": null
 },
@@ -420,8 +420,8 @@
 "eccesso": 0.4
 },
 "30g": {
-"n": 585,
-"med": -1.78,
+"n": 586,
+"med": -1.82,
 "hit": 44.0,
 "eccesso": 1.39
 }
@@ -435,8 +435,8 @@
 "testo": "❌ Nella prova vera batte il sistema vero solo in 3 giornate su 17: queste regole non scelgono meglio."
 },
 "vicino_massimi": {
-"stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 10 giornate su 30: queste regole non scelgono meglio."
+"stato": "incerto",
+"testo": "➖ Nella prova vera batte il sistema vero in 11 giornate su 31: nessuno dei due prevale, serve più tempo."
 },
 "bassa_volatilita": {
 "stato": "incerto",
@@ -444,7 +444,7 @@
 },
 "qualita_forza": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 27: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 4 giornate su 28: queste regole non scelgono meglio."
 },
 "lezioni_breve": {
 "stato": "presto",
@@ -459,7 +459,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2027-01-01 09:09",
+"aggiornato": "2027-01-01 11:09",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -487,10 +487,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 32,
-"med": -5.68,
-"hit": 31.0,
-"eccesso": -1.32
+"n": 33,
+"med": -5.46,
+"hit": 30.0,
+"eccesso": -1.12
 },
 "365g": {
 "n": 0,
@@ -591,10 +591,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 103,
-"med": -7.87,
+"n": 104,
+"med": -7.79,
 "hit": 29.0,
-"eccesso": -5.34
+"eccesso": -5.18
 },
 "365g": {
 "n": 0,
@@ -697,10 +697,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 106,
-"med": -4.05,
-"hit": 39.0,
-"eccesso": -1.07
+"n": 107,
+"med": -3.55,
+"hit": 38.0,
+"eccesso": -1.03
 },
 "365g": {
 "n": 0,
@@ -752,7 +752,7 @@
 "n": 150,
 "med": -2.27,
 "hit": 32.0,
-"eccesso": -0.04
+"eccesso": -0.06
 },
 "365g": {
 "n": 0,
@@ -801,10 +801,10 @@
 "eccesso": null
 },
 "30g": {
-"n": 200,
+"n": 201,
 "med": -5.28,
 "hit": 34.0,
-"eccesso": -2.94
+"eccesso": -2.87
 },
 "365g": {
 "n": 0,
@@ -853,8 +853,8 @@
 "eccesso": null
 },
 "30g": {
-"n": 341,
-"med": -2.84,
+"n": 342,
+"med": -2.83,
 "hit": 39.0,
 "eccesso": -0.46
 },
@@ -901,7 +901,7 @@
 },
 "vicino_massimi": {
 "stato": "presto",
-"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 70 occasioni misurate a 30 giorni (ne servono almeno 30) e 10 giornate con entrambi (ne servono 15)."
+"testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 70 occasioni misurate a 30 giorni (ne servono almeno 30) e 11 giornate con entrambi (ne servono 15)."
 },
 "bassa_volatilita": {
 "stato": "presto",
@@ -909,7 +909,7 @@
 },
 "qualita_forza": {
 "stato": "no",
-"testo": "❌ Nella prova vera batte il sistema vero solo in 6 giornate su 18: queste regole non scelgono meglio."
+"testo": "❌ Nella prova vera batte il sistema vero solo in 6 giornate su 19: queste regole non scelgono meglio."
 },
 "lezioni_breve": {
 "stato": "presto",
@@ -924,7 +924,7 @@
 "testo": "⏳ Ancora presto per decidere: nella prova vera ci sono 0 occasioni misurate a 30 giorni (ne servono almeno 30) e 0 giornate con entrambi (ne servono 15)."
 }
 },
-"aggiornato": "2027-01-01 09:09",
+"aggiornato": "2027-01-01 11:09",
 "decide": {
 "orizzonte": "30g",
 "casi": 30,
@@ -1391,7 +1391,7 @@
 "archivio/settori": 1496,
 "archivio/profili": 32337,
 "archivio/notizie": 5166,
-"archivio/esiti": 71161,
+"archivio/esiti": 71300,
 "archivio/osservazioni": 30087,
 "archivio/regole": 103,
 "archivio/ombra": 8087,
