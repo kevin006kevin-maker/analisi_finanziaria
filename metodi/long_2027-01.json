@@ -3,6 +3,62 @@
 "mese": "2027-01",
 "versione": 1,
 "metodi": {
+"bassa_volatilita": [
+[
+"2027-01-01",
+"UCG.MI",
+"UNICREDIT",
+83.4,
+"scartata:sconto_insufficiente",
+0,
+null,
+null,
+null,
+null,
+8.43
+]
+],
+"convenienza_appresa": [
+[
+"2027-01-01",
+"DAVE",
+"Dave Inc./DE",
+216.69,
+"scartata:troppi_dello_stesso_settore",
+0,
+null,
+null,
+null,
+null,
+24.39
+],
+[
+"2027-01-01",
+"EFA",
+"EFA",
+99.09,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+4.34
+],
+[
+"2027-01-01",
+"VEA",
+"VEA",
+65.31,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+5.01
+]
+],
 "lezioni_lungo": [
 [
 "2027-01-01",
@@ -55,9 +111,63 @@ null,
 null,
 null,
 12.51
+],
+[
+"2027-01-02",
+"CCL",
+"Carnival Corporation & plc",
+29.02,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+13.73
+]
+],
+"qualita_forza": [
+[
+"2027-01-01",
+"CRBG",
+"Corebridge Financial Inc",
+31.88,
+"scartata:convenienza_sotto_cancello",
+0,
+null,
+null,
+null,
+null,
+12.6
+],
+[
+"2027-01-01",
+"DAVE",
+"Dave Inc./DE",
+216.69,
+"scartata:troppi_dello_stesso_settore",
+0,
+null,
+null,
+null,
+null,
+24.39
+],
+[
+"2027-01-01",
+"EQH",
+"Equitable Holdings, Inc.",
+49.7,
+"scartata:punteggio_basso",
+0,
+null,
+null,
+null,
+null,
+12.26
 ]
 ]
 },
 "universo": {},
-"aggiornato": "2027-01-01 07:10"
+"aggiornato": "2027-01-02 07:07"
 }
